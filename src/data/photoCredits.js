@@ -654,6 +654,14 @@ const photoCredits = {
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Stra%C3%9Fburg_(Frankreich),_Petite_France_--_2011_--_1759.jpg"
   },
+  "/images/generated/georgie/batoumi-botanique.jpg": {
+    "author": "Gytis from Lithuania",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Batumi_Botanical_Garden_(Batumi_botanikos_sodas).jpg",
+    "file": "File:Batumi Botanical Garden (Batumi botanikos sodas).jpg",
+    "subject": "Batumi",
+    "kind": "place"
+  },
   "/images/generated/georgie/batoumi-boulevard.jpg": {
     "author": "Sosotedrd",
     "license": "CC BY-SA 4.0",

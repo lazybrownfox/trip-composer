@@ -6,5 +6,7 @@
   "it/it_IT/paola/medium/it_IT-paola-medium.onnx": "6fc918b5a0ea6137382833dddfa567bffbe6a5060c02043c87192ee59c04210c",
   "it/it_IT/paola/medium/it_IT-paola-medium.onnx.json": "aea19c0a7fce29fbc359b93f10e7902854401e4c95ae2ea328ae516b15d296cf",
   "ka/ka_GE/natia/medium/ka_GE-natia-medium.onnx": "04bdacf188fa24499885f9109b395fe8561a05ec2cd90d55453ec5beed7af460",
-  "ka/ka_GE/natia/medium/ka_GE-natia-medium.onnx.json": "906436d0f8de79fcd65576470b10c7ea937c750f9b6b6dafc72a27cebd4a88f6"
+  "ka/ka_GE/natia/medium/ka_GE-natia-medium.onnx.json": "906436d0f8de79fcd65576470b10c7ea937c750f9b6b6dafc72a27cebd4a88f6",
+  "fr/fr_FR/upmc/medium/fr_FR-upmc-medium.onnx": "9abb3800c199148897a9ed64e100d224f3de83579f100044174ad19418f1786f",
+  "fr/fr_FR/upmc/medium/fr_FR-upmc-medium.onnx.json": "e8636ec15dfd5d72db37a02cb5320a20f2b8d339f2a0e4337da64c58a33a5868"
 }

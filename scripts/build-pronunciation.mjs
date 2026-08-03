@@ -7,8 +7,9 @@
 //
 // Le script suit la langue déclarée par chaque ville (`profile.speech.lang`),
 // pas un pays en particulier : ajouter une destination dans une nouvelle langue
-// ne demande qu'une ligne dans `models` ci-dessous. Une langue absente de cette
-// table n'est pas une erreur — elle retombe simplement sur la voix du navigateur.
+// ne demande qu'une ligne dans `models` ci-dessous, ou dans `systemVoices` quand
+// Piper ne couvre pas la langue. Une langue absente des deux n'est pas une erreur
+// — elle retombe simplement sur la voix du navigateur.
 import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
 import {
@@ -42,10 +43,32 @@ const piper = process.env.PIPER_BIN ?? join(homedir(), ".local/bin/piper");
 const modelDir = process.env.PIPER_MODEL_DIR ?? join(homedir(), ".cache/piper");
 const repo = "https://huggingface.co/rhasspy/piper-voices/resolve/main";
 
+// Prosodie. Aux réglages par défaut de Piper (1.0 / 0.667 / 0.8) les noms isolés
+// sortent plats et mécaniques : un mot seul n'a ni phrase ni contexte pour porter
+// une intonation. On ralentit un peu le débit, on laisse plus de variation dans le
+// timbre et surtout dans la durée des phonèmes — c'est cette irrégularité-là qui
+// fait entendre l'accent plutôt qu'une suite de syllabes calibrées.
+//
+// Pas de `--sentence-silence` : le silence de fin compte dans la durée du clip, et
+// c'est cette durée qui cadence la surbrillance syllabe par syllabe côté app. En
+// ajouter ferait courir la surbrillance devant la voix.
+const prosody = { length: 1.2, noise: 0.8, noiseW: 1.05 };
+
+// Écarts par langue, si une voix réagit mal au réglage commun (une valeur de
+// `noiseW` trop haute peut faire chevroter certains modèles). Vide aujourd'hui :
+// les quatre voix ont été comparées à l'oreille au bruit accentué contre le bruit
+// par défaut, et l'accentué a été retenu partout, français compris.
+const prosodyByLang = {};
+
 // Une voix Piper par langue. Le catalogue complet est décrit par
 // https://huggingface.co/rhasspy/piper-voices/raw/main/voices.json — y prendre le
 // chemin du modèle et le coller ici. Deux absences notables à ce jour : le
-// cantonais et le japonais, qui restent servis par la voix du système.
+// cantonais et le japonais.
+//
+// Toutes en qualité `medium`, qui est le haut du catalogue pour ces quatre
+// langues : les voix `high` du dépôt n'existent qu'en allemand, anglais, espagnol,
+// kazakh, polonais et ukrainien (vérifié dans voices.json). Descendre à `low` ou
+// `x_low` s'entendrait tout de suite.
 //
 // Pour le mandarin on garde `huayan` : les autres voix chinoises (chaowen,
 // xiao_ya) exigent le module g2pw, qui tire PyTorch pour rien.
@@ -61,8 +84,23 @@ const models = {
   "es-es": "es/es_ES/davefx/medium/es_ES-davefx-medium",
   "it-it": "it/it_IT/paola/medium/it_IT-paola-medium",
   "pt-pt": "pt/pt_PT/tugão/medium/pt_PT-tugão-medium",
-  "fr-fr": "fr/fr_FR/siwis/medium/fr_FR-siwis-medium",
+  "fr-fr": "fr/fr_FR/upmc/medium/fr_FR-upmc-medium",
   "ka-ge": "ka/ka_GE/natia/medium/ka_GE-natia-medium",
+};
+
+// Voix multi-locuteurs : `upmc` en porte deux (0 et 1). Les modèles à un seul
+// locuteur ignorent ce réglage, on peut donc le laisser vide pour eux.
+const speakers = {
+  "fr-fr": 0,
+};
+
+// Langues sans modèle Piper, servies par une voix du système macOS. `Sinji` est
+// une vraie voix cantonaise : pour Hong Kong, elle dit le nom avec le bon accent
+// là où le mandarin de `huayan` l'aurait simplement mal prononcé. Le clip produit
+// ici est un fichier comme les autres — c'est la génération qui demande un Mac,
+// pas la lecture (`afconvert` était déjà dans ce cas).
+const systemVoices = {
+  "zh-hk": "Sinji",
 };
 
 // IPA de référence, générée localement par espeak-ng (`brew install espeak-ng`,
@@ -156,22 +194,46 @@ mkdirSync(scratch, { recursive: true });
 const clips = {};
 const ipa = {};
 const missing = new Set();
+const viaSystem = new Set();
 const failed = [];
 for (const [id, { lang, text, label }] of wanted) {
-  let model;
-  try {
-    model = modelFor(lang);
-  } catch (error) {
-    failed.push(`${lang} ${label} — ${error.message}`);
-    continue;
+  const systemVoice = systemVoices[lang];
+  let model = null;
+  if (!systemVoice) {
+    try {
+      model = modelFor(lang);
+    } catch (error) {
+      failed.push(`${lang} ${label} — ${error.message}`);
+      continue;
+    }
+    if (!model) { missing.add(lang); continue; }
   }
-  if (!model) { missing.add(lang); continue; }
   const name = key(id);
-  const wav = join(scratch, `${name}.wav`);
+  const source = join(scratch, `${name}.${systemVoice ? "aiff" : "wav"}`);
   try {
-    execFileSync(piper, ["-m", model, "-f", wav], { input: text, stdio: ["pipe", "ignore", "ignore"] });
-    // AAC mono : une dizaine de kilo-octets par nom.
-    execFileSync("afconvert", ["-f", "m4af", "-d", "aac", "-b", "40000", wav, join(stagingDir, `${name}.m4a`)]);
+    if (systemVoice) {
+      // `say` n'accepte pas de `--data-format` ici (« Opening output file failed:
+      // fmt? ») : on prend son AIFF par défaut, `afconvert` fait la conversion.
+      execFileSync("say", ["-v", systemVoice, "-o", source, text]);
+      viaSystem.add(`${lang} (${systemVoice})`);
+    } else {
+      const tuning = { ...prosody, ...prosodyByLang[lang] };
+      execFileSync(
+        piper,
+        [
+          "-m", model, "-f", source,
+          "--length-scale", String(tuning.length),
+          "--noise-scale", String(tuning.noise),
+          "--noise-w-scale", String(tuning.noiseW),
+          "--sentence-silence", "0",
+          ...(Object.hasOwn(speakers, lang) ? ["-s", String(speakers[lang])] : []),
+        ],
+        { input: text, stdio: ["pipe", "ignore", "ignore"] },
+      );
+    }
+    // AAC mono : une quinzaine de kilo-octets par nom. À 40 kb/s les sifflantes
+    // grésillaient et ajoutaient leur propre couleur mécanique à la voix.
+    execFileSync("afconvert", ["-f", "m4af", "-d", "aac", "-b", "64000", source, join(stagingDir, `${name}.m4a`)]);
   } catch (error) {
     failed.push(`${lang} ${label} — ${error.message}`);
     continue;
@@ -222,7 +284,8 @@ writeFileSync(
 
 const weight = readdirSync(outDir).reduce((sum, file) => sum + statSync(join(outDir, file)).size, 0);
 console.log(`\n${Object.keys(clips).length} clips · ${Math.round(weight / 1024)} ko · ${manifest.replace(`${root}/`, "")}`);
-if (missing.size) console.log(`voix système (pas de modèle Piper) : ${[...missing].join(", ")}`);
+if (viaSystem.size) console.log(`voix système macOS (pas de modèle Piper) : ${[...viaSystem].join(", ")}`);
+if (missing.size) console.log(`voix du navigateur en repli (aucune voix locale) : ${[...missing].join(", ")}`);
 if (skipped.length) console.log(`imprononçables, laissés muets : ${skipped.join(", ")}`);
 if (failed.length) {
   console.log(`\néchecs de génération (voix système en repli pour ceux-là) :`);

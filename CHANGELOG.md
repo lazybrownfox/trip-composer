@@ -3,6 +3,41 @@
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/). Reflété dans
 l'app via `src/data/changelog.js` (lien discret en bas de l'accueil).
 
+## [0.4.0] - 2026-08-03
+
+### Ajouté
+- Hong Kong a enfin sa prononciation : faute de modèle Piper cantonais, le clip est rendu
+  par la voix `Sinji` du système (`systemVoices` dans `scripts/build-pronunciation.mjs`) —
+  une vraie voix zh-HK, là où le mandarin aurait simplement dit le nom de travers.
+- `README.md` : présentation du produit, démarrage, les deux pipelines de contenu et leurs
+  prérequis réels, structure des données, crédits et licences.
+- `vercel.json` : en-têtes de cache pour `/images`, `/audio` et `/fonts`. Pas de
+  `immutable` : ces noms de fichiers ne portent pas d'empreinte de contenu, une image
+  re-téléchargée resterait figée un an chez les visiteurs.
+
+### Modifié
+- Les voix sonnent moins mécaniques. Piper tournait sur ses réglages par défaut, qui
+  laissent un mot isolé parfaitement plat : le débit est posé (`length-scale 1.2`) et
+  surtout la durée des phonèmes varie davantage (`noise-w-scale 1.05`) — c'est cette
+  irrégularité qui fait entendre un accent plutôt qu'une suite de syllabes calibrées.
+- Voix française : `upmc` (locuteur 0) remplace `siwis`.
+- Clips en AAC 64 kb/s au lieu de 40 : à 40, les sifflantes grésillaient et ajoutaient
+  leur propre couleur métallique.
+- L'app ne ralentit plus la lecture à 0,85× (`Pronunciation.jsx`) : le débit posé est
+  désormais rendu dans le clip, et l'étirement temporel métallisait la voix.
+- `PRODUCT.md` : le périmètre annonçait trois destinations et ignorait la Géorgie,
+  pourtant complète et branchée.
+
+### Corrigé
+- **La surbrillance karaoké restait bloquée sur la première syllabe** (bug connu depuis
+  0.2.0, et général — pas seulement sur les clips chinois). L'index actif calculé par le
+  minutage portait sur le tableau des morceaux *séparateurs compris* (0, 2, 4…), tandis
+  que le rendu le comparait à un compteur qui les saute (0, 1, 2…) : seule la première
+  syllabe pouvait satisfaire l'égalité, toutes les autres passaient directement en
+  « déjà dite ». Les poids sont maintenant calculés sur la seule suite des syllabes.
+- Description de la page (`index.html`) : elle annonçait encore « un itinéraire de 14 jours
+  en Chine », vestige d'avant le passage en multi-pays.
+
 ## [0.3.0] - 2026-08-03
 
 ### Ajouté

@@ -3,6 +3,16 @@
 // à chaque commit notable.
 const changelog = [
   {
+    version: "0.4.0",
+    date: "2026-08-03",
+    items: [
+      "Les voix qui prononcent les noms de villes et de plats sonnent moins mécaniques : débit plus posé, durées de syllabes moins régulières — c'est ce qui fait entendre un accent plutôt qu'une suite de sons calibrés.",
+      "Nouvelle voix française, et un son plus propre pour tous les clips.",
+      "Hong Kong se dit enfin en cantonais, et non plus en mandarin approximatif.",
+      "Correction : pendant l'écoute, la surbrillance restait bloquée sur la première syllabe au lieu de suivre le mot jusqu'au bout.",
+    ],
+  },
+  {
     version: "0.3.0",
     date: "2026-08-03",
     items: [

@@ -33,7 +33,7 @@ Atmosphérique, précis, contemplatif. Le projet doit évoquer un beau livre de 
 3. **Lire** — le chapitre scrollytelling déroule les lieux, la table et le profil de la ville.
 
 ## Périmètre actuel
-Trois destinations balisées : France, Italie (dont la Sicile en cadrage propre) et Chine. Les scénarios de référence sont « France, un week-end », « Sicile, 5 jours » et « Chine, deux semaines ». La Russie est écrite dans le plan mais pas encore rédigée.
+Quatre destinations balisées : France, Italie (dont la Sicile en cadrage propre), Géorgie et Chine. Les scénarios de référence sont « France, un week-end », « Sicile, 5 jours », « Géorgie, dix jours » et « Chine, deux semaines ». La Russie est écrite dans le plan mais pas encore rédigée.
 
 ## Modèle économique
 Non tranché. Sans réservation, il n'y a pas de revenu d'affiliation : à instruire séparément (export payant, contenus premium par pays, ou licence B2B pour agences).

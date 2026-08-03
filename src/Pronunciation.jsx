@@ -132,8 +132,13 @@ function PronunciationOverlay({ hanzi, roman, syllables, ipa, lang, label, audio
 
   const primary = roman ?? hanzi;
   const parts = useMemo(() => splitSyllables(syllables ?? primary), [syllables, primary]);
+  // Poids d'une syllabe : son nombre de caractères. Les séparateurs sont exclus
+  // de la suite, pas mis à zéro — c'est sur cette suite-là que le rendu compte
+  // (`seen`), donc l'index actif doit s'y référer. Les garder aurait décalé les
+  // deux comptages (0, 2, 4… contre 0, 1, 2…) et laissé la surbrillance coincée
+  // sur la première syllabe, seule à satisfaire l'égalité.
   const weights = useMemo(
-    () => parts.map((part) => (part.isGap ? 0 : [...part.text].length)),
+    () => parts.filter((part) => !part.isGap).map((part) => [...part.text].length),
     [parts],
   );
   const totalWeight = weights.reduce((sum, weight) => sum + weight, 0);
@@ -275,10 +280,10 @@ export default function Pronunciation({ hanzi, roman, syllables, speak, lang = "
     let audio = audioRef.current;
     if (!audio) {
       audio = new Audio(clip);
-      // Piper parle un peu vite pour l'exercice : ralentir légèrement laisse le
-      // temps de suivre la surbrillance syllabe par syllabe plutôt que de la voir
-      // sauter d'un bout à l'autre du mot.
-      audio.playbackRate = 0.85;
+      // Lecture à vitesse réelle : le débit posé qui laisse le temps de suivre la
+      // surbrillance est désormais rendu dans le clip lui-même (`--length-scale`,
+      // cf. scripts/build-pronunciation.mjs). Le ralenti se faisait ici par
+      // étirement temporel, qui ajoutait sa propre couleur métallique à la voix.
       audio.addEventListener("ended", () => {
         setSpeaking(false);
         releasePlayback(stopThisInstanceRef.current);
