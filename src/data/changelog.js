@@ -3,6 +3,15 @@
 // à chaque commit notable.
 const changelog = [
   {
+    version: "0.2.2",
+    date: "2026-08-03",
+    items: [
+      "Correction : le bouton « Changer de voyage » ne réagissait pas au clic (le topbar avait pointer-events désactivé et seul le badge de destination était rouvert).",
+      "Les points de ville sur la carte du planificateur apparaissent maintenant en pop asynchrone depuis leur propre centre, au lieu de sembler surgir du coin gauche de la carte.",
+      "Le journal des versions gagne un onglet « Stack technique » listant les technologies embarquées.",
+    ],
+  },
+  {
     version: "0.2.1",
     date: "2026-08-03",
     items: [

@@ -342,7 +342,8 @@ select,
   pointer-events: none;
 }
 
-.map-only-app .brand {
+.map-only-app .brand,
+.map-only-app .topbar-actions {
   pointer-events: auto;
 }
 

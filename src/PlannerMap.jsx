@@ -94,8 +94,14 @@ export default function PlannerMap({ selectedId, focus, onSelect }) {
         </g>
 
         <g className="planner-city-dots" aria-hidden="true">
-          {cityPoints.map((city) => (
-            <circle key={city.id} cx={city.x} cy={city.y} r="3.2" />
+          {cityPoints.map((city, index) => (
+            <circle
+              key={city.id}
+              cx={city.x}
+              cy={city.y}
+              r="3.2"
+              style={{ "--dot-delay": `${index * 70}ms` }}
+            />
           ))}
         </g>
       </svg>
