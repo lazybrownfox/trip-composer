@@ -89,6 +89,7 @@ const cities = [
       population: "≈ 1,2 M",
       populationNote: "un tiers du pays vit ici",
       language: "Géorgien · alphabet mkhédrouli",
+      speech: { lang: "ka-GE", label: "géorgien", hanzi: "თბილისი", roman: "Tbilisi", syllables: "Tbi·li·si" },
       history: {
         year: "Ve siècle",
         text: "Vakhtang Gorgassali déplace sa capitale ici, pour les sources chaudes selon la légende.",
@@ -104,9 +105,9 @@ const cities = [
         text: "Le banquet géorgien a un chef, le tamada, qui porte les toasts et donne le rythme de la soirée.",
       },
       foodMoments: [
-        { title: "Khinkali", note: "Se tient par le chapeau, se boit avant de se manger", image: asset("food-tbilissi-khinkali"), rotation: "-3deg" },
-        { title: "Khatchapouri", note: "Pâte, fromage fondu, rien à ajouter", image: asset("food-tbilissi-khatchapouri"), rotation: "2deg" },
-        { title: "Tchourtchkhela", note: "Noix trempées dans le moût de raisin", image: asset("food-tbilissi-tchourtchkhela"), rotation: "-1.5deg" },
+        { title: "Khinkali", note: "Se tient par le chapeau, se boit avant de se manger", hanzi: "ხინკალი", roman: "khinkali", syllables: "khin·ka·li", image: asset("food-tbilissi-khinkali"), rotation: "-3deg" },
+        { title: "Khatchapouri", note: "Pâte, fromage fondu, rien à ajouter", hanzi: "ხაჭაპური", roman: "khachapuri", syllables: "kha·cha·pu·ri", image: asset("food-tbilissi-khatchapouri"), rotation: "2deg" },
+        { title: "Tchourtchkhela", note: "Noix trempées dans le moût de raisin", hanzi: "ჩურჩხელა", roman: "churchkhela", syllables: "chur·chkhe·la", image: asset("food-tbilissi-tchourtchkhela"), rotation: "-1.5deg" },
       ],
     },
   },
@@ -198,6 +199,7 @@ const cities = [
       population: "≈ 1 300 hab.",
       populationNote: "Stepantsminda · district de Kazbegi",
       language: "Géorgien · dialecte mokhève",
+      speech: { lang: "ka-GE", label: "géorgien", hanzi: "ყაზბეგი", roman: "Kazbegi", syllables: "Kaz·be·gi" },
       history: {
         year: "1811",
         text: "L’achèvement de la route militaire relie Tbilissi à Vladikavkaz et fixe le village sur la carte.",
@@ -213,9 +215,9 @@ const cities = [
         text: "Plus gros, plus poivrés qu’en ville, comptés à l’unité et servis brûlants.",
       },
       foodMoments: [
-        { title: "Khinkali", note: "Comptés à l’unité, jamais réchauffés", image: asset("food-kazbegi-khinkali"), rotation: "2.5deg" },
-        { title: "Guda", note: "Fromage de brebis affiné en peau", image: asset("food-kazbegi-guda"), rotation: "-2.5deg" },
-        { title: "Tchatcha", note: "Eau-de-vie de marc, servie sans prévenir", image: asset("food-kazbegi-tchatcha"), rotation: "1.5deg" },
+        { title: "Khinkali", note: "Comptés à l’unité, jamais réchauffés", hanzi: "ხინკალი", roman: "khinkali", syllables: "khin·ka·li", image: asset("food-kazbegi-khinkali"), rotation: "2.5deg" },
+        { title: "Guda", note: "Fromage de brebis affiné en peau", hanzi: "გუდა", roman: "guda", syllables: "gu·da", image: asset("food-kazbegi-guda"), rotation: "-2.5deg" },
+        { title: "Tchatcha", note: "Eau-de-vie de marc, servie sans prévenir", hanzi: "ჭაჭა", roman: "ch'ach'a", syllables: "ch'a·ch'a", image: asset("food-kazbegi-tchatcha"), rotation: "1.5deg" },
       ],
     },
   },
@@ -307,6 +309,7 @@ const cities = [
       population: "≈ 1 500 hab.",
       populationNote: "commune · Kakhétie",
       language: "Géorgien · dialecte kakhète",
+      speech: { lang: "ka-GE", label: "géorgien", hanzi: "სიღნაღი", roman: "Sighnaghi", syllables: "Sigh·na·ghi" },
       history: {
         year: "1762",
         text: "Héraclius II fait ceinturer le bourg pour abriter les paysans des raids venus du sud.",
@@ -322,9 +325,9 @@ const cities = [
         text: "Un blanc macéré des mois sur ses peaux : couleur d’ambre, tanins de rouge.",
       },
       foodMoments: [
-        { title: "Mtsvadi", note: "Brochettes grillées sur sarments de vigne", image: asset("food-sighnaghi-mtsvadi"), rotation: "-3deg" },
-        { title: "Tchakapouli", note: "Agneau, estragon, prunes vertes acides", image: asset("food-sighnaghi-tchakapouli"), rotation: "2deg" },
-        { title: "Vin de qvevri", note: "Ambré, tiré de la jarre à la louche", image: asset("food-sighnaghi-qvevri"), rotation: "-1.5deg" },
+        { title: "Mtsvadi", note: "Brochettes grillées sur sarments de vigne", hanzi: "მწვადი", roman: "mtsvadi", syllables: "mtsva·di", image: asset("food-sighnaghi-mtsvadi"), rotation: "-3deg" },
+        { title: "Tchakapouli", note: "Agneau, estragon, prunes vertes acides", hanzi: "ჩაქაფული", roman: "chakapuli", syllables: "cha·ka·pu·li", image: asset("food-sighnaghi-tchakapouli"), rotation: "2deg" },
+        { title: "Vin de qvevri", note: "Ambré, tiré de la jarre à la louche", hanzi: "ქვევრი", roman: "qvevri", syllables: "qve·vri", image: asset("food-sighnaghi-qvevri"), rotation: "-1.5deg" },
       ],
     },
   },
@@ -416,6 +419,7 @@ const cities = [
       population: "≈ 135 000 hab.",
       populationNote: "deuxième ville du pays",
       language: "Géorgien · dialecte iméréthien",
+      speech: { lang: "ka-GE", label: "géorgien", hanzi: "ქუთაისი", roman: "Kutaisi", syllables: "Ku·ta·i·si" },
       history: {
         year: "1008",
         text: "Bagrat III y fait couronner le premier royaume unifié de Géorgie.",
@@ -431,9 +435,9 @@ const cities = [
         text: "La version plate et ronde, fromage à l’intérieur, cuite au tone contre la paroi.",
       },
       foodMoments: [
-        { title: "Khatchapouri imérouli", note: "Rond, plat, sorti du four à paroi", image: asset("food-koutaissi-imerouli"), rotation: "2.5deg" },
-        { title: "Adjapsandali", note: "Aubergine, poivron, tomate, longuement fondus", image: asset("food-koutaissi-adjapsandali"), rotation: "-2deg" },
-        { title: "Satsivi", note: "Volaille froide en sauce de noix", image: asset("food-koutaissi-satsivi"), rotation: "1.5deg" },
+        { title: "Khatchapouri imérouli", note: "Rond, plat, sorti du four à paroi", hanzi: "იმერული ხაჭაპური", roman: "imeruli khachapuri", syllables: "i·me·ru·li kha·cha·pu·ri", image: asset("food-koutaissi-imerouli"), rotation: "2.5deg" },
+        { title: "Adjapsandali", note: "Aubergine, poivron, tomate, longuement fondus", hanzi: "აჯაფსანდალი", roman: "ajapsandali", syllables: "a·jap·san·da·li", image: asset("food-koutaissi-adjapsandali"), rotation: "-2deg" },
+        { title: "Satsivi", note: "Volaille froide en sauce de noix", hanzi: "საცივი", roman: "satsivi", syllables: "sa·tsi·vi", image: asset("food-koutaissi-satsivi"), rotation: "1.5deg" },
       ],
     },
   },
@@ -525,6 +529,7 @@ const cities = [
       population: "≈ 1 900 hab.",
       populationNote: "Mestia · haute Svanétie",
       language: "Svane · langue kartvélienne distincte",
+      speech: { lang: "ka-GE", label: "géorgien", hanzi: "მესტია", roman: "Mestia", syllables: "Mes·ti·a" },
       history: {
         year: "XIIe siècle",
         text: "Les tours se construisent sous le règne de Tamar ; la vallée n’a jamais été conquise.",
@@ -540,9 +545,9 @@ const cities = [
         text: "Pain fourré à la viande coupée au couteau, cumin et coriandre des montagnes.",
       },
       foodMoments: [
-        { title: "Koubdari", note: "Viande au couteau, jamais hachée", image: asset("food-mestia-koubdari"), rotation: "-2.5deg" },
-        { title: "Tachmidjabi", note: "Purée fouettée au fromage, filante", image: asset("food-mestia-tachmidjabi"), rotation: "2deg" },
-        { title: "Tchvichtari", note: "Galette de maïs au fromage, poêlée", image: asset("food-mestia-tchvichtari"), rotation: "-1.5deg" },
+        { title: "Koubdari", note: "Viande au couteau, jamais hachée", hanzi: "კუბდარი", roman: "kubdari", syllables: "kub·da·ri", image: asset("food-mestia-koubdari"), rotation: "-2.5deg" },
+        { title: "Tachmidjabi", note: "Purée fouettée au fromage, filante", hanzi: "თაშმიჯაბი", roman: "tashmijabi", syllables: "tash·mi·ja·bi", image: asset("food-mestia-tachmidjabi"), rotation: "2deg" },
+        { title: "Tchvichtari", note: "Galette de maïs au fromage, poêlée", hanzi: "ჭვიშტარი", roman: "chvishtari", syllables: "chvish·ta·ri", image: asset("food-mestia-tchvichtari"), rotation: "-1.5deg" },
       ],
     },
   },
@@ -634,6 +639,7 @@ const cities = [
       population: "≈ 170 000 hab.",
       populationNote: "capitale de l’Adjarie autonome",
       language: "Géorgien · turc et russe courants",
+      speech: { lang: "ka-GE", label: "géorgien", hanzi: "ბათუმი", roman: "Batumi", syllables: "Ba·tu·mi" },
       history: {
         year: "1878",
         text: "Le port passe à l’Empire russe ; l’oléoduc de Bakou en fait une ville riche en vingt ans.",
@@ -649,9 +655,9 @@ const cities = [
         text: "En forme de barque, jaune d’œuf et beurre au centre, à mélanger brûlant avec la croûte.",
       },
       foodMoments: [
-        { title: "Khatchapouri adjarouli", note: "En barque, œuf et beurre au centre", image: asset("food-batoumi-adjarouli"), rotation: "-3deg" },
-        { title: "Borano", note: "Fromage fondu dans son beurre clarifié", image: asset("food-batoumi-borano"), rotation: "2.5deg" },
-        { title: "Sinori", note: "Pâte fine, matsoni, beurre fondu", image: asset("food-batoumi-sinori"), rotation: "-1.5deg" },
+        { title: "Khatchapouri adjarouli", note: "En barque, œuf et beurre au centre", hanzi: "აჭარული ხაჭაპური", roman: "adjaruli khachapuri", syllables: "ad·ja·ru·li kha·cha·pu·ri", image: asset("food-batoumi-adjarouli"), rotation: "-3deg" },
+        { title: "Borano", note: "Fromage fondu dans son beurre clarifié", hanzi: "ბორანო", roman: "borano", syllables: "bo·ra·no", image: asset("food-batoumi-borano"), rotation: "2.5deg" },
+        { title: "Sinori", note: "Pâte fine, matsoni, beurre fondu", hanzi: "სინორი", roman: "sinori", syllables: "si·no·ri", image: asset("food-batoumi-sinori"), rotation: "-1.5deg" },
       ],
     },
   },
@@ -743,6 +749,7 @@ const cities = [
       population: "≈ 50 hab.",
       populationNote: "hameau · district d’Aspindza",
       language: "Géorgien · région de Samtskhé-Djavakhétie",
+      speech: { lang: "ka-GE", label: "géorgien", hanzi: "ვარძია", roman: "Vardzia", syllables: "Var·dzi·a" },
       history: {
         year: "1185",
         text: "La reine Tamar fait creuser la ville pour protéger la vallée des incursions venues du sud.",
@@ -760,7 +767,7 @@ const cities = [
       foodMoments: [
         { title: "Pain de tone", note: "Collé à la paroi du four en argile", image: asset("food-vardzia-tone"), rotation: "2.5deg" },
         { title: "Truite grillée", note: "Pêchée dans la Koura, au sel", image: asset("food-vardzia-truite"), rotation: "-2.5deg" },
-        { title: "Eau de Borjomi", note: "Tiède à la source, salée, minérale", image: asset("food-vardzia-borjomi"), rotation: "1.5deg" },
+        { title: "Eau de Borjomi", note: "Tiède à la source, salée, minérale", hanzi: "ბორჯომი", roman: "Borjomi", syllables: "Bor·jo·mi", image: asset("food-vardzia-borjomi"), rotation: "1.5deg" },
       ],
     },
   },

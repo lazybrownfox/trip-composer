@@ -61,6 +61,19 @@ const models = {
   "es-es": "es/es_ES/davefx/medium/es_ES-davefx-medium",
   "it-it": "it/it_IT/paola/medium/it_IT-paola-medium",
   "pt-pt": "pt/pt_PT/tugão/medium/pt_PT-tugão-medium",
+  "fr-fr": "fr/fr_FR/siwis/medium/fr_FR-siwis-medium",
+  "ka-ge": "ka/ka_GE/natia/medium/ka_GE-natia-medium",
+};
+
+// IPA de référence, générée localement par espeak-ng (`brew install espeak-ng`,
+// aucune clé ni appel réseau). Seules les langues où espeak-ng sort une
+// transcription standard sont couvertes ici : le mandarin et le cantonais y
+// encodent le ton en chiffres bruts (« ɕiɑ5ŋkˈɑ2ŋ »), donc on garde pour eux
+// la romanisation (`roman`) plutôt qu'une fausse IPA.
+const ipaVoices = {
+  "fr-fr": "fr-fr",
+  "it-it": "it",
+  "ka-ge": "ka",
 };
 
 const normalise = (lang) => (lang ?? "").toLowerCase().replace("_", "-");
@@ -141,6 +154,7 @@ const scratch = join(tmpdir(), `piper-wav-${process.pid}`);
 mkdirSync(scratch, { recursive: true });
 
 const clips = {};
+const ipa = {};
 const missing = new Set();
 const failed = [];
 for (const [id, { lang, text, label }] of wanted) {
@@ -164,6 +178,18 @@ for (const [id, { lang, text, label }] of wanted) {
   }
   clips[id] = `/audio/say/${name}.m4a`;
   console.log(`♪ ${lang}  ${label.padEnd(14)} ${name}.m4a`);
+
+  const ipaVoice = ipaVoices[lang];
+  if (ipaVoice) {
+    try {
+      const transcription = execFileSync("espeak-ng", ["--ipa", "-q", "-v", ipaVoice, text], {
+        encoding: "utf8",
+      }).trim();
+      if (transcription) ipa[id] = transcription;
+    } catch {
+      // Pas bloquant : sans IPA, l'écrit et la romanisation restent affichés.
+    }
+  }
 }
 rmSync(scratch, { recursive: true, force: true });
 
@@ -178,12 +204,20 @@ const body = Object.entries(clips)
   .map(([id, url]) => `  ${JSON.stringify(id)}: ${JSON.stringify(url)},`)
   .join("\n");
 
+const ipaBody = Object.entries(ipa)
+  .map(([id, transcription]) => `  ${JSON.stringify(id)}: ${JSON.stringify(transcription)},`)
+  .join("\n");
+
 writeFileSync(
   manifest,
   "// Généré par scripts/build-pronunciation.mjs — ne pas éditer à la main.\n" +
     "// Clé = `langue|texte prononcé` (`speak` sinon `hanzi`). Ce qui manque ici\n" +
     "// retombe sur la voix du système, ou reste muet si `speak` vaut null.\n" +
-    `export const pronunciationAudio = {\n${body}\n};\n`,
+    `export const pronunciationAudio = {\n${body}\n};\n\n` +
+    "// IPA générée localement par espeak-ng, uniquement pour les langues où elle\n" +
+    "// est standard (cf. `ipaVoices` ci-dessus). Absente ailleurs, ce n'est pas une\n" +
+    "// erreur : la romanisation existante suffit à afficher la prononciation.\n" +
+    `export const pronunciationIPA = {\n${ipaBody}\n};\n`,
 );
 
 const weight = readdirSync(outDir).reduce((sum, file) => sum + statSync(join(outDir, file)).size, 0);

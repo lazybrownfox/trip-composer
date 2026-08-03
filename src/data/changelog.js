@@ -1,0 +1,30 @@
+// Journal des versions affiché dans l'app (lien discret en bas de l'accueil).
+// Reflète CHANGELOG.md à la racine du dépôt — les deux sont mis à jour ensemble
+// à chaque commit notable.
+const changelog = [
+  {
+    version: "0.2.0",
+    date: "2026-08-03",
+    items: [
+      "Prononciation audio Piper (voix neuronale locale) pour la France, l'Italie et la Géorgie, en plus de la Chine.",
+      "Overlay de prononciation enrichi : syllabes, transcription IPA et surbrillance karaoké synchronisée sur l'audio.",
+      "Journal des versions consultable depuis l'accueil.",
+    ],
+  },
+  {
+    version: "0.1.1",
+    date: "2026-08-03",
+    items: [
+      "Retrait des anciens dossiers d'images pré-migration et de cityStories.js, orphelins depuis la migration de la Chine vers le pipeline partagé.",
+    ],
+  },
+  {
+    version: "0.1.0",
+    date: "2026-08-03",
+    items: [
+      "Version de référence : composeur de voyage multi-pays (France, Italie, Géorgie, Chine).",
+    ],
+  },
+];
+
+export default changelog;

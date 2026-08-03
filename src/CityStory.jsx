@@ -38,6 +38,7 @@ function FoodPolaroid({ moment, speech }) {
         <Pronunciation
           hanzi={moment.hanzi}
           roman={moment.roman}
+          syllables={moment.syllables}
           speak={moment.speak}
           lang={speech?.lang}
           label={speech?.label}
@@ -177,6 +178,7 @@ export default function CityStory({ stop, index, count, country, entry = "ambien
           <Pronunciation
             hanzi={profile?.speech?.hanzi}
             roman={profile?.speech?.roman}
+            syllables={profile?.speech?.syllables}
             speak={profile?.speech?.speak}
             lang={profile?.speech?.lang}
             label={profile?.speech?.label}

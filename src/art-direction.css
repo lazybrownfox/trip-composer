@@ -1098,6 +1098,105 @@ button.say-city.is-speaking .say-roman {
   color: rgba(24, 25, 23, .6);
 }
 
+/* Plein écran le temps de l'énoncé : le même renversement de couleurs que la
+   pastille en train de parler (encre pleine, texte clair), porté à l'échelle
+   de l'écran entier. */
+.say-overlay {
+  position: fixed;
+  z-index: 500;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 10vh 24px;
+  background: rgba(24, 25, 23, .88);
+  backdrop-filter: blur(6px);
+  cursor: pointer;
+  animation: say-overlay-in .2s ease both;
+}
+
+@keyframes say-overlay-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.say-overlay-label {
+  color: rgba(251, 249, 244, .56);
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-style: normal;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.say-overlay-spelling {
+  max-inline-size: min(92vw, 820px);
+  margin: 0;
+  color: var(--raya-card);
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: clamp(36px, 9vw, 84px);
+  line-height: 1.1;
+  letter-spacing: .01em;
+  text-align: center;
+  word-break: break-word;
+}
+
+.say-overlay-syllable {
+  display: inline-block;
+  animation: say-overlay-syllable-in .5s cubic-bezier(.16, 1, .3, 1) both;
+  transition: color .15s ease;
+}
+
+.say-overlay-syllable--pending {
+  color: rgba(251, 249, 244, .38);
+}
+
+.say-overlay-syllable--active {
+  color: var(--red);
+}
+
+.say-overlay-syllable--spoken {
+  color: var(--raya-card);
+}
+
+@keyframes say-overlay-syllable-in {
+  from {
+    opacity: 0;
+    transform: translateY(.28em);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.say-overlay-ipa {
+  margin: 0;
+  color: rgba(251, 249, 244, .5);
+  font-family: var(--font-ui);
+  font-size: clamp(14px, 2.4vw, 18px);
+  letter-spacing: .02em;
+  text-align: center;
+}
+
+.say-overlay-hanzi {
+  margin: 0;
+  color: rgba(251, 249, 244, .6);
+  font-size: clamp(15px, 3vw, 20px);
+  letter-spacing: .04em;
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .say-overlay,
+  .say-overlay-syllable {
+    animation: none;
+  }
+}
+
 /* The table is a card pinned under the shelf, like a business card kept from the trip. */
 .food-table {
   display: grid;
@@ -1997,6 +2096,117 @@ button.say-city.is-speaking .say-roman {
 .planner-submit:disabled {
   opacity: .38;
   cursor: not-allowed;
+}
+
+.planner-changelog-link {
+  position: fixed;
+  left: 24px;
+  bottom: 16px;
+  z-index: 5;
+  border: none;
+  background: none;
+  padding: 0;
+  color: rgba(24, 25, 23, .35);
+  font-family: var(--font-ui);
+  font-size: 11px;
+  letter-spacing: .04em;
+  cursor: pointer;
+  transition: color .15s ease;
+}
+
+.planner-changelog-link:hover {
+  color: rgba(24, 25, 23, .7);
+}
+
+.changelog-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(24, 25, 23, .6);
+  backdrop-filter: blur(4px);
+  animation: say-overlay-in .2s ease both;
+}
+
+.changelog-panel {
+  width: min(560px, 100%);
+  max-height: 80vh;
+  overflow-y: auto;
+  background: var(--raya-card);
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: var(--raya-shadow);
+}
+
+.changelog-panel header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.changelog-panel h2 {
+  margin: 0;
+  color: var(--raya-ink);
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 22px;
+}
+
+.changelog-panel header button {
+  border: none;
+  background: none;
+  padding: 4px;
+  color: rgba(24, 25, 23, .5);
+  cursor: pointer;
+}
+
+.changelog-panel header button:hover {
+  color: var(--raya-ink);
+}
+
+.changelog-panel > ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.changelog-entry-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.changelog-entry-head strong {
+  color: var(--raya-ink);
+  font-family: var(--font-ui);
+  font-size: 14px;
+}
+
+.changelog-entry-head time {
+  color: rgba(24, 25, 23, .45);
+  font-size: 11px;
+}
+
+.changelog-panel li ul {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.changelog-panel li ul li {
+  color: rgba(24, 25, 23, .75);
+  font-size: 13px;
+  line-height: 1.45;
 }
 
 .topbar-actions button {

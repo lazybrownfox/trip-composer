@@ -1,4 +1,10 @@
 {
   "zh/zh_CN/huayan/medium/zh_CN-huayan-medium.onnx": "9929917bf8cabb26fd528ea44d3a6699c11e87317a14765312420be230be0f3d",
-  "zh/zh_CN/huayan/medium/zh_CN-huayan-medium.onnx.json": "d521dc45504a8ccc99e325822b35946dd701840bfb07e3dbb31a40929ed6a82b"
+  "zh/zh_CN/huayan/medium/zh_CN-huayan-medium.onnx.json": "d521dc45504a8ccc99e325822b35946dd701840bfb07e3dbb31a40929ed6a82b",
+  "fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx": "641d1ab097da2b81128c076810edb052b385decc8be3381814802a64a73baf99",
+  "fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx.json": "39479916c2db192b5ac9764daddd0c744d83e023ad890c6976c0633ae4df8959",
+  "it/it_IT/paola/medium/it_IT-paola-medium.onnx": "6fc918b5a0ea6137382833dddfa567bffbe6a5060c02043c87192ee59c04210c",
+  "it/it_IT/paola/medium/it_IT-paola-medium.onnx.json": "aea19c0a7fce29fbc359b93f10e7902854401e4c95ae2ea328ae516b15d296cf",
+  "ka/ka_GE/natia/medium/ka_GE-natia-medium.onnx": "04bdacf188fa24499885f9109b395fe8561a05ec2cd90d55453ec5beed7af460",
+  "ka/ka_GE/natia/medium/ka_GE-natia-medium.onnx.json": "906436d0f8de79fcd65576470b10c7ea937c750f9b6b6dafc72a27cebd4a88f6"
 }

@@ -134,7 +134,7 @@ export default function WorldMap({
       }
     }
     return { projection: nextProjection, path: geoPath(nextProjection) };
-  }, [destination, mode, pan, size, stops, zoom]);
+  }, [destination, mode, pan, panelOpen, size, stops, zoom]);
 
   const points = useMemo(
     () =>

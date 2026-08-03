@@ -1,6 +1,8 @@
 import { useMemo, useState } from "react";
 import { ArrowRight, Compass, Minus, Plus, Shuffle } from "lucide-react";
 import PlannerMap from "./PlannerMap";
+import Changelog from "./Changelog";
+import changelog from "./data/changelog";
 import { destinations, regionsOf } from "./data";
 import { buildItinerary, paces } from "./itinerary";
 
@@ -21,6 +23,7 @@ export default function Planner({ onCompose }) {
   const [focus, setFocus] = useState(null);
   const [days, setDays] = useState(7);
   const [pace, setPace] = useState("equilibre");
+  const [changelogOpen, setChangelogOpen] = useState(false);
 
   const regions = destination ? regionsOf(destination) : [];
 
@@ -210,6 +213,11 @@ export default function Planner({ onCompose }) {
           </p>
         )}
       </section>
+
+      <button type="button" className="planner-changelog-link" onClick={() => setChangelogOpen(true)}>
+        Journal des versions · v{changelog[0].version}
+      </button>
+      {changelogOpen ? <Changelog onClose={() => setChangelogOpen(false)} /> : null}
     </main>
   );
 }

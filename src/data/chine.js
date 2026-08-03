@@ -126,13 +126,14 @@ const cities = [
                 "title": "Dongmen Old Street",
                 "text": "Huîtres grillées, brochettes et desserts cantonais à picorer après la tombée du jour."
           },
-          "speech": { "lang": "zh-CN", "label": "mandarin", "hanzi": "深圳", "roman": "Shēnzhèn" },
+          "speech": { "lang": "zh-CN", "label": "mandarin", "hanzi": "深圳", "roman": "Shēnzhèn", "syllables": "Shēn·zhèn" },
           "foodMoments": [
                 {
                       "title": "Cuisine de rue",
                       "note": "La lumière des comptoirs de Dongmen",
                       "hanzi": "东门小吃",
                       "roman": "Dōngmén xiǎochī",
+                      "syllables": "Dōng·mén xiǎo·chī",
                       "image": asset("food-shenzhen-street"),
                       "rotation": "3deg"
                 },
@@ -141,6 +142,7 @@ const cities = [
                       "note": "La fondue claire des tables de Nanshan",
                       "hanzi": "椰子鸡",
                       "roman": "yēzi jī",
+                      "syllables": "yē·zi jī",
                       "rotation": "-2deg"
                 },
                 {
@@ -148,6 +150,7 @@ const cities = [
                       "note": "Ail, cébette, fin de soirée",
                       "hanzi": "烤生蚝",
                       "roman": "kǎo shēngháo",
+                      "syllables": "kǎo shēng·háo",
                       "image": asset("food-shenzhen-oysters"),
                       "rotation": "1.5deg"
                 }
@@ -203,13 +206,14 @@ const cities = [
                 "title": "Mǐfěn de Guilin",
                 "text": "Nouilles de riz, porc croustillant et condiments, à commander dans une échoppe animée."
           },
-          "speech": { "lang": "zh-CN", "label": "mandarin", "hanzi": "桂林 · 阳朔", "roman": "Guìlín · Yángshuò", "speak": "桂林。阳朔" },
+          "speech": { "lang": "zh-CN", "label": "mandarin", "hanzi": "桂林 · 阳朔", "roman": "Guìlín · Yángshuò", "syllables": "Guì·lín · Yáng·shuò", "speak": "桂林。阳朔" },
           "foodMoments": [
                 {
                       "title": "Mǐfěn de Guilin",
                       "note": "Le bol du petit-déjeuner",
                       "hanzi": "桂林米粉",
                       "roman": "Guìlín mǐfěn",
+                      "syllables": "Guì·lín mǐ·fěn",
                       "image": asset("food-guilin-noodles"),
                       "rotation": "2.5deg"
                 },
@@ -218,6 +222,7 @@ const cities = [
                       "note": "Poisson de la Li mijoté à la bière, à Yangshuo",
                       "hanzi": "啤酒鱼",
                       "roman": "píjiǔ yú",
+                      "syllables": "pí·jiǔ yú",
                       "image": asset("food-guilin-beerfish"),
                       "rotation": "-2.5deg"
                 },
@@ -281,13 +286,14 @@ const cities = [
                 "title": "Xiǎomiàn",
                 "text": "Un bol de nouilles pimentées au petit matin, plus quotidien encore que le hotpot."
           },
-          "speech": { "lang": "zh-CN", "label": "mandarin", "hanzi": "重庆", "roman": "Chóngqìng" },
+          "speech": { "lang": "zh-CN", "label": "mandarin", "hanzi": "重庆", "roman": "Chóngqìng", "syllables": "Chóng·qìng" },
           "foodMoments": [
                 {
                       "title": "Xiǎomiàn",
                       "note": "Nouilles pimentées du matin",
                       "hanzi": "重庆小面",
                       "roman": "Chóngqìng xiǎomiàn",
+                      "syllables": "Chóng·qìng xiǎo·miàn",
                       "image": asset("food-chongqing-noodles"),
                       "rotation": "-2.5deg"
                 },
@@ -296,6 +302,7 @@ const cities = [
                       "note": "Bouillon rouge au suif de bœuf, au bord du Yangtsé",
                       "hanzi": "九宫格火锅",
                       "roman": "jiǔgōnggé huǒguō",
+                      "syllables": "jiǔ·gōng·gé huǒ·guō",
                       "image": asset("food-chongqing-hotpot"),
                       "rotation": "2deg"
                 },
@@ -304,6 +311,7 @@ const cities = [
                       "note": "Nouilles de patate douce, aigres et brûlantes",
                       "hanzi": "酸辣粉",
                       "roman": "suānlàfěn",
+                      "syllables": "suān·là·fěn",
                       "rotation": "-1.5deg"
                 }
           ]
@@ -358,13 +366,14 @@ const cities = [
                 "title": "Ròujiāmó",
                 "text": "Pain plat croustillant garni de viande braisée, idéal autour de Dapiyuan."
           },
-          "speech": { "lang": "zh-CN", "label": "mandarin", "hanzi": "西安", "roman": "Xī'ān" },
+          "speech": { "lang": "zh-CN", "label": "mandarin", "hanzi": "西安", "roman": "Xī'ān", "syllables": "Xī·ān" },
           "foodMoments": [
                 {
                       "title": "Brochettes d’agneau",
                       "note": "Fumée et cumin dans les ruelles",
                       "hanzi": "羊肉串",
                       "roman": "yángròu chuàn",
+                      "syllables": "yáng·ròu chuàn",
                       "image": asset("food-xian-skewers"),
                       "rotation": "3.5deg"
                 },
@@ -373,6 +382,7 @@ const cities = [
                       "note": "Pain plat croustillant, viande braisée",
                       "hanzi": "肉夹馍",
                       "roman": "ròujiāmó",
+                      "syllables": "ròu·jiā·mó",
                       "image": asset("food-xian-roujiamo"),
                       "rotation": "-2deg"
                 },
@@ -381,6 +391,7 @@ const cities = [
                       "note": "Nouilles larges, huile de piment brûlante",
                       "hanzi": "biángbiáng 面",
                       "roman": "biángbiáng miàn",
+                      "syllables": "biáng·biáng miàn",
                       "speak": null,
                       "image": asset("food-xian-biangbiang"),
                       "rotation": "1.5deg"
@@ -436,13 +447,14 @@ const cities = [
                 "title": "Shēngjiān mántou",
                 "text": "Brioches poêlées, croustillantes dessous et pleines de bouillon à l’intérieur."
           },
-          "speech": { "lang": "zh-CN", "label": "mandarin", "hanzi": "上海", "roman": "Shànghǎi" },
+          "speech": { "lang": "zh-CN", "label": "mandarin", "hanzi": "上海", "roman": "Shànghǎi", "syllables": "Shàng·hǎi" },
           "foodMoments": [
                 {
                       "title": "Shēngjiān",
                       "note": "Brioches poêlées, fond croustillant",
                       "hanzi": "生煎",
                       "roman": "shēngjiān",
+                      "syllables": "shēng·jiān",
                       "image": asset("food-shanghai-dumplings"),
                       "rotation": "-3deg"
                 },
@@ -451,6 +463,7 @@ const cities = [
                       "note": "Le bouillon enfermé dans la pâte",
                       "hanzi": "小笼包",
                       "roman": "xiǎolóngbāo",
+                      "syllables": "xiǎo·lóng·bāo",
                       "rotation": "2.5deg"
                 },
                 {
@@ -458,6 +471,7 @@ const cities = [
                       "note": "Nouilles à l’huile de cébette",
                       "hanzi": "葱油拌面",
                       "roman": "cōngyóu bànmiàn",
+                      "syllables": "cōng·yóu bàn·miàn",
                       "rotation": "-1.5deg"
                 }
           ]
@@ -512,13 +526,14 @@ const cities = [
                 "title": "Nouilles de Suzhou",
                 "text": "Bouillon clair, garnitures de saison et service matinal près de Shantang Street."
           },
-          "speech": { "lang": "zh-CN", "label": "mandarin", "hanzi": "苏州", "roman": "Sūzhōu" },
+          "speech": { "lang": "zh-CN", "label": "mandarin", "hanzi": "苏州", "roman": "Sūzhōu", "syllables": "Sū·zhōu" },
           "foodMoments": [
                 {
                       "title": "Nouilles de Suzhou",
                       "note": "Bouillon clair et garniture de saison",
                       "hanzi": "苏式汤面",
                       "roman": "Sūshì tāngmiàn",
+                      "syllables": "Sū·shì tāng·miàn",
                       "image": asset("food-suzhou-noodles"),
                       "rotation": "2.5deg"
                 },
@@ -527,6 +542,7 @@ const cities = [
                       "note": "Sucré-acide, taillé en losanges",
                       "hanzi": "松鼠鳜鱼",
                       "roman": "sōngshǔ guìyú",
+                      "syllables": "sōng·shǔ guì·yú",
                       "rotation": "-2deg"
                 },
                 {
@@ -534,6 +550,7 @@ const cities = [
                       "note": "Sucré de fin de marche, plié dans un papier",
                       "hanzi": "桂花糕",
                       "roman": "guìhuā gāo",
+                      "syllables": "guì·huā gāo",
                       "rotation": "1.5deg"
                 }
           ]

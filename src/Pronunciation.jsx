@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { Volume2 } from "lucide-react";
-import { pronunciationAudio } from "./pronunciationAudio";
+import { pronunciationAudio, pronunciationIPA } from "./pronunciationAudio";
 
 // Deux façons de dire un nom, dans cet ordre :
 //   1. un clip pré-rendu par Piper (moteur neuronal local, cf.
@@ -9,6 +10,10 @@ import { pronunciationAudio } from "./pronunciationAudio";
 //      couvre ce que Piper ne sait pas dire — à ce jour le cantonais.
 // Dans les deux cas : aucune clé d'API, aucun appel réseau à l'exécution.
 const synth = typeof window === "undefined" ? null : window.speechSynthesis;
+
+// Le temps de lire le nom avant que la voix ne parte : sans ce répit, la modale
+// s'ouvre et l'énoncé est déjà fini, la surbrillance n'a rien eu à suivre.
+const START_DELAY = 900;
 
 // Un seul bouton « écouter » à la fois : en démarrer un coupe net celui qui
 // jouait déjà, qu'il vienne du clip ou de la synthèse, sur n'importe quelle
@@ -90,11 +95,125 @@ function useVoices(needed) {
   return voices;
 }
 
-export default function Pronunciation({ hanzi, roman, speak, lang = "zh-CN", label, variant = "dish" }) {
+// Découpe un mot (ou une romanisation) en syllabes affichables : `·` marque une
+// coupure à l'intérieur d'un mot (« Pa·ris »), « espace·espace » sépare deux
+// mots d'un même nom composé (« Guìlín · Yángshuò », déjà la convention pour
+// ces noms-là), et un simple espace sépare deux mots ordinaires. On garde les
+// séparateurs tels quels : ça évite d'avoir à deviner lequel des trois cas on
+// affiche, l'espacement d'origine fait le travail.
+function splitSyllables(text) {
+  return text
+    .split(/(\s*·\s*|\s+)/)
+    .filter((part) => part !== "")
+    .map((part) => ({ text: part, isGap: /^[\s·]+$/.test(part) }));
+}
+
+// Plein écran, le temps de l'énoncé : le nom se lit syllabe par syllabe pendant
+// qu'on l'entend, avec une teinte d'accent qui suit la syllabe en cours quand on
+// a un minutage fiable (le clip Piper — pour le repli speechSynthesis, tout
+// s'allume d'un bloc plutôt que de faire semblant de suivre). On y montre la
+// romanisation quand elle existe (c'est elle qui se prononce), sinon l'écrit tel
+// quel (français, italien : déjà en alphabet latin), et l'IPA générée par
+// espeak-ng en repère de référence quand elle est disponible.
+function PronunciationOverlay({ hanzi, roman, syllables, ipa, lang, label, audioEl, onDismiss }) {
+  useEffect(() => {
+    const onKeyDown = (event) => {
+      if (event.key === "Escape") onDismiss();
+    };
+    document.addEventListener("keydown", onKeyDown);
+    // Le scroll de la page derrière ne doit pas continuer sous la modale.
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.removeEventListener("keydown", onKeyDown);
+      document.body.style.overflow = previousOverflow;
+    };
+  }, [onDismiss]);
+
+  const primary = roman ?? hanzi;
+  const parts = useMemo(() => splitSyllables(syllables ?? primary), [syllables, primary]);
+  const weights = useMemo(
+    () => parts.map((part) => (part.isGap ? 0 : [...part.text].length)),
+    [parts],
+  );
+  const totalWeight = weights.reduce((sum, weight) => sum + weight, 0);
+
+  // Sans clip (repli speechSynthesis), pas de minutage à suivre : -1 signifie
+  // "tout est actif d'un coup" plutôt que de faire avancer un curseur fictif.
+  const [activeIndex, setActiveIndex] = useState(audioEl ? 0 : -1);
+
+  useEffect(() => {
+    if (!audioEl || !totalWeight) return undefined;
+    let frame;
+    const tick = () => {
+      const { currentTime, duration } = audioEl;
+      if (Number.isFinite(duration) && duration > 0) {
+        const target = (currentTime / duration) * totalWeight;
+        let cumulative = 0;
+        let found = 0;
+        for (let index = 0; index < weights.length; index += 1) {
+          cumulative += weights[index];
+          found = index;
+          if (target < cumulative) break;
+        }
+        setActiveIndex(found);
+      }
+      frame = requestAnimationFrame(tick);
+    };
+    frame = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(frame);
+  }, [audioEl, weights, totalWeight]);
+
+  let seen = -1;
+
+  return createPortal(
+    <div
+      className="say-overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-label={`Prononciation de ${primary}`}
+      onClick={onDismiss}
+    >
+      <p className="sr-only">{`Prononciation : ${primary}`}</p>
+      {label ? (
+        <span className="say-overlay-label" aria-hidden="true">{label}</span>
+      ) : null}
+      <p
+        className="say-overlay-spelling"
+        aria-hidden="true"
+        lang={roman ? undefined : lang}
+      >
+        {parts.map((part, index) => {
+          if (part.isGap) return <span key={index}>{part.text}</span>;
+          seen += 1;
+          const state =
+            activeIndex === -1 ? "active" : seen === activeIndex ? "active" : seen < activeIndex ? "spoken" : "pending";
+          return (
+            <span
+              key={index}
+              className={`say-overlay-syllable say-overlay-syllable--${state}`}
+              style={{ animationDelay: `${seen * 0.05}s` }}
+            >
+              {part.text}
+            </span>
+          );
+        })}
+      </p>
+      {ipa ? <p className="say-overlay-ipa" aria-hidden="true">{`/${ipa}/`}</p> : null}
+      {roman ? (
+        <p className="say-overlay-hanzi" aria-hidden="true" lang={lang}>{hanzi}</p>
+      ) : null}
+    </div>,
+    document.body,
+  );
+}
+
+export default function Pronunciation({ hanzi, roman, syllables, speak, lang = "zh-CN", label, variant = "dish" }) {
   // `speak: null` = un nom qu'aucun moteur ne sait dire : on l'écrit, sans plus.
   const mute = speak === null;
   const spoken = speak ?? hanzi;
   const clip = mute ? undefined : pronunciationAudio[`${normalise(lang)}|${spoken}`];
+  const ipa = mute ? undefined : pronunciationIPA[`${normalise(lang)}|${spoken}`];
 
   // Calculée même quand un clip existe : sert de repli si le clip échoue à jouer.
   const voices = useVoices(!mute);
@@ -108,15 +227,24 @@ export default function Pronunciation({ hanzi, roman, speak, lang = "zh-CN", lab
   // Sans référence conservée, Chrome et Safari collectent l'énoncé en cours de lecture.
   const utteranceRef = useRef(null);
   const retryRef = useRef(0);
+  // Le nom s'affiche d'abord, la voix ne part qu'après ce délai : lancée tout de
+  // suite, elle a fini avant que l'œil n'ait rejoint l'oreille, et la surbrillance
+  // syllabe par syllabe n'a rien à montrer.
+  const startRef = useRef(0);
   // Cette instance est-elle celle qui parle actuellement via speechSynthesis (le
   // singleton partagé) ? Sert à ne pas annuler la lecture d'une autre instance.
   const isSpeakingRef = useRef(false);
   const stopThisInstanceRef = useRef(() => {
+    window.clearTimeout(startRef.current);
     audioRef.current?.pause();
     if (isSpeakingRef.current) {
       synth?.cancel();
       isSpeakingRef.current = false;
     }
+    // `pause()` ne déclenche pas `ended` : sans ça, une instance coupée par la
+    // prise de relais d'une autre resterait "is-speaking" — et sa modale plein
+    // écran, ouverte à l'écran, ne se refermerait jamais.
+    setSpeaking(false);
   });
 
   useEffect(
@@ -147,6 +275,10 @@ export default function Pronunciation({ hanzi, roman, speak, lang = "zh-CN", lab
     let audio = audioRef.current;
     if (!audio) {
       audio = new Audio(clip);
+      // Piper parle un peu vite pour l'exercice : ralentir légèrement laisse le
+      // temps de suivre la surbrillance syllabe par syllabe plutôt que de la voir
+      // sauter d'un bout à l'autre du mot.
+      audio.playbackRate = 0.85;
       audio.addEventListener("ended", () => {
         setSpeaking(false);
         releasePlayback(stopThisInstanceRef.current);
@@ -164,11 +296,14 @@ export default function Pronunciation({ hanzi, roman, speak, lang = "zh-CN", lab
     // au début plutôt que d'empiler les lectures.
     audio.currentTime = 0;
     setSpeaking(true);
-    audio.play().catch(() => {
-      setSpeaking(false);
-      releasePlayback(stopThisInstanceRef.current);
-      if (voice) synthesise();
-    });
+    window.clearTimeout(startRef.current);
+    startRef.current = window.setTimeout(() => {
+      audio.play().catch(() => {
+        setSpeaking(false);
+        releasePlayback(stopThisInstanceRef.current);
+        if (voice) synthesise();
+      });
+    }, START_DELAY);
   };
 
   const synthesise = () => {
@@ -199,13 +334,17 @@ export default function Pronunciation({ hanzi, roman, speak, lang = "zh-CN", lab
     isSpeakingRef.current = true;
 
     window.clearTimeout(retryRef.current);
-    if (synth.speaking || synth.pending) {
-      // Chrome avale l'énoncé quand speak() suit cancel() dans le même tick.
-      synth.cancel();
-      retryRef.current = window.setTimeout(() => synth.speak(utterance), 60);
-    } else {
-      synth.speak(utterance);
-    }
+    window.clearTimeout(startRef.current);
+    // Même délai de lecture que pour les clips Piper : voir plus haut.
+    startRef.current = window.setTimeout(() => {
+      if (synth.speaking || synth.pending) {
+        // Chrome avale l'énoncé quand speak() suit cancel() dans le même tick.
+        synth.cancel();
+        retryRef.current = window.setTimeout(() => synth.speak(utterance), 60);
+      } else {
+        synth.speak(utterance);
+      }
+    }, START_DELAY);
   };
 
   // On n'annonce la langue que si ce qu'on va entendre est bien celle-là : le
@@ -214,18 +353,37 @@ export default function Pronunciation({ hanzi, roman, speak, lang = "zh-CN", lab
   const family = equivalents[normalise(lang)] ?? [normalise(lang)];
   const exact = clip ? true : family.includes(normalise(voice.lang));
 
+  const dismissOverlay = () => {
+    stopThisInstanceRef.current();
+    releasePlayback(stopThisInstanceRef.current);
+  };
+
   return (
-    <button
-      type="button"
-      className={`say say-${variant} ${speaking ? "is-speaking" : ""}`}
-      onClick={clip ? playClip : synthesise}
-      // On annonce la romanisation plutôt que les sinogrammes : sans balise
-      // `lang` sur un aria-label, un lecteur d'écran lirait le hanzi avec les
-      // règles phonétiques du français.
-      aria-label={`Écouter « ${roman ?? hanzi} »${exact && label ? ` en ${label}` : ""}`}
-    >
-      <Volume2 size={12} aria-hidden="true" />
-      {written}
-    </button>
+    <>
+      <button
+        type="button"
+        className={`say say-${variant} ${speaking ? "is-speaking" : ""}`}
+        onClick={clip ? playClip : synthesise}
+        // On annonce la romanisation plutôt que les sinogrammes : sans balise
+        // `lang` sur un aria-label, un lecteur d'écran lirait le hanzi avec les
+        // règles phonétiques du français.
+        aria-label={`Écouter « ${roman ?? hanzi} »${exact && label ? ` en ${label}` : ""}`}
+      >
+        <Volume2 size={12} aria-hidden="true" />
+        {written}
+      </button>
+      {speaking ? (
+        <PronunciationOverlay
+          hanzi={hanzi}
+          roman={roman}
+          syllables={syllables}
+          ipa={exact ? ipa : null}
+          lang={lang}
+          label={exact ? label : null}
+          audioEl={clip ? audioRef.current : null}
+          onDismiss={dismissOverlay}
+        />
+      ) : null}
+    </>
   );
 }
