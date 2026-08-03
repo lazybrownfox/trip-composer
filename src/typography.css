@@ -30,9 +30,18 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Necto Mono";
+  src: url("/fonts/NectoMono-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
 :root {
   --font-ui: "Mattone", sans-serif;
   --font-display: "Ortica Linear", serif;
+  --font-mono: "Necto Mono", monospace;
   --serif: var(--font-display);
   font-family: var(--font-ui);
 }

@@ -63,7 +63,6 @@ export default function Planner({ onCompose }) {
         </span>
         <span>
           <strong>Roote</strong>
-          <small>Le cadre du voyage, pas le programme</small>
         </span>
       </header>
 

@@ -3,6 +3,14 @@
 // à chaque commit notable.
 const changelog = [
   {
+    version: "0.2.1",
+    date: "2026-08-03",
+    items: [
+      "Nouveau titre « Roote, travel planner » et logo débarrassé de sa baseline.",
+      "Wordmark en Necto Mono (Collletttivo, licence OFL).",
+    ],
+  },
+  {
     version: "0.2.0",
     date: "2026-08-03",
     items: [

@@ -3,6 +3,12 @@
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/). Reflété dans
 l'app via `src/data/changelog.js` (lien discret en bas de l'accueil).
 
+## [0.2.1] - 2026-08-03
+
+### Modifié
+- Titre de l'app → « Roote, travel planner » (au lieu de « Chine, 14 jours sur les rails »).
+- Logo : baseline retirée, wordmark en Necto Mono (Collletttivo, OFL) au lieu d'Ortica Linear.
+
 ## [0.2.0] - 2026-08-03
 
 ### Ajouté
