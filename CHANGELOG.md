@@ -3,6 +3,21 @@
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/). Reflété dans
 l'app via `src/data/changelog.js` (lien discret en bas de l'accueil).
 
+## [0.3.0] - 2026-08-03
+
+### Ajouté
+- Le composeur (`Planner.jsx`) devient un stepper à 5 étapes (lieu, cadrage, durée, rythme, départ) au lieu d'un long formulaire à une seule vue.
+- Carte du monde du planificateur : choisir un pays y zoome désormais (`PlannerMap.jsx`, calcul de `zoom` via `path.bounds()`), et chaque pays n'affiche plus que sa masse continentale principale (`mainlandOnly`, filtre les enclaves/îles éloignées d'un `MultiPolygon`).
+
+### Modifié
+- Écran de calcul : nouvelle animation d'entrée des cartes (pile en éventail, arrivée de loin très floue puis mise au point par paliers façon révélation d'image IA), cadencée sur 6 secondes avec un tempo mieux étalé (`ComputingScreen.jsx`, `.computing-card` / `@keyframes computing-card-in`).
+- Les cartes de l'écran de calcul affichent la photo réelle de chaque ville (réutilise `stop.image`, déjà présent sur chaque étape) au lieu du sceau et du nom seuls, dans un cadre façon polaroïd « à goûter » sans transcription audio.
+- Fond de l'écran de calcul simplifié en aplat `--raya-paper` (l'ancien voile flouté/saturé laissait transparaître la couleur du pays sélectionné en arrière-plan).
+- « Entrer dans le chapitre » renommé « Découvrir la ville » (`CityMap.jsx`).
+
+### Corrigé
+- Flash d'écran à la fin du calcul : `App.jsx` précharge désormais la carte du voyage (même `WorldMap`, même clé) derrière l'écran de calcul avant la révélation, au lieu de la démonter/remonter au moment de basculer — la fiche de la première ville apparaît en glissade sur une carte déjà stabilisée.
+
 ## [0.2.2] - 2026-08-03
 
 ### Corrigé

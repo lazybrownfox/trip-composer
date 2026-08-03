@@ -3,6 +3,19 @@
 // à chaque commit notable.
 const changelog = [
   {
+    version: "0.3.0",
+    date: "2026-08-03",
+    items: [
+      "Le composeur devient un stepper (lieu → cadrage → durée → rythme → départ), une étape à la fois, plutôt qu'un long formulaire.",
+      "Sur la carte du monde du planificateur, choisir un pays y zoome désormais (au lieu de rester sur la vue globale) et n'affiche plus que sa masse continentale principale.",
+      "Écran de calcul : les cartes des villes arrivent maintenant de très loin, floues, en pile légèrement éventail — un effet façon révélation d'image IA — cadencé sur 6 secondes avec un tempo mieux étalé.",
+      "Ces cartes affichent désormais une vraie photo de chaque ville (façon carte polaroïd « à goûter ») plutôt qu'un simple sceau et un nom.",
+      "Correction du flash d'écran à la fin du calcul : la carte du voyage est désormais préchargée derrière l'écran de calcul, si bien que le parcours apparaît déjà stabilisé, avec la fiche de la première ville qui glisse en place.",
+      "Le fond de l'écran de calcul est simplifié en aplat uni (l'ancien effet de flou laissait transparaître la couleur du pays sélectionné).",
+      "« Entrer dans le chapitre » renommé « Découvrir la ville » sur la carte de ville.",
+    ],
+  },
+  {
     version: "0.2.2",
     date: "2026-08-03",
     items: [

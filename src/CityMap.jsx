@@ -201,7 +201,7 @@ export default function CityMap({ stop, index, onExit, onOpenStory, origin }) {
           ))}
         </ol>
         <button type="button" className="city-story-cta" onClick={() => onOpenStory("ambience")}>
-          <BookOpen size={15} /> Entrer dans le chapitre
+          <BookOpen size={15} /> Découvrir la ville
         </button>
         <small className="city-map-credit">© OpenStreetMap · CARTO</small>
       </aside>

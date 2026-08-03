@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { ArrowLeft, RefreshCw } from "lucide-react";
 import CityMap from "./CityMap";
 import CityStory from "./CityStory";
+import ComputingScreen from "./ComputingScreen";
 import DestinationDrawer from "./DestinationDrawer";
 import Planner from "./Planner";
 import WorldMap from "./WorldMap";
@@ -9,6 +10,7 @@ import { buildItinerary } from "./itinerary";
 
 export default function App() {
   const [brief, setBrief] = useState(null);
+  const [pendingBrief, setPendingBrief] = useState(null);
   const [selectedId, setSelectedId] = useState(null);
   const [drawerOpen, setDrawerOpen] = useState(true);
   const [cityFocused, setCityFocused] = useState(false);
@@ -20,18 +22,35 @@ export default function App() {
     [brief],
   );
 
+  const pendingItinerary = useMemo(
+    () => (pendingBrief ? buildItinerary(pendingBrief.destination, pendingBrief) : null),
+    [pendingBrief],
+  );
+
   const compose = (nextBrief) => {
-    const nextItinerary = buildItinerary(nextBrief.destination, nextBrief);
-    setBrief(nextBrief);
-    setSelectedId(nextItinerary.stops[0]?.id ?? null);
+    setPendingBrief(nextBrief);
+  };
+
+  const finishCompose = () => {
+    setBrief(pendingBrief);
+    setSelectedId(pendingItinerary?.stops[0]?.id ?? null);
     setDrawerOpen(true);
     setCityFocused(false);
     setStoryEntry(null);
+    setPendingBrief(null);
   };
 
-  if (!itinerary) return <Planner onCompose={compose} />;
+  // Preload the destination map behind the computing screen (keyed identically to the
+  // final render) so the reveal swaps in an already-laid-out map instead of a fresh,
+  // briefly-unsized one.
+  const activeBrief = itinerary ? brief : pendingBrief;
+  const activeItinerary = itinerary ?? pendingItinerary;
 
-  const { stops, destination } = itinerary;
+  if (!activeItinerary) {
+    return <Planner onCompose={compose} />;
+  }
+
+  const { stops, destination } = activeItinerary;
   const selectedStop = stops.find((stop) => stop.id === selectedId) ?? stops[0];
   const selectedIndex = stops.findIndex((stop) => stop.id === selectedStop.id);
 
@@ -55,110 +74,131 @@ export default function App() {
     setCityFocused(true);
   };
 
-  const focusName = brief.focus
-    ? destination.regions?.find((region) => region.id === brief.focus)?.name
+  const focusName = activeBrief.focus
+    ? destination.regions?.find((region) => region.id === activeBrief.focus)?.name
     : null;
 
   return (
-    <main className="map-only-app">
-      <header className="topbar">
-        <a className="brand" href="#top" aria-label="Retour à la carte">
-          <span className="seal" aria-hidden="true">{destination.seal}</span>
-          <span>
-            <strong>{focusName ?? destination.country}</strong>
-            <small>
-              {itinerary.days} jours · {stops.length} étape{stops.length > 1 ? "s" : ""}
-            </small>
-          </span>
-        </a>
-        <div className="topbar-actions">
-          <button type="button" onClick={() => setBrief(null)}>
-            <ArrowLeft size={13} /> Changer de voyage
-          </button>
-        </div>
-      </header>
-
-      <section
-        className={`hero map-hero ${drawerOpen ? "story-open" : ""} ${cityFocused ? "city-focused" : ""}`}
-        id="top"
-      >
-        <WorldMap
-          key={`${destination.id}-${brief.focus ?? "all"}-${itinerary.days}-${brief.pace}`}
-          stops={stops}
-          destination={destination}
-          selectedStop={selectedStop}
-          onSelect={selectMapStop}
-          panelOpen={drawerOpen}
-          cityFocused={cityFocused}
-          onOriginChange={setCityOrigin}
-        />
-
-        {cityFocused ? (
-          <CityMap
-            key={selectedStop.id}
-            stop={selectedStop}
-            index={selectedIndex}
-            onExit={() => setCityFocused(false)}
-            onOpenStory={setStoryEntry}
-            origin={cityOrigin}
-          />
+    <>
+      <main className={`map-only-app${itinerary ? "" : " is-preloading"}`}>
+        {itinerary ? (
+          <header className="topbar">
+            <a className="brand" href="#top" aria-label="Retour à la carte">
+              <span className="seal" aria-hidden="true">{destination.seal}</span>
+              <span>
+                <strong>{focusName ?? destination.country}</strong>
+                <small>
+                  {itinerary.days} jours · {stops.length} étape{stops.length > 1 ? "s" : ""}
+                </small>
+              </span>
+            </a>
+            <div className="topbar-actions">
+              <button type="button" onClick={() => setBrief(null)}>
+                <ArrowLeft size={13} /> Changer de voyage
+              </button>
+            </div>
+          </header>
         ) : null}
 
-        <div className="map-selection" aria-live="polite">
-          <span>{String(selectedIndex + 1).padStart(2, "0")}</span>
-          <div>
-            <small>{selectedStop.days}</small>
-            <strong>{selectedStop.city}</strong>
-            <p>{selectedStop.subtitle}</p>
-          </div>
-        </div>
+        <section
+          className={`hero map-hero ${drawerOpen ? "story-open" : ""} ${cityFocused ? "city-focused" : ""}`}
+          id="top"
+        >
+          <WorldMap
+            key={`${destination.id}-${activeBrief.focus ?? "all"}-${activeItinerary.days}-${activeBrief.pace}`}
+            stops={stops}
+            destination={destination}
+            selectedStop={selectedStop}
+            onSelect={itinerary ? selectMapStop : undefined}
+            panelOpen={itinerary ? drawerOpen : false}
+            cityFocused={itinerary ? cityFocused : false}
+            onOriginChange={setCityOrigin}
+          />
 
-        <div className="hero-rail" aria-label="Progression du voyage">
-          {stops.map((stop, index) => (
-            <button
-              key={stop.id}
-              type="button"
-              className={stop.id === selectedStop.id ? "active" : ""}
-              onClick={() => selectMapStop(stop.id)}
-              aria-label={`Voir ${stop.city}`}
-            >
-              <span>{index + 1}</span>
-              <small>{stop.city.split(" · ")[0]}</small>
-            </button>
-          ))}
-        </div>
+          {itinerary && cityFocused ? (
+            <CityMap
+              key={selectedStop.id}
+              stop={selectedStop}
+              index={selectedIndex}
+              onExit={() => setCityFocused(false)}
+              onOpenStory={setStoryEntry}
+              origin={cityOrigin}
+            />
+          ) : null}
 
-        {drawerOpen && !cityFocused ? (
-          <DestinationDrawer
-            key={selectedStop.id}
+          {itinerary ? (
+            <>
+              <div className="map-selection" aria-live="polite">
+                <span>{String(selectedIndex + 1).padStart(2, "0")}</span>
+                <div>
+                  <small>{selectedStop.days}</small>
+                  <strong>{selectedStop.city}</strong>
+                  <p>{selectedStop.subtitle}</p>
+                </div>
+              </div>
+
+              <div className="hero-rail" aria-label="Progression du voyage">
+                {stops.map((stop, index) => (
+                  <button
+                    key={stop.id}
+                    type="button"
+                    className={stop.id === selectedStop.id ? "active" : ""}
+                    onClick={() => selectMapStop(stop.id)}
+                    aria-label={`Voir ${stop.city}`}
+                  >
+                    <span>{index + 1}</span>
+                    <small>{stop.city.split(" · ")[0]}</small>
+                  </button>
+                ))}
+              </div>
+
+              {drawerOpen && !cityFocused ? (
+                <DestinationDrawer
+                  key={selectedStop.id}
+                  stop={selectedStop}
+                  index={selectedIndex}
+                  count={stops.length}
+                  onClose={() => setDrawerOpen(false)}
+                  onPrevious={() => moveSelection(-1)}
+                  onNext={() => moveSelection(1)}
+                  onExplore={() => setCityFocused(true)}
+                  onOpenStory={setStoryEntry}
+                />
+              ) : !cityFocused ? (
+                <button className="drawer-reopen" type="button" onClick={() => setDrawerOpen(true)}>
+                  Découvrir {selectedStop.city}
+                </button>
+              ) : null}
+            </>
+          ) : null}
+        </section>
+
+        {itinerary && storyEntry ? (
+          <CityStory
+            key={`${selectedStop.id}-${storyEntry}`}
             stop={selectedStop}
             index={selectedIndex}
             count={stops.length}
-            onClose={() => setDrawerOpen(false)}
-            onPrevious={() => moveSelection(-1)}
-            onNext={() => moveSelection(1)}
-            onExplore={() => setCityFocused(true)}
-            onOpenStory={setStoryEntry}
+            country={focusName ?? destination.country}
+            entry={storyEntry}
+            onClose={() => setStoryEntry(null)}
+            onNext={continueStory}
           />
-        ) : !cityFocused ? (
-          <button className="drawer-reopen" type="button" onClick={() => setDrawerOpen(true)}>
-            Découvrir {selectedStop.city}
-          </button>
         ) : null}
-      </section>
+      </main>
 
-      {storyEntry ? (
-        <CityStory
-          key={`${selectedStop.id}-${storyEntry}`}
-          stop={selectedStop}
-          index={selectedIndex}
-          count={stops.length}
-          country={focusName ?? destination.country}
-          entry={storyEntry}
-          onClose={() => setStoryEntry(null)}
-          onNext={continueStory}
-        />
+      {!itinerary ? (
+        <>
+          <Planner onCompose={compose} />
+          {pendingBrief && pendingItinerary ? (
+            <ComputingScreen
+              itinerary={pendingItinerary}
+              destination={pendingBrief.destination}
+              onDone={finishCompose}
+            />
+          ) : null}
+        </>
       ) : null}
-    </main>
+    </>
   );
 }
