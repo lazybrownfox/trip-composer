@@ -1,0 +1,127 @@
+@font-face {
+  font-family: "Mattone";
+  src: url("/fonts/Mattone-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Mattone";
+  src: url("/fonts/Mattone-Bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Ortica Linear";
+  src: url("/fonts/OrticaLinear-Light.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Ortica Linear";
+  src: url("/fonts/OrticaLinear-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --font-ui: "Mattone", sans-serif;
+  --font-display: "Ortica Linear", serif;
+  --serif: var(--font-display);
+  font-family: var(--font-ui);
+}
+
+body,
+button,
+input,
+textarea,
+select,
+.city-story,
+.city-map-layer,
+.map-dots text {
+  font-family: var(--font-ui);
+}
+
+h1,
+h2,
+h3,
+.brand strong,
+.drawer-city h2,
+.polaroid strong,
+.train-card-copy strong,
+.map-selection strong,
+.city-map-heading h1,
+.city-story-title h1,
+.city-story-title p,
+.story-chapter-number,
+.story-lead,
+.story-caption h2,
+.city-story-next h2 {
+  font-family: var(--font-display);
+  font-weight: 300;
+}
+
+.map-city-label,
+.map-city-label strong,
+.map-city-label small,
+.city-map-index,
+.city-map-index strong,
+.city-map-poi,
+.city-map-poi strong,
+.story-map-dock,
+.story-map-dock strong {
+  font-family: var(--font-ui);
+}
+
+.map-dots .map-dot .dot-halo {
+  fill: #faf9f6;
+  stroke: #191a19;
+  stroke-width: 1.6;
+}
+
+.map-dots .map-dot.active .dot-halo {
+  fill: #191a19;
+  stroke: #faf9f6;
+  stroke-width: 2;
+}
+
+.map-dots .map-dot text {
+  fill: #191a19;
+  font-family: var(--font-ui);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: -.04em;
+}
+
+.map-dots .map-dot.active text {
+  fill: #faf9f6;
+}
+
+.city-map-zoom-divider {
+  inline-size: 1px;
+  min-inline-size: 1px;
+  block-size: 20px;
+  flex: 0 0 1px;
+  margin-inline: 4px;
+  background: rgba(25, 26, 25, .18);
+}
+
+.city-map-zoom .city-map-reset {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  inline-size: auto;
+  padding-inline: 10px 12px;
+  border-radius: 999px;
+  font-family: var(--font-ui);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}

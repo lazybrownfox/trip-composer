@@ -1,0 +1,210 @@
+import { useEffect, useMemo, useRef, useState } from "react";
+import { ArrowLeft, BookOpen, LocateFixed, MapPin, Minus, Plus } from "lucide-react";
+
+const TILE_SIZE = 256;
+
+function toWorld([latitude, longitude], zoom) {
+  const scale = TILE_SIZE * 2 ** zoom;
+  const sine = Math.min(Math.max(Math.sin((latitude * Math.PI) / 180), -0.9999), 0.9999);
+  return {
+    x: ((longitude + 180) / 360) * scale,
+    y: (0.5 - Math.log((1 + sine) / (1 - sine)) / (4 * Math.PI)) * scale,
+  };
+}
+
+function toCoordinates({ x, y }, zoom) {
+  const scale = TILE_SIZE * 2 ** zoom;
+  const longitude = (x / scale) * 360 - 180;
+  const mercator = Math.PI - (2 * Math.PI * y) / scale;
+  const latitude = (180 / Math.PI) * Math.atan(Math.sinh(mercator));
+  return [latitude, longitude];
+}
+
+export default function CityMap({ stop, index, onExit, onOpenStory, origin }) {
+  const canvasRef = useRef(null);
+  const dragRef = useRef(null);
+  const story = stop;
+  const [size, setSize] = useState({ width: 1440, height: 900 });
+  const [center, setCenter] = useState(story.center);
+  const [zoom, setZoom] = useState(story.cityZoom);
+  const [dragging, setDragging] = useState(false);
+
+  useEffect(() => {
+    const element = canvasRef.current;
+    if (!element) return undefined;
+    const observer = new ResizeObserver(([entry]) => {
+      setSize({ width: entry.contentRect.width, height: entry.contentRect.height });
+    });
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, []);
+
+  const { tiles, poiPoints } = useMemo(() => {
+    const centerWorld = toWorld(center, zoom);
+    const left = centerWorld.x - size.width / 2;
+    const top = centerWorld.y - size.height / 2;
+    const tileCount = 2 ** zoom;
+    const minX = Math.floor(left / TILE_SIZE) - 1;
+    const maxX = Math.floor((left + size.width) / TILE_SIZE) + 1;
+    const minY = Math.max(0, Math.floor(top / TILE_SIZE) - 1);
+    const maxY = Math.min(tileCount - 1, Math.floor((top + size.height) / TILE_SIZE) + 1);
+    const nextTiles = [];
+
+    for (let tileY = minY; tileY <= maxY; tileY += 1) {
+      for (let tileX = minX; tileX <= maxX; tileX += 1) {
+        const wrappedX = ((tileX % tileCount) + tileCount) % tileCount;
+        nextTiles.push({
+          key: `${zoom}-${tileX}-${tileY}`,
+          url: `https://a.basemaps.cartocdn.com/light_nolabels/${zoom}/${wrappedX}/${tileY}.png`,
+          left: tileX * TILE_SIZE - left,
+          top: tileY * TILE_SIZE - top,
+        });
+      }
+    }
+
+    return {
+      tiles: nextTiles,
+      poiPoints: story.pois.map((poi) => {
+        const world = toWorld(poi.coordinates, zoom);
+        return {
+          ...poi,
+          x: world.x - centerWorld.x + size.width / 2,
+          y: world.y - centerWorld.y + size.height / 2,
+        };
+      }),
+    };
+  }, [center, size, story, zoom]);
+
+  const startDrag = (event) => {
+    if (event.button !== 0) return;
+    dragRef.current = {
+      x: event.clientX,
+      y: event.clientY,
+      centerWorld: toWorld(center, zoom),
+    };
+    setDragging(true);
+    event.currentTarget.setPointerCapture(event.pointerId);
+  };
+
+  const moveDrag = (event) => {
+    if (!dragRef.current) return;
+    const world = {
+      x: dragRef.current.centerWorld.x - (event.clientX - dragRef.current.x),
+      y: dragRef.current.centerWorld.y - (event.clientY - dragRef.current.y),
+    };
+    setCenter(toCoordinates(world, zoom));
+  };
+
+  const stopDrag = (event) => {
+    if (!dragRef.current) return;
+    dragRef.current = null;
+    setDragging(false);
+    if (event.currentTarget.hasPointerCapture(event.pointerId)) {
+      event.currentTarget.releasePointerCapture(event.pointerId);
+    }
+  };
+
+  const changeZoom = (direction) => {
+    setZoom((current) => Math.min(Math.max(current + direction, 4), 18));
+  };
+
+  const resetView = () => {
+    setCenter([...story.center]);
+    setZoom(story.cityZoom);
+  };
+
+  return (
+    <section
+      className={`city-map-layer atmosphere-${story.atmosphere}`}
+      aria-label={`Plan de ${stop.city}`}
+      style={{
+        "--city-entry-x": `${origin?.x ?? size.width / 2}px`,
+        "--city-entry-y": `${origin?.y ?? size.height / 2}px`,
+      }}
+    >
+      <div
+        className={`city-map-canvas ${dragging ? "is-dragging" : ""}`}
+        ref={canvasRef}
+        onPointerDown={startDrag}
+        onPointerMove={moveDrag}
+        onPointerUp={stopDrag}
+        onPointerCancel={stopDrag}
+        onWheel={(event) => {
+          event.preventDefault();
+          changeZoom(event.deltaY < 0 ? 1 : -1);
+        }}
+      >
+        <div className="city-map-tiles" aria-hidden="true">
+          {tiles.map((tile) => (
+            <img
+              key={tile.key}
+              src={tile.url}
+              alt=""
+              draggable="false"
+              style={{ left: tile.left, top: tile.top }}
+            />
+          ))}
+        </div>
+        <div className="city-map-pois">
+          {poiPoints.map((poi, poiIndex) => (
+            <div
+              className={`city-map-poi poi-${poiIndex + 1}`}
+              key={poi.name}
+              style={{ left: poi.x, top: poi.y }}
+            >
+              <span>{String(poiIndex + 1).padStart(2, "0")}</span>
+              <div>
+                <strong>{poi.name}</strong>
+                <small>{poi.note}</small>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div className="city-map-vignette" aria-hidden="true" />
+      <div className="city-map-fog" aria-hidden="true" />
+
+      <div className="city-map-zoom" aria-label="Zoom du plan">
+        <button type="button" onClick={() => changeZoom(1)} aria-label="Zoomer"><Plus size={15} /></button>
+        <span>{zoom}</span>
+        <button type="button" onClick={() => changeZoom(-1)} aria-label="Dézoomer"><Minus size={15} /></button>
+        <span className="city-map-zoom-divider" aria-hidden="true" />
+        <button className="city-map-reset" type="button" onClick={resetView}>
+          <LocateFixed size={14} /> Recentrer
+        </button>
+      </div>
+
+      <header className="city-map-heading">
+        <button type="button" onClick={onExit} className="city-map-back">
+          <ArrowLeft size={15} /> Itinéraire
+        </button>
+        <span>Étape {String(index + 1).padStart(2, "0")}</span>
+        <h1>{stop.city}</h1>
+        <p>{story.intro}</p>
+      </header>
+
+      <aside className="city-map-index" aria-label="Lieux du chapitre">
+        <div className="city-map-index-title">
+          <MapPin size={14} />
+          <span>Le plan de la ville</span>
+        </div>
+        <ol>
+          {story.pois.map((poi, poiIndex) => (
+            <li key={poi.name}>
+              <span>{String(poiIndex + 1).padStart(2, "0")}</span>
+              <div>
+                <strong>{poi.name}</strong>
+                <small>{poi.note}</small>
+              </div>
+            </li>
+          ))}
+        </ol>
+        <button type="button" className="city-story-cta" onClick={() => onOpenStory("ambience")}>
+          <BookOpen size={15} /> Entrer dans le chapitre
+        </button>
+        <small className="city-map-credit">© OpenStreetMap · CARTO</small>
+      </aside>
+    </section>
+  );
+}
