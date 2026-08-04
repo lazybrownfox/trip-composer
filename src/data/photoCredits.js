@@ -186,10 +186,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/chine/guilin-hero.jpg": {
-    "author": "G41rn8",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Guilin_2006_19-03.jpg",
-    "file": "File:Guilin 2006 19-03.jpg",
+    "author": "螺钉",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Elephant_Trunk_Hill,_Guilin.jpg",
+    "file": "File:Elephant Trunk Hill, Guilin.jpg",
     "subject": "Guilin",
     "kind": "place"
   },
@@ -282,10 +282,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/chine/shenzhen-hero.jpg": {
-    "author": "Andreas Bunen",
-    "license": "CC BY 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Shenzhen_Skyline_At_Night_(214551663).jpeg",
-    "file": "File:Shenzhen Skyline At Night (214551663).jpeg",
+    "author": "Charlie fong",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shenzhen_West_at_dust2021.jpg",
+    "file": "File:Shenzhen West at dust2021.jpg",
     "subject": "Shenzhen",
     "kind": "place"
   },
@@ -308,8 +308,8 @@ const photoCredits = {
   "/images/generated/chine/suzhou-hero.jpg": {
     "author": "King of Hearts",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Jinji_Lake_Suzhou_November_2017_002.jpg",
-    "file": "File:Jinji Lake Suzhou November 2017 002.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Humble_Administrator%27s_Garden_Suzhou_November_2017_002.jpg",
+    "file": "File:Humble Administrator's Garden Suzhou November 2017 002.jpg",
     "subject": "Suzhou",
     "kind": "place"
   },
@@ -370,10 +370,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/cote-d-ivoire/abidjan-hero.jpg": {
-    "author": "Abiba Pauline",
+    "author": "Charles BCB",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Stand_Wikimedia_C%C3%B4te_d%E2%80%99Ivoire_au_DRIF_2027,_Abidjan_02.jpg",
-    "file": "File:Stand Wikimedia Côte d’Ivoire au DRIF 2027, Abidjan 02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:La_cath%C3%A9drale_Saint-Paul_Abidjan_02.jpg",
+    "file": "File:La cathédrale Saint-Paul Abidjan 02.jpg",
     "subject": "Abidjan",
     "kind": "place"
   },
@@ -383,6 +383,14 @@ const photoCredits = {
     "source": "https://commons.wikimedia.org/wiki/File:Plateau_2010,_Abidjan.jpg",
     "file": "File:Plateau 2010, Abidjan.jpg",
     "subject": "Plateau",
+    "kind": "place"
+  },
+  "/images/generated/cote-d-ivoire/assinie-hero.jpg": {
+    "author": "François-Edmond Fortier (1862-1928)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Assinie_(C%C3%B4te_d%27Ivoire).jpg",
+    "file": "File:Assinie (Côte d'Ivoire).jpg",
+    "subject": "Assinie",
     "kind": "place"
   },
   "/images/generated/cote-d-ivoire/assinie-lagune.jpg": {
@@ -489,6 +497,14 @@ const photoCredits = {
     "subject": "Foutou",
     "kind": "food"
   },
+  "/images/generated/cote-d-ivoire/grand-bassam-hero.jpg": {
+    "author": "Rc1959",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:C%C3%B4te_d%27Ivoire.Route_Grand-Bassam.1991.jpg",
+    "file": "File:Côte d'Ivoire.Route Grand-Bassam.1991.jpg",
+    "subject": "Grand-Bassam",
+    "kind": "place"
+  },
   "/images/generated/cote-d-ivoire/grand-bassam-musee.jpg": {
     "author": "Modjou",
     "license": "CC BY-SA 4.0",
@@ -514,10 +530,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/cote-d-ivoire/korhogo-hero.jpg": {
-    "author": "Manouka",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Le_Mont_Korhogo_01.jpg",
-    "file": "File:Le Mont Korhogo 01.jpg",
+    "author": "LEGROGNON2015",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grande_mosqu%C3%A9e_de_Korhogo.jpg",
+    "file": "File:Grande mosquée de Korhogo.jpg",
     "subject": "Korhogo",
     "kind": "place"
   },
@@ -554,10 +570,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/cote-d-ivoire/san-pedro-hero.jpg": {
-    "author": "Dadrik",
-    "license": "CC0",
-    "source": "https://commons.wikimedia.org/wiki/File:L%27entr%C3%A9e_de_l%27universit%C3%A9_de_San-P%C3%A9dro_02.jpg",
-    "file": "File:L'entrée de l'université de San-Pédro 02.jpg",
+    "author": "Outamcy",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Port_Autonome_de_San_P%C3%A9dro.jpg",
+    "file": "File:Port Autonome de San Pédro.jpg",
     "subject": "San-Pédro",
     "kind": "place"
   },
@@ -602,10 +618,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/cote-d-ivoire/yamoussoukro-hero.jpg": {
-    "author": "Mickaël T.",
-    "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Wv_Yamoussoukro_banner.jpg",
-    "file": "File:Wv Yamoussoukro banner.jpg",
+    "author": "Gregor Rom",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Notre-Dame-de-la-Paix_de_Yamoussoukro_2.jpg",
+    "file": "File:Notre-Dame-de-la-Paix de Yamoussoukro 2.jpg",
     "subject": "Yamoussoukro",
     "kind": "place"
   },
@@ -773,9 +789,12 @@ const photoCredits = {
     "source": "https://commons.wikimedia.org/wiki/File:Lyon_5e_-_Chapelle_Saint-Thomas_-_Clocher_et_Vierge,_depuis_le_toit_de_la_basilique_Notre-Dame_de_Fourvi%C3%A8re_02.jpg"
   },
   "/images/generated/france/lyon-hero.jpg": {
-    "author": "Jean-Christophe BENOIST",
-    "license": "CC BY 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Lyon_-_Basilique_de_Fourvi%C3%A8re_-_Eglise_Basse_-_Vue_g%C3%A9n%C3%A9rale.jpg"
+    "author": "Zairon",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lyon_Panorama_von_Fourvi%C3%A8re_1.JPG",
+    "file": "File:Lyon Panorama von Fourvière 1.JPG",
+    "subject": "Lyon",
+    "kind": "place"
   },
   "/images/generated/france/lyon-part-dieu.jpg": {
     "author": "Florian Fèvre",
@@ -1095,10 +1114,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/georgie/kazbegi-hero.jpg": {
-    "author": "Vyacheslav Argenberg",
-    "license": "CC BY 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Kazbegi,_Stepantsminda,_Trees,_Georgia.jpg",
-    "file": "File:Kazbegi, Stepantsminda, Trees, Georgia.jpg",
+    "author": "Arian Zwegers from Brussels, Belgium",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kazbegi,_Gergeti_Trinity_Church_and_Mt_Kazbek_(35959311351).jpg",
+    "file": "File:Kazbegi, Gergeti Trinity Church and Mt Kazbek (35959311351).jpg",
     "subject": "Kazbegi",
     "kind": "place"
   },
@@ -1143,10 +1162,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/georgie/mestia-hero.jpg": {
-    "author": "madras91",
+    "author": "Jelger Groeneveld",
     "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Mestia,_Svaneti.jpg",
-    "file": "File:Mestia, Svaneti.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mestia_with_Svan_towers.jpg",
+    "file": "File:Mestia with Svan towers.jpg",
     "subject": "Mestia",
     "kind": "place"
   },
@@ -1191,10 +1210,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/georgie/sighnaghi-hero.jpg": {
-    "author": "mischvalente",
-    "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Signagi,_Kakheti,_Georgia.jpg",
-    "file": "File:Signagi, Kakheti, Georgia.jpg",
+    "author": "Sergey Sebelev",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sighnaghi_Panorama_(for_WV_Banner).jpg",
+    "file": "File:Sighnaghi Panorama (for WV Banner).jpg",
     "subject": "Sighnaghi",
     "kind": "place"
   },
@@ -1263,10 +1282,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/georgie/vardzia-hero.jpg": {
-    "author": "Bernard Gagnon",
-    "license": "CC BY 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Vardzia_Cave_Monastery_10.jpg",
-    "file": "File:Vardzia Cave Monastery 10.jpg",
+    "author": "Arian Zwegers from Brussels, Belgium",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vardzia_(35702172390).jpg",
+    "file": "File:Vardzia (35702172390).jpg",
     "subject": "Vardzia",
     "kind": "place"
   },
@@ -1303,10 +1322,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/icelande/akureyri-hero.jpg": {
-    "author": "Virtual-Pano",
+    "author": "Gerd Eichmann",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:03613_ISL_Akureyri_cruise_vessel_vapors_V_P.jpg",
-    "file": "File:03613 ISL Akureyri cruise vessel vapors V P.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Akureyri-02-Panorama-2018-gje.jpg",
+    "file": "File:Akureyri-02-Panorama-2018-gje.jpg",
     "subject": "Akureyri",
     "kind": "place"
   },
@@ -1391,10 +1410,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/icelande/hofn-hero.jpg": {
-    "author": "Holger Uwe Schmitt",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:2400_Menschen_leben_in_H%C3%B6fn._05.jpg",
-    "file": "File:2400 Menschen leben in Höfn. 05.jpg",
+    "author": "Flickr user: Bernard McManus https://www.flickr.com/photos/80332278@N00/",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hofn_-_harbour_and_mountains.jpg",
+    "file": "File:Hofn - harbour and mountains.jpg",
     "subject": "Höfn",
     "kind": "place"
   },
@@ -1431,10 +1450,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/icelande/myvatn-hero.jpg": {
-    "author": "Giles Laurent",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:039_Northern_lights_over_M%C3%BDvatn_(Iceland)_Photo_by_Giles_Laurent.jpg",
-    "file": "File:039 Northern lights over Mývatn (Iceland) Photo by Giles Laurent.jpg",
+    "author": "Petr Kraumann",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hverfjall_Crater_%26_M%C3%BDvatn_Lake_-_panoramio.jpg",
+    "file": "File:Hverfjall Crater & Mývatn Lake - panoramio.jpg",
     "subject": "Mývatn",
     "kind": "place"
   },
@@ -1471,10 +1490,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/icelande/reykjavik-hero.jpg": {
-    "author": "Mrfixter",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Fr%C3%ADkirkjan_%C3%AD_Reykjav%C3%ADk_(Free_Church_Reykjavik).jpg",
-    "file": "File:Fríkirkjan í Reykjavík (Free Church Reykjavik).jpg",
+    "author": "Steinninn",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_Reykjav%C3%ADk_and_Hallgr%C3%ADmskirkja.jpg",
+    "file": "File:Panorama of Reykjavík and Hallgrímskirkja.jpg",
     "subject": "Reykjavík",
     "kind": "place"
   },
@@ -1503,10 +1522,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/icelande/selfoss-hero.jpg": {
-    "author": "Martin Falbisoner",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Selfoss_July_2014.JPG",
-    "file": "File:Selfoss July 2014.JPG",
+    "author": "Steinninn",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Selfoss_0722.jpg",
+    "file": "File:Selfoss 0722.jpg",
     "subject": "Selfoss",
     "kind": "place"
   },
@@ -1582,10 +1601,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/italie/catane-hero.jpg": {
-    "author": "Unknown authorUnknown author",
-    "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Catania_%E2%80%93_Panorama_della_citta_(dal_mare).jpg",
-    "file": "File:Catania – Panorama della citta (dal mare).jpg",
+    "author": "Lucarelli",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Piazza_del_Duomo,_Catania,_Panorama.jpg",
+    "file": "File:Piazza del Duomo, Catania, Panorama.jpg",
     "subject": "Catania",
     "kind": "place"
   },
@@ -1820,10 +1839,10 @@ const photoCredits = {
     "subject": "Napoli"
   },
   "/images/generated/italie/naples-hero.jpg": {
-    "author": "Rijksmuseum",
-    "license": "CC0",
-    "source": "https://commons.wikimedia.org/wiki/File:Gezicht_op_Napels_met_aan_de_horizon_de_Vesuvius_NAPOLI_-_Panorama_(titel_op_object),_RP-F-F01182-A.jpg",
-    "file": "File:Gezicht op Napels met aan de horizon de Vesuvius NAPOLI - Panorama (titel op object), RP-F-F01182-A.jpg",
+    "author": "Richard Nevell",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Napoli_-_Maschio_Angioino_-_202209302342_3.jpg",
+    "file": "File:Napoli - Maschio Angioino - 202209302342 3.jpg",
     "subject": "Naples",
     "kind": "place"
   },
@@ -1867,11 +1886,11 @@ const photoCredits = {
     "subject": "Palermo"
   },
   "/images/generated/italie/palerme-hero.jpg": {
-    "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention m",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Affresco_di_Gioacchino_Martorana_Palazzo_Butera_Palermo_quadrato.jpg",
-    "file": "File:Affresco di Gioacchino Martorana Palazzo Butera Palermo quadrato.jpg",
-    "subject": "Palermo",
+    "author": "Stendhal55",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Teatro_Massimo_Facciata.jpg",
+    "file": "File:Teatro Massimo Facciata.jpg",
+    "subject": "Teatro Massimo",
     "kind": "place"
   },
   "/images/generated/italie/palerme-mondello.jpg": {
@@ -1934,10 +1953,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/italie/syracuse-hero.jpg": {
-    "author": "Ввласенко",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Lungomare_Alfeo_and_Fonte_Aretusa._Siracusa,_Italy.jpg",
-    "file": "File:Lungomare Alfeo and Fonte Aretusa. Siracusa, Italy.jpg",
+    "author": "AndreaCT78",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ortigia_(SR).jpg",
+    "file": "File:Ortigia (SR).jpg",
     "subject": "Syracuse",
     "kind": "place"
   },
@@ -1985,6 +2004,230 @@ const photoCredits = {
     "file": "File:Pontile Zattere (Venezia).jpg",
     "subject": "Zattere"
   },
+  "/images/generated/russie/food-iekaterinbourg-champignons.jpg": {
+    "author": "Andy Li",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pizza_of_Champignons_-_Oregano_Pizzeria_2025-05-17.jpg",
+    "file": "File:Pizza of Champignons - Oregano Pizzeria 2025-05-17.jpg",
+    "subject": "Champignons",
+    "kind": "food"
+  },
+  "/images/generated/russie/food-kazan-echpochmak.jpg": {
+    "author": "Alexander V. Solomin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Echpochmak_cafe_Moscow.jpg",
+    "file": "File:Echpochmak cafe Moscow.jpg",
+    "subject": "Echpochmak",
+    "kind": "food"
+  },
+  "/images/generated/russie/food-kazan-the.jpg": {
+    "author": "Vyacheslav Kirillin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tatar_culinary_(2024-04-22)_07.jpg",
+    "file": "File:Tatar culinary (2024-04-22) 07.jpg",
+    "subject": "tatar",
+    "kind": "food"
+  },
+  "/images/generated/russie/food-moscou-kvas.jpg": {
+    "author": "Mr.Icon (Mricon)",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mint_bread_kvas.jpg",
+    "file": "File:Mint bread kvas.jpg",
+    "subject": "Kvas",
+    "kind": "food"
+  },
+  "/images/generated/russie/food-saint-petersbourg-medovik.jpg": {
+    "author": "GeoO",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Medovik_ingredients.png",
+    "file": "File:Medovik ingredients.png",
+    "subject": "Medovik",
+    "kind": "food"
+  },
+  "/images/generated/russie/food-saint-petersbourg-syrniki.jpg": {
+    "author": "Off-shell",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Syrniki_with_feijoa.jpg",
+    "file": "File:Syrniki with feijoa.jpg",
+    "subject": "Syrniki",
+    "kind": "food"
+  },
+  "/images/generated/russie/food-sotchi-khatchapouri.jpg": {
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_Tbilisi,_Georgian_khachapuri,_Georgia.jpg",
+    "file": "File:Old Tbilisi, Georgian khachapuri, Georgia.jpg",
+    "subject": "Khachapuri",
+    "kind": "food"
+  },
+  "/images/generated/russie/food-souzdal-medovukha.jpg": {
+    "author": "Stolbovsky",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Market_in_Suzdal.jpg",
+    "file": "File:Market in Suzdal.jpg",
+    "subject": "Medovukha",
+    "kind": "food"
+  },
+  "/images/generated/russie/iekaterinbourg-eglise.jpg": {
+    "author": "Wayne77",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ouglitch_-_%C3%89glise_Prince-Dimitri-sur-le-Sang-Vers%C3%A9_-04.jpg",
+    "file": "File:Ouglitch - Église Prince-Dimitri-sur-le-Sang-Versé -04.jpg",
+    "subject": "Église-sur-le-Sang",
+    "kind": "place"
+  },
+  "/images/generated/russie/iekaterinbourg-hero.jpg": {
+    "author": "Der.metzger2009",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yekaterinburg_skyline_sunset.jpg",
+    "file": "File:Yekaterinburg skyline sunset.jpg",
+    "subject": "Yekaterinburg",
+    "kind": "place"
+  },
+  "/images/generated/russie/kazan-bauman.jpg": {
+    "author": "Auteur inconnu",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Central_shopping_street,_Kazan.JPG",
+    "file": "File:Central shopping street, Kazan.JPG",
+    "subject": "Bauman",
+    "kind": "place"
+  },
+  "/images/generated/russie/kazan-hero.jpg": {
+    "author": "A.Savin",
+    "license": "FAL",
+    "source": "https://commons.wikimedia.org/wiki/File:Kazan_Kremlin_exterior_view_08-2016_img3.jpg",
+    "file": "File:Kazan Kremlin exterior view 08-2016 img3.jpg",
+    "subject": "Kazan",
+    "kind": "place"
+  },
+  "/images/generated/russie/kazan-kremlin.jpg": {
+    "author": "Reda Kerbush",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Qol%C5%9F%C3%A4rif_Mosque_in_Kazan,_Russia.jpg",
+    "file": "File:Qolşärif Mosque in Kazan, Russia.jpg",
+    "subject": "Kazan",
+    "kind": "place"
+  },
+  "/images/generated/russie/kazan-temple.jpg": {
+    "author": "Agence Rol",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Mod%C3%A8le_des_2_temples_de_Bahai_qui_seront_%C3%A9lev%C3%A9s_%C3%A0_Chicago_et_New_York_et_qui_seront_des_temples_de_pri%C3%A8re_pour_toutes_les_religions_-_btv1b530374237.jpg",
+    "file": "File:Modèle des 2 temples de Bahai qui seront élevés à Chicago et New York et qui seront des temples de prière pour toutes les religions - btv1b530374237.jpg",
+    "subject": "Temple",
+    "kind": "place"
+  },
+  "/images/generated/russie/listvianka-hero.jpg": {
+    "author": "Сычугова Надежда",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Listvyanka_poselok.JPG",
+    "file": "File:Listvyanka poselok.JPG",
+    "subject": "Listvyanka",
+    "kind": "place"
+  },
+  "/images/generated/russie/moscou-hero.jpg": {
+    "author": "U.S. Department of State",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg",
+    "file": "File:Saint Basil's Cathedral and the Red Square.jpg",
+    "subject": "Moscow",
+    "kind": "place"
+  },
+  "/images/generated/russie/moscou-kremlin.jpg": {
+    "author": "© Pierre André",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Moscou_Kremlin_le_palais_%C3%A0_facettes.JPG",
+    "file": "File:Moscou Kremlin le palais à facettes.JPG",
+    "subject": "Kremlin",
+    "kind": "place"
+  },
+  "/images/generated/russie/moscou-metro.jpg": {
+    "author": "A.Savin",
+    "license": "FAL",
+    "source": "https://commons.wikimedia.org/wiki/File:Moscow_Metro_Volokolamskaya_asv2018-09.jpg",
+    "file": "File:Moscow Metro Volokolamskaya asv2018-09.jpg",
+    "subject": "Métro",
+    "kind": "place"
+  },
+  "/images/generated/russie/moscou-place-rouge.jpg": {
+    "author": "Gzen92",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:March%C3%A9_de_No%C3%ABl_de_la_place_Rouge_et_cath%C3%A9drale_Saint-Basile-le-Bienheureux.jpg",
+    "file": "File:Marché de Noël de la place Rouge et cathédrale Saint-Basile-le-Bienheureux.jpg",
+    "subject": "Place",
+    "kind": "place"
+  },
+  "/images/generated/russie/saint-petersbourg-canaux.jpg": {
+    "author": "Cbyd",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Br%C3%A9ca,_d%C3%A9part_de_balades_en_bateau_sur_le_canal.JPG",
+    "file": "File:Bréca, départ de balades en bateau sur le canal.JPG",
+    "subject": "Balade",
+    "kind": "place"
+  },
+  "/images/generated/russie/saint-petersbourg-ermitage.jpg": {
+    "author": "Uriel1022",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Ouverture_de_Saint-P%C3%A9tersbourg,_p._1.jpg",
+    "file": "File:Ouverture de Saint-Pétersbourg, p. 1.jpg",
+    "subject": "Saint-Pétersbourg",
+    "kind": "place"
+  },
+  "/images/generated/russie/saint-petersbourg-hero.jpg": {
+    "author": "Ad Meskens",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Petersburg_Hermitage_from_Neva_01.jpg",
+    "file": "File:Saint Petersburg Hermitage from Neva 01.jpg",
+    "subject": "Saint Petersburg",
+    "kind": "place"
+  },
+  "/images/generated/russie/saint-petersbourg-sauveur.jpg": {
+    "author": "PIERRE ANDRE LECLERCQ",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Saint-Sauveur-sur-le-Sang-Vers%C3%A9_de_Saint-P%C3%A9tersbourg.jpg",
+    "file": "File:Cathédrale Saint-Sauveur-sur-le-Sang-Versé de Saint-Pétersbourg.jpg",
+    "subject": "Saint-Sauveur-sur-le-Sang-Versé",
+    "kind": "place"
+  },
+  "/images/generated/russie/sotchi-hero.jpg": {
+    "author": "Arne Müseler",
+    "license": "CC BY-SA 3.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:Sochi_adler_aerial_view_2018_23.jpg",
+    "file": "File:Sochi adler aerial view 2018 23.jpg",
+    "subject": "Sochi",
+    "kind": "place"
+  },
+  "/images/generated/russie/souzdal-hero.jpg": {
+    "author": "Ludvig14",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SuzdalPanoramaC_9345.jpg",
+    "file": "File:SuzdalPanoramaC 9345.jpg",
+    "subject": "Suzdal",
+    "kind": "place"
+  },
+  "/images/generated/russie/souzdal-izbas.jpg": {
+    "author": "Gueniot, Arthur-Joseph (Bournezeau, 01–05–1866 - Vitry-le-François, 16–05–1951), dessinate",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Etude_pour_un_crucifix_de_bois_sculpt%C3%A9_Christ_en_croix_(recto)_Etude_d%27architecture_(verso),_PPD3694.jpg",
+    "file": "File:Etude pour un crucifix de bois sculpté Christ en croix (recto) Etude d'architecture (verso), PPD3694.jpg",
+    "subject": "Musée",
+    "kind": "place"
+  },
+  "/images/generated/russie/souzdal-kremlin.jpg": {
+    "author": "A.Savin",
+    "license": "FAL",
+    "source": "https://commons.wikimedia.org/wiki/File:Suzdal_asv2019-01_img39_Kremlin_Cathedral.jpg",
+    "file": "File:Suzdal asv2019-01 img39 Kremlin Cathedral.jpg",
+    "subject": "Kremlin",
+    "kind": "place"
+  },
+  "/images/generated/russie/souzdal-monastere.jpg": {
+    "author": "Mortier.Daniel",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vue_lointaine_du_Monast%C3%A8re_du_Sauveur-Saint-Euthyme_%C3%A0_Souzdal.JPG",
+    "file": "File:Vue lointaine du Monastère du Sauveur-Saint-Euthyme à Souzdal.JPG",
+    "subject": "Monastère",
+    "kind": "place"
+  },
   "/images/generated/suisse/bale-dreilandereck.jpg": {
     "author": "Armineaghayan",
     "license": "CC BY-SA 4.0",
@@ -1994,11 +2237,11 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/suisse/bale-hero.jpg": {
-    "author": "Anonym/e Künstler/in",
-    "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Zentralbibliothek_Z%C3%BCrich_-_B%C3%A2le_Capitale_du_Canton_de_m%C3%AAme_nom_en_Suisse_-_991061508969705501.jpg",
-    "file": "File:Zentralbibliothek Zürich - Bâle Capitale du Canton de même nom en Suisse - 991061508969705501.jpg",
-    "subject": "Bâle",
+    "author": "Wladyslaw",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Panorama_basel.jpg",
+    "file": "File:Panorama basel.jpg",
+    "subject": "Basel",
     "kind": "place"
   },
   "/images/generated/suisse/bale-kunstmuseum.jpg": {
@@ -2210,10 +2453,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/suisse/interlaken-hero.jpg": {
-    "author": "Unknown authorUnknown author",
-    "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Interlaken_Kursaal_mit_Jungfrau.jpg",
-    "file": "File:Interlaken Kursaal mit Jungfrau.jpg",
+    "author": "Ru.brueg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Interlaken_West_at_the_River_Aare_with_M%C3%B6nch_and_Jungfrau_mountains.jpg",
+    "file": "File:Interlaken West at the River Aare with Mönch and Jungfrau mountains.jpg",
     "subject": "Interlaken",
     "kind": "place"
   },
@@ -2338,11 +2581,11 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/suisse/st-moritz-hero.jpg": {
-    "author": "Croisset, Francis de (1877-1937). Auteur de lettres",
-    "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:1_lettre_autographe_sign%C3%A9e_de_Francis_de_Croisset_%C3%A0_Jules_Massenet,_Saint-Moritz_(Suisse)_(manuscrit_autographe)_-_btv1b53106383b_(1_of_2).jpg",
-    "file": "File:1 lettre autographe signée de Francis de Croisset à Jules Massenet, Saint-Moritz (Suisse) (manuscrit autographe) - btv1b53106383b (1 of 2).jpg",
-    "subject": "Saint-Moritz",
+    "author": "Murdockcrc",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:St_Moritz_Muottas.jpg",
+    "file": "File:St Moritz Muottas.jpg",
+    "subject": "St Moritz",
     "kind": "place"
   },
   "/images/generated/suisse/zermatt-gornergrat.jpg": {
@@ -2498,11 +2741,11 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/turquie/cappadoce-hero.jpg": {
-    "author": "Viault",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Cappadoce_776.jpg",
-    "file": "File:Cappadoce 776.jpg",
-    "subject": "Cappadoce",
+    "author": "Feridun F. Alkaya",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:CAPPADOCIA_G%C3%B6reme_National_Park_and_the_Rock_Sites._World_Heritage_List._Turkey._Hot_Air_Ballooning_Cappadocia.jpg",
+    "file": "File:CAPPADOCIA Göreme National Park and the Rock Sites. World Heritage List. Turkey. Hot Air Ballooning Cappadocia.jpg",
+    "subject": "Cappadocia",
     "kind": "place"
   },
   "/images/generated/turquie/cappadoce-vallee-amour.jpg": {
@@ -2602,10 +2845,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/turquie/istanbul-hero.jpg": {
-    "author": "A.Savin",
-    "license": "FAL",
-    "source": "https://commons.wikimedia.org/wiki/File:Istanbul_asv2020-02_img19_Topkap%C4%B1_Palace.jpg",
-    "file": "File:Istanbul asv2020-02 img19 Topkapı Palace.jpg",
+    "author": "Hunanuk",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+    "file": "File:Historical peninsula and modern skyline of Istanbul.jpg",
     "subject": "Istanbul",
     "kind": "place"
   },
@@ -2618,10 +2861,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/turquie/konya-hero.jpg": {
-    "author": "Didier Descouens",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:(MHNT)_Rethera_komarovi_drilon_MHNT_Konya_prov._Turquie,_male_ventral.jpg",
-    "file": "File:(MHNT) Rethera komarovi drilon MHNT Konya prov. Turquie, male ventral.jpg",
+    "author": "Mardetanha",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mevlana_Museum_(Green_Mausoleum)_in_Konya_Turkey_By_Mardetanha_(10).JPG",
+    "file": "File:Mevlana Museum (Green Mausoleum) in Konya Turkey By Mardetanha (10).JPG",
     "subject": "Konya",
     "kind": "place"
   },
@@ -2658,10 +2901,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/turquie/selcuk-hero.jpg": {
-    "author": "Bernard Gagnon",
-    "license": "CC0",
-    "source": "https://commons.wikimedia.org/wiki/File:Sel%C3%A7uk_Sultan_T%C3%BCrbe.jpg",
-    "file": "File:Selçuk Sultan Türbe.jpg",
+    "author": "Hugh Llewelyn",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ayasuluk_Castle,_Selcuk.jpg",
+    "file": "File:Ayasuluk Castle, Selcuk.jpg",
     "subject": "Selçuk",
     "kind": "place"
   },
@@ -2682,11 +2925,11 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/usa/flagstaff-hero.jpg": {
-    "author": "PIERRE ANDRE LECLERCQ",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:66_Road,_Flagstaff,_Arizona,_%C3%89tats-Unis.jpg",
-    "file": "File:66 Road, Flagstaff, Arizona, États-Unis.jpg",
-    "subject": "Flagstaff",
+    "author": "brewbooks from near Seattle, USA",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Clark_Telescope_Dome,_Lowell_Observatory_-_Flickr_-_brewbooks.jpg",
+    "file": "File:Clark Telescope Dome, Lowell Observatory - Flickr - brewbooks.jpg",
+    "subject": "Lowell Observatory",
     "kind": "place"
   },
   "/images/generated/usa/flagstaff-lowell.jpg": {
@@ -2818,10 +3061,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/usa/losangeles-hero.jpg": {
-    "author": "Dietmar Rabich",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_(California,_USA),_South_Olive_Street_--_2012_--_4847.jpg",
-    "file": "File:Los Angeles (California, USA), South Olive Street -- 2012 -- 4847.jpg",
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_Pollution.jpg",
+    "file": "File:Los Angeles Pollution.jpg",
     "subject": "Los Angeles",
     "kind": "place"
   },
@@ -2850,10 +3093,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/usa/nashville-hero.jpg": {
-    "author": "Unknown authorUnknown author",
-    "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_Nashville,_Davidson_County,_Tennessee,_1957,_Volume_1,_Plate_0087.jpg",
-    "file": "File:Sanborn Fire Insurance Map from Nashville, Davidson County, Tennessee, 1957, Volume 1, Plate 0087.jpg",
+    "author": "RL0919",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Nashville_from_Seigenthaler_Bridge.png",
+    "file": "File:View of Nashville from Seigenthaler Bridge.png",
     "subject": "Nashville",
     "kind": "place"
   },
@@ -2898,10 +3141,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/usa/neworleans-hero.jpg": {
-    "author": "Infrogmation of New Orleans",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Loyola_University_Dominican_Campus,_New_Orleans,_December_2021_-_01.jpg",
-    "file": "File:Loyola University Dominican Campus, New Orleans, December 2021 - 01.jpg",
+    "author": "Jeremy Thompson",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mississippi_River_at_the_French_Quarter,_New_Orleans_November_2025.jpg",
+    "file": "File:Mississippi River at the French Quarter, New Orleans November 2025.jpg",
     "subject": "New Orleans",
     "kind": "place"
   },
@@ -2930,10 +3173,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/usa/newyork-hero.jpg": {
-    "author": "King of Hearts",
+    "author": "Dllu",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:General_Grant_National_Memorial_New_York_November_2016_003.jpg",
-    "file": "File:General Grant National Memorial New York November 2016 003.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu.jpg",
+    "file": "File:View of Empire State Building from Rockefeller Center New York City dllu.jpg",
     "subject": "New York",
     "kind": "place"
   },
@@ -2970,10 +3213,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/usa/sanfrancisco-hero.jpg": {
-    "author": "Brocken Inaglory",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Calidris_alba_at_Ocean_Beach,_San_Francisco,_California_-_20101116.jpg",
-    "file": "File:Calidris alba at Ocean Beach, San Francisco, California - 20101116.jpg",
+    "author": "Daniel L. Lu (user:dllu) Camera location37° 49′ 39.52″ N, 122° 29′ 56.17″ W View this and ",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_and_San_Francisco_skyline_from_Hawk_Hill_at_Blue_Hour_dllu.jpg",
+    "file": "File:Golden Gate Bridge and San Francisco skyline from Hawk Hill at Blue Hour dllu.jpg",
     "subject": "San Francisco",
     "kind": "place"
   },
@@ -2994,10 +3237,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/usa/santafe-hero.jpg": {
-    "author": "Tstock09",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Santa_fe_county_covid_sign.jpg",
-    "file": "File:Santa fe county covid sign.jpg",
+    "author": "Ken Lund",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Route_66,_Santa_Fe,_New_Mexico.jpg",
+    "file": "File:Route 66, Santa Fe, New Mexico.jpg",
     "subject": "Santa Fe",
     "kind": "place"
   },
