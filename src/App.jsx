@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { ArrowLeft, RefreshCw } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import CityMap from "./CityMap";
 import CityStory from "./CityStory";
 import ComputingScreen from "./ComputingScreen";
@@ -39,8 +39,6 @@ export default function App() {
     setCityFocused(false);
     setStoryEntry(null);
     setPendingBrief(null);
-    // Le moment qui compte : deux réponses ont produit un itinéraire. On mesure la
-    // forme du voyage demandé, jamais qui l'a demandé.
     track("itineraire_compose", {
       pays: pendingBrief.destination.country,
       cadrage: pendingBrief.focus ?? null,
@@ -71,9 +69,17 @@ export default function App() {
   };
 
   const selectMapStop = (id) => {
+    const nextStop = stops.find((stop) => stop.id === id);
     setSelectedId(id);
     setDrawerOpen(true);
     setCityFocused(false);
+    if (nextStop && nextStop.id !== selectedStop.id) {
+      track("etape_selectionnee", {
+        pays: destination.country,
+        ville: nextStop.city,
+        position: stops.findIndex((stop) => stop.id === id) + 1,
+      });
+    }
   };
 
   const openCity = () => {
@@ -88,10 +94,17 @@ export default function App() {
 
   const continueStory = () => {
     if (selectedIndex >= stops.length - 1) return;
-    setSelectedId(stops[selectedIndex + 1].id);
+    const nextStop = stops[selectedIndex + 1];
+    setSelectedId(nextStop.id);
     setStoryEntry(null);
     setDrawerOpen(true);
     setCityFocused(true);
+    track("etape_suivante", {
+      pays: destination.country,
+      ville_depart: selectedStop.city,
+      ville_arrivee: nextStop.city,
+      position_arrivee: selectedIndex + 2,
+    });
   };
 
   const focusName = activeBrief.focus

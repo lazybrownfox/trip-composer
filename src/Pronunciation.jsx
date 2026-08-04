@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { Volume2 } from "lucide-react";
 import { pronunciationAudio, pronunciationIPA } from "./pronunciationAudio";
+import { track } from "./analytics";
 
 // Deux façons de dire un nom, dans cet ordre :
 //   1. un clip pré-rendu par Piper (moteur neuronal local, cf.
@@ -276,6 +277,11 @@ export default function Pronunciation({ hanzi, roman, syllables, speak, lang = "
   }
 
   const playClip = () => {
+    track("prononciation_lancee", {
+      type: variant,
+      langue: normalise(lang),
+      source_audio: "clip",
+    });
     takeOverPlayback(stopThisInstanceRef.current);
     let audio = audioRef.current;
     if (!audio) {
@@ -313,6 +319,11 @@ export default function Pronunciation({ hanzi, roman, syllables, speak, lang = "
 
   const synthesise = () => {
     if (!voice) return;
+    track("prononciation_lancee", {
+      type: variant,
+      langue: normalise(lang),
+      source_audio: "synthese",
+    });
     takeOverPlayback(stopThisInstanceRef.current);
     const utterance = new SpeechSynthesisUtterance(spoken);
     utterance.lang = voice.lang;
