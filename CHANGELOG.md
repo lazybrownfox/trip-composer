@@ -3,6 +3,20 @@
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/). Reflété dans
 l'app via `src/data/changelog.js` (lien discret en bas de l'accueil).
 
+## [0.4.1] - 2026-08-04
+
+### Ajouté
+- Première mise en ligne : <https://trip-composer-eight.vercel.app>.
+- `.vercelignore` — sans lui, le CLI envoie aussi `dist/`, plus lourd que les sources
+  puisqu'il embarque une copie des images, et le dossier d'orchestration `.claude-flow/`.
+
+### Connu
+- Les visuels pèsent 148 Mo, jusqu'à 4,3 Mo l'unité pour des images affichées en pleine
+  page : c'est le prochain sujet côté performance. Cinq images de POI et quatorze de plats
+  manquent encore ; les plats dégradent en cadre vide comme prévu, les POI donnent une
+  image cassée.
+- L'arrivée sur une ville n'a pas encore sa descente progressive depuis le ciel.
+
 ## [0.4.0] - 2026-08-03
 
 ### Ajouté

@@ -1,0 +1,6 @@
+# Vercel reconstruit le site lui-même : inutile de lui envoyer un build local,
+# d'autant qu'avec les images il pèse plus lourd que les sources.
+dist
+
+# Traces d'orchestration locale, sans rapport avec le site.
+.claude-flow

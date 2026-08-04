@@ -2,6 +2,8 @@
 
 *Un carnet cartographique, pas un moteur de réservation.*
 
+**En ligne : [trip-composer-eight.vercel.app](https://trip-composer-eight.vercel.app)**
+
 Roote compose un itinéraire à partir de deux réponses — un pays choisi sur la carte, une durée — puis le donne à lire comme un carnet de voyage : des étapes ordonnées, les liaisons entre elles, deux ou trois ancres par ville. Le reste des journées reste délibérément vide.
 
 Quatre destinations tracées à ce jour : France, Italie, Géorgie et Chine — 28 villes en tout, de six à huit par pays.

@@ -3,6 +3,14 @@
 // à chaque commit notable.
 const changelog = [
   {
+    version: "0.4.1",
+    date: "2026-08-04",
+    items: [
+      "Roote est en ligne.",
+      "Le plan d'une ville s'ouvre maintenant cadré sur l'ensemble de ses points d'intérêt, et chaque étiquette porte la photo du lieu.",
+    ],
+  },
+  {
     version: "0.4.0",
     date: "2026-08-03",
     items: [
