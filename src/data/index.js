@@ -1,9 +1,14 @@
 import chine from "./chine";
+import coteDIvoire from "./cote-d-ivoire";
 import france from "./france";
 import georgie from "./georgie";
+import icelande from "./icelande";
 import italie from "./italie";
+import russie from "./russie";
+import turquie from "./turquie";
+import usa from "./usa";
 
-export const destinations = [france, italie, georgie, chine];
+export const destinations = [france, italie, georgie, chine, turquie, icelande, coteDIvoire, usa, russie];
 
 export const destinationById = Object.fromEntries(
   destinations.map((destination) => [destination.id, destination]),

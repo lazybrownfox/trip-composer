@@ -17,7 +17,7 @@ const cities = [
       "Marcher d’une rive à l’autre, entrer dans un musée sans tout voir, finir sur un canal plutôt que sous la tour.",
     tags: ["Le Marais", "Orsay", "Canal Saint-Martin"],
     intro:
-      "Paris ne se visite pas, il se traverse. La ville se donne aux marcheurs : une cour ouverte, un quai, une lumière de fin de journée sur la pierre blonde.",
+      "Paris ne se visite pas, elle se traverse. La ville se donne aux marcheurs : une cour ouverte, un quai, une lumière de fin de journée sur la pierre blonde.",
     ambience: ["Atmosphère", "Les quais en fin de journée"],
     cuisine: ["À goûter", "Un comptoir de bouillon"],
     monument: ["À voir", "Le musée d’Orsay"],

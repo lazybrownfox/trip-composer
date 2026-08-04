@@ -8,5 +8,11 @@
   "ka/ka_GE/natia/medium/ka_GE-natia-medium.onnx": "04bdacf188fa24499885f9109b395fe8561a05ec2cd90d55453ec5beed7af460",
   "ka/ka_GE/natia/medium/ka_GE-natia-medium.onnx.json": "906436d0f8de79fcd65576470b10c7ea937c750f9b6b6dafc72a27cebd4a88f6",
   "fr/fr_FR/upmc/medium/fr_FR-upmc-medium.onnx": "9abb3800c199148897a9ed64e100d224f3de83579f100044174ad19418f1786f",
-  "fr/fr_FR/upmc/medium/fr_FR-upmc-medium.onnx.json": "e8636ec15dfd5d72db37a02cb5320a20f2b8d339f2a0e4337da64c58a33a5868"
+  "fr/fr_FR/upmc/medium/fr_FR-upmc-medium.onnx.json": "e8636ec15dfd5d72db37a02cb5320a20f2b8d339f2a0e4337da64c58a33a5868",
+  "tr/tr_TR/dfki/medium/tr_TR-dfki-medium.onnx": "2844717f524ab965d3fe86e60562cbb601d3e456836efcc2196cc3a14112a8fb",
+  "tr/tr_TR/dfki/medium/tr_TR-dfki-medium.onnx.json": "13ebd7810f1b61b5027583cf3131a0a233b6ea81c38f2200ebc4ff41c3cca039",
+  "is/is_IS/salka/medium/is_IS-salka-medium.onnx": "392a8e033772de8f7d4afa3258580f0fd509678b55014c3dc1a0d3e231475d0e",
+  "is/is_IS/salka/medium/is_IS-salka-medium.onnx.json": "e4290b7c398b956871fec6a5029e5d1511b44be80452511087d0d3b6408c293a",
+  "en/en_US/lessac/high/en_US-lessac-high.onnx": "4cabf7c3a638017137f34a1516522032d4fe3f38228a843cc9b764ddcbcd9e09",
+  "en/en_US/lessac/high/en_US-lessac-high.onnx.json": "db42b97d9859f257bc1561b8ed980e7fb2398402050a74ddd6cbec931a92412f"
 }

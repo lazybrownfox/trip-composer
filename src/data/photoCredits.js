@@ -361,6 +361,254 @@ const photoCredits = {
     "subject": "Armée",
     "kind": "place"
   },
+  "/images/generated/cote-d-ivoire/abidjan-banco.jpg": {
+    "author": "Adoscam",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:WikiConvFr23_en_Cote_d%27Ivoire_visite_du_parc_national_du_Banco_Abidjan_04.jpg",
+    "file": "File:WikiConvFr23 en Cote d'Ivoire visite du parc national du Banco Abidjan 04.jpg",
+    "subject": "Parc",
+    "kind": "place"
+  },
+  "/images/generated/cote-d-ivoire/abidjan-hero.jpg": {
+    "author": "Abiba Pauline",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stand_Wikimedia_C%C3%B4te_d%E2%80%99Ivoire_au_DRIF_2027,_Abidjan_02.jpg",
+    "file": "File:Stand Wikimedia Côte d’Ivoire au DRIF 2027, Abidjan 02.jpg",
+    "subject": "Abidjan",
+    "kind": "place"
+  },
+  "/images/generated/cote-d-ivoire/abidjan-plateau.jpg": {
+    "author": "RyansWorld",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Plateau_2010,_Abidjan.jpg",
+    "file": "File:Plateau 2010, Abidjan.jpg",
+    "subject": "Plateau",
+    "kind": "place"
+  },
+  "/images/generated/cote-d-ivoire/assinie-lagune.jpg": {
+    "author": "Kantiono valerie pascal",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lagune_Aby.JPG",
+    "file": "File:Lagune Aby.JPG",
+    "subject": "Lagune",
+    "kind": "place"
+  },
+  "/images/generated/cote-d-ivoire/food-abidjan-alloco.jpg": {
+    "author": "Chado07",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alloco_(frites_de_bananes).jpg",
+    "file": "File:Alloco (frites de bananes).jpg",
+    "subject": "Alloco",
+    "kind": "food"
+  },
+  "/images/generated/cote-d-ivoire/food-abidjan-garba.jpg": {
+    "author": "Kod B",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Garba_%C3%A0_bouak%C3%A9_1.jpg",
+    "file": "File:Garba à bouaké 1.jpg",
+    "subject": "Garba",
+    "kind": "food"
+  },
+  "/images/generated/cote-d-ivoire/food-assinie-langouste.jpg": {
+    "author": "Olivdediego",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Langouste_grill%C3%A9e_de_Ramena.JPG",
+    "file": "File:Langouste grillée de Ramena.JPG",
+    "subject": "Langouste",
+    "kind": "food"
+  },
+  "/images/generated/cote-d-ivoire/food-assinie-poisson.jpg": {
+    "author": "Morya El Ngatse",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Restaurant_publique,_vente_poisson_brais%C3%A9.jpg",
+    "file": "File:Restaurant publique, vente poisson braisé.jpg",
+    "subject": "Poisson",
+    "kind": "food"
+  },
+  "/images/generated/cote-d-ivoire/food-grand-bassam-gingembre.jpg": {
+    "author": "Kalamuh 045",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jus_de_bouye,_gingembre_et_bissap_02.jpg",
+    "file": "File:Jus de bouye, gingembre et bissap 02.jpg",
+    "subject": "gingembre",
+    "kind": "food"
+  },
+  "/images/generated/cote-d-ivoire/food-grand-bassam-kedjenou.jpg": {
+    "author": "Zak Le Messager",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Atti%C3%A9k%C3%A9_et_k%C3%A9dj%C3%A9nou_de_poulet.jpg",
+    "file": "File:Attiéké et kédjénou de poulet.jpg",
+    "subject": "Kédjénou",
+    "kind": "food"
+  },
+  "/images/generated/cote-d-ivoire/food-korhogo-brochettes.jpg": {
+    "author": "Credits to Reda Kerbush / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brochettes_de_mouton_lors_de_L%27aid_el_adha.jpg",
+    "file": "File:Brochettes de mouton lors de L'aid el adha.jpg",
+    "subject": "Brochettes",
+    "kind": "food"
+  },
+  "/images/generated/cote-d-ivoire/food-korhogo-degue.jpg": {
+    "author": "BeraDigle",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Du_d%C3%AAgu%C3%AA.jpg",
+    "file": "File:Du dêguê.jpg",
+    "subject": "Dèguè",
+    "kind": "food"
+  },
+  "/images/generated/cote-d-ivoire/food-korhogo-to.jpg": {
+    "author": "Marina Ingrid",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Assiette_de_to_de_Ma%C3%AFs_%C3%A0_la_sauce_gombo_frais.jpg",
+    "file": "File:Assiette de to de Maïs à la sauce gombo frais.jpg",
+    "subject": "sauce",
+    "kind": "food"
+  },
+  "/images/generated/cote-d-ivoire/food-san-pedro-attieke.jpg": {
+    "author": "Jessica Sagou",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Atti%C3%A9k%C3%A9_poisson_au_maquis.JPG",
+    "file": "File:Attiéké poisson au maquis.JPG",
+    "subject": "Attiéké",
+    "kind": "food"
+  },
+  "/images/generated/cote-d-ivoire/food-san-pedro-gingembre.jpg": {
+    "author": "Kalamuh 045",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jus_de_bouye,_gingembre_et_bissap_03.jpg",
+    "file": "File:Jus de bouye, gingembre et bissap 03.jpg",
+    "subject": "gingembre",
+    "kind": "food"
+  },
+  "/images/generated/cote-d-ivoire/food-yamoussoukro-foutou.jpg": {
+    "author": "Cyriac Gbogou",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Foutou_sauce_graine_et_queue_de_boeuf.jpg",
+    "file": "File:Foutou sauce graine et queue de boeuf.jpg",
+    "subject": "Foutou",
+    "kind": "food"
+  },
+  "/images/generated/cote-d-ivoire/grand-bassam-musee.jpg": {
+    "author": "Modjou",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_National_du_costume_de_Grand_Bassam_2.jpg",
+    "file": "File:Musée National du costume de Grand Bassam 2.jpg",
+    "subject": "Musée",
+    "kind": "place"
+  },
+  "/images/generated/cote-d-ivoire/grand-bassam-plage.jpg": {
+    "author": "Erik Cleves Kristensen",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grand_Bassam_beach_(32581952484).jpg",
+    "file": "File:Grand Bassam beach (32581952484).jpg",
+    "subject": "plage",
+    "kind": "place"
+  },
+  "/images/generated/cote-d-ivoire/korhogo-fakaha.jpg": {
+    "author": "Rhodapenmarck",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Toile_de_Fakaha_(C%C3%B4te_d%27Ivoire).jpg",
+    "file": "File:Toile de Fakaha (Côte d'Ivoire).jpg",
+    "subject": "Fakaha",
+    "kind": "place"
+  },
+  "/images/generated/cote-d-ivoire/korhogo-hero.jpg": {
+    "author": "Manouka",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Mont_Korhogo_01.jpg",
+    "file": "File:Le Mont Korhogo 01.jpg",
+    "subject": "Korhogo",
+    "kind": "place"
+  },
+  "/images/generated/cote-d-ivoire/korhogo-waraniene.jpg": {
+    "author": "Manouka",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Articles_de_Warani%C3%A9n%C3%A9_04.jpg",
+    "file": "File:Articles de Waraniéné 04.jpg",
+    "subject": "Waraniéné",
+    "kind": "place"
+  },
+  "/images/generated/cote-d-ivoire/man-cascades.jpg": {
+    "author": "Albert Backer",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:La_Cascade_de_Man_1990.jpg",
+    "file": "File:La Cascade de Man 1990.jpg",
+    "subject": "Cascades",
+    "kind": "place"
+  },
+  "/images/generated/cote-d-ivoire/man-dent.jpg": {
+    "author": "FBilula",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Woman_with_watering_can,_Dent_de_Man.jpg",
+    "file": "File:Woman with watering can, Dent de Man.jpg",
+    "subject": "Dent",
+    "kind": "place"
+  },
+  "/images/generated/cote-d-ivoire/san-pedro-berebi.jpg": {
+    "author": "LIPARUS18",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:La_plage_de_Grand_Bereby.jpg",
+    "file": "File:La plage de Grand Bereby.jpg",
+    "subject": "Plage",
+    "kind": "place"
+  },
+  "/images/generated/cote-d-ivoire/san-pedro-hero.jpg": {
+    "author": "Dadrik",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:L%27entr%C3%A9e_de_l%27universit%C3%A9_de_San-P%C3%A9dro_02.jpg",
+    "file": "File:L'entrée de l'université de San-Pédro 02.jpg",
+    "subject": "San-Pédro",
+    "kind": "place"
+  },
+  "/images/generated/cote-d-ivoire/san-pedro-port.jpg": {
+    "author": "HONORE BOSSON",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Port_autonome_de_San-P%C3%A9dro_(Bosson)_(1).jpg",
+    "file": "File:Port autonome de San-Pédro (Bosson) (1).jpg",
+    "subject": "Port",
+    "kind": "place"
+  },
+  "/images/generated/cote-d-ivoire/san-pedro-tai.jpg": {
+    "author": "yakovlev.alexey from Moscow, Russia",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ta%C3%AF_National_Park_(24148248710).jpg",
+    "file": "File:Taï National Park (24148248710).jpg",
+    "subject": "national",
+    "kind": "place"
+  },
+  "/images/generated/cote-d-ivoire/yamoussoukro-basilique.jpg": {
+    "author": "jbdodane",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Plaque_Basilique_Notre-Dame_de_la_Paix_de_Yamoussoukro.jpg",
+    "file": "File:Plaque Basilique Notre-Dame de la Paix de Yamoussoukro.jpg",
+    "subject": "Basilique",
+    "kind": "place"
+  },
+  "/images/generated/cote-d-ivoire/yamoussoukro-caimans.jpg": {
+    "author": "Yapy1903",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lac_aux_ca%C3%AFmans_de_Yamoussoukro.jpg",
+    "file": "File:Lac aux caïmans de Yamoussoukro.jpg",
+    "subject": "caïmans",
+    "kind": "place"
+  },
+  "/images/generated/cote-d-ivoire/yamoussoukro-fondation.jpg": {
+    "author": "jbdodane",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fondation_F%C3%A9lix-Houphou%C3%ABt-Boigny,_depuis_route_Yamoussoukro.jpg",
+    "file": "File:Fondation Félix-Houphouët-Boigny, depuis route Yamoussoukro.jpg",
+    "subject": "Fondation",
+    "kind": "place"
+  },
+  "/images/generated/cote-d-ivoire/yamoussoukro-hero.jpg": {
+    "author": "Mickaël T.",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wv_Yamoussoukro_banner.jpg",
+    "file": "File:Wv Yamoussoukro banner.jpg",
+    "subject": "Yamoussoukro",
+    "kind": "place"
+  },
   "/images/generated/france/bordeaux-bourse.jpg": {
     "author": "Coyau",
     "license": "CC BY-SA 3.0",
@@ -1046,6 +1294,278 @@ const photoCredits = {
     "subject": "Vardzia",
     "kind": "place"
   },
+  "/images/generated/icelande/akureyri-godafoss.jpg": {
+    "author": "JRodSilva",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Akureyri_Go%C3%B0afoss.jpg",
+    "file": "File:Akureyri Goðafoss.jpg",
+    "subject": "Goðafoss",
+    "kind": "place"
+  },
+  "/images/generated/icelande/akureyri-hero.jpg": {
+    "author": "Virtual-Pano",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:03613_ISL_Akureyri_cruise_vessel_vapors_V_P.jpg",
+    "file": "File:03613 ISL Akureyri cruise vessel vapors V P.jpg",
+    "subject": "Akureyri",
+    "kind": "place"
+  },
+  "/images/generated/icelande/akureyri-kirkja.jpg": {
+    "author": "Spike",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Akureyrarkirkja_01.jpg",
+    "file": "File:Akureyrarkirkja 01.jpg",
+    "subject": "Akureyrarkirkja",
+    "kind": "place"
+  },
+  "/images/generated/icelande/food-hofn-plokkfiskur.jpg": {
+    "author": "Jasnaah",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Plokkfiskur_2.jpg",
+    "file": "File:Plokkfiskur 2.jpg",
+    "subject": "Plokkfiskur",
+    "kind": "food"
+  },
+  "/images/generated/icelande/food-reykjavik-kleinur.jpg": {
+    "author": "Steinninn ♨",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kleina.jpg",
+    "file": "File:Kleina.jpg",
+    "subject": "Kleinur",
+    "kind": "food"
+  },
+  "/images/generated/icelande/food-reykjavik-pylsur.jpg": {
+    "author": "Wilhelm Thomas Fiege",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:B%C3%A6jarins_beztu_pylsur,_Reykjav%C3%ADk.JPG",
+    "file": "File:Bæjarins beztu pylsur, Reykjavík.JPG",
+    "subject": "Pylsur",
+    "kind": "food"
+  },
+  "/images/generated/icelande/food-reykjavik-skyr.jpg": {
+    "author": "Xfigpower",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shell_of_Skyr.jpg",
+    "file": "File:Shell of Skyr.jpg",
+    "subject": "Skyr",
+    "kind": "food"
+  },
+  "/images/generated/icelande/food-selfoss-kjotsupa.jpg": {
+    "author": "Ypsilon from Finland",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kj%C3%B6ts%C3%BApa.JPG",
+    "file": "File:Kjötsúpa.JPG",
+    "subject": "Kjötsúpa",
+    "kind": "food"
+  },
+  "/images/generated/icelande/food-stykkisholmur-horpudiskur.jpg": {
+    "author": "PRA",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brochette_de_coquilles_Saint-Jacques_aux_morilles.JPG",
+    "file": "File:Brochette de coquilles Saint-Jacques aux morilles.JPG",
+    "subject": "Saint-Jacques",
+    "kind": "food"
+  },
+  "/images/generated/icelande/food-stykkisholmur-ponnukokur.jpg": {
+    "author": "Sylgja",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:P%C3%B6nnuk%C3%B6kur,_Markerville,_AB.jpg",
+    "file": "File:Pönnukökur, Markerville, AB.jpg",
+    "subject": "Pönnukökur",
+    "kind": "food"
+  },
+  "/images/generated/icelande/food-vik-hardfiskur.jpg": {
+    "author": "Liam Greenwell",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Drying_Cod_in_Iceland.JPG",
+    "file": "File:Drying Cod in Iceland.JPG",
+    "subject": "Harðfiskur",
+    "kind": "food"
+  },
+  "/images/generated/icelande/hofn-diamond-beach.jpg": {
+    "author": "Patrice78500",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Echouage_de_Sargasse_sur_la_plage_du_Diamant.jpg",
+    "file": "File:Echouage de Sargasse sur la plage du Diamant.jpg",
+    "subject": "Plage",
+    "kind": "place"
+  },
+  "/images/generated/icelande/hofn-hero.jpg": {
+    "author": "Holger Uwe Schmitt",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2400_Menschen_leben_in_H%C3%B6fn._05.jpg",
+    "file": "File:2400 Menschen leben in Höfn. 05.jpg",
+    "subject": "Höfn",
+    "kind": "place"
+  },
+  "/images/generated/icelande/hofn-jokulsarlon.jpg": {
+    "author": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:021_Wild_smiling_harbor_seal_at_J%C3%B6kuls%C3%A1rl%C3%B3n_(Iceland)_Photo_by_Giles_Laurent.jpg",
+    "file": "File:021 Wild smiling harbor seal at Jökulsárlón (Iceland) Photo by Giles Laurent.jpg",
+    "subject": "Jökulsárlón",
+    "kind": "place"
+  },
+  "/images/generated/icelande/hofn-vestrahorn.jpg": {
+    "author": "Jon Gretarsson",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vestrahorn_H%C3%B6fn_%C3%A1_Hornafir%C3%B0i_-_panoramio.jpg",
+    "file": "File:Vestrahorn Höfn á Hornafirði - panoramio.jpg",
+    "subject": "Vestrahorn",
+    "kind": "place"
+  },
+  "/images/generated/icelande/myvatn-baths.jpg": {
+    "author": "Bruce McAdam",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Myvatn_Nature_Baths_by_Bruce_McAdam.jpg",
+    "file": "File:Myvatn Nature Baths by Bruce McAdam.jpg",
+    "subject": "Mývatn",
+    "kind": "place"
+  },
+  "/images/generated/icelande/myvatn-dimmuborgir.jpg": {
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Walking_path_in_Dimmuborgir,_Iceland,_20240716_1303_1431.jpg",
+    "file": "File:Walking path in Dimmuborgir, Iceland, 20240716 1303 1431.jpg",
+    "subject": "Dimmuborgir",
+    "kind": "place"
+  },
+  "/images/generated/icelande/myvatn-hero.jpg": {
+    "author": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:039_Northern_lights_over_M%C3%BDvatn_(Iceland)_Photo_by_Giles_Laurent.jpg",
+    "file": "File:039 Northern lights over Mývatn (Iceland) Photo by Giles Laurent.jpg",
+    "subject": "Mývatn",
+    "kind": "place"
+  },
+  "/images/generated/icelande/myvatn-hverir.jpg": {
+    "author": "JRodSilva",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Iceland_Hverir_at_M%C3%BDvatn_(with_people).jpg",
+    "file": "File:Iceland Hverir at Mývatn (with people).jpg",
+    "subject": "Hverir",
+    "kind": "place"
+  },
+  "/images/generated/icelande/reykjavik-aeroport.jpg": {
+    "author": "SuperJet International",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SSJ100_Keflavik_runways_(5160518757).jpg",
+    "file": "File:SSJ100 Keflavik runways (5160518757).jpg",
+    "subject": "Keflavík",
+    "kind": "place"
+  },
+  "/images/generated/icelande/reykjavik-hallgrimskirkja.jpg": {
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Reykjav%C3%ADk_from_Hallgr%C3%ADmskirkja,_20230507_1229_5733.jpg",
+    "file": "File:View of Reykjavík from Hallgrímskirkja, 20230507 1229 5733.jpg",
+    "subject": "Hallgrímskirkja",
+    "kind": "place"
+  },
+  "/images/generated/icelande/reykjavik-harpa.jpg": {
+    "author": "H. Zell",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Harpa_harpa_01.jpg",
+    "file": "File:Harpa harpa 01.jpg",
+    "subject": "Harpa",
+    "kind": "place"
+  },
+  "/images/generated/icelande/reykjavik-hero.jpg": {
+    "author": "Mrfixter",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fr%C3%ADkirkjan_%C3%AD_Reykjav%C3%ADk_(Free_Church_Reykjavik).jpg",
+    "file": "File:Fríkirkjan í Reykjavík (Free Church Reykjavik).jpg",
+    "subject": "Reykjavík",
+    "kind": "place"
+  },
+  "/images/generated/icelande/reykjavik-sky-lagoon.jpg": {
+    "author": "Frank Denney frnkdnny",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Blue-lagoon-spa-spring_(Unsplash).jpg",
+    "file": "File:Blue-lagoon-spa-spring (Unsplash).jpg",
+    "subject": "Lagoon",
+    "kind": "place"
+  },
+  "/images/generated/icelande/selfoss-geysir.jpg": {
+    "author": "Andreas Tille",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Strokkur_geyser_eruption,_close-up_view.jpg",
+    "file": "File:Strokkur geyser eruption, close-up view.jpg",
+    "subject": "Geysir",
+    "kind": "place"
+  },
+  "/images/generated/icelande/selfoss-gullfoss.jpg": {
+    "author": "Ben &amp; Gab",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Selfoss_Falls,_Iceland_Road_trip_-_52591866147.jpg",
+    "file": "File:Selfoss Falls, Iceland Road trip - 52591866147.jpg",
+    "subject": "Selfoss",
+    "kind": "place"
+  },
+  "/images/generated/icelande/selfoss-hero.jpg": {
+    "author": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Selfoss_July_2014.JPG",
+    "file": "File:Selfoss July 2014.JPG",
+    "subject": "Selfoss",
+    "kind": "place"
+  },
+  "/images/generated/icelande/stykkisholmur-hero.jpg": {
+    "author": "Chensiyuan",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1_aerial_pano_stykkish%C3%B3lmur_2017.jpg",
+    "file": "File:1 aerial pano stykkishólmur 2017.jpg",
+    "subject": "Stykkishólmur",
+    "kind": "place"
+  },
+  "/images/generated/icelande/stykkisholmur-kirkjufell.jpg": {
+    "author": "Patrick Nouhailler's…",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grundarfj%C3%B6r%C3%B0ur_-_panoramio.jpg",
+    "file": "File:Grundarfjörður - panoramio.jpg",
+    "subject": "Kirkjufell",
+    "kind": "place"
+  },
+  "/images/generated/icelande/stykkisholmur-port.jpg": {
+    "author": "Richard Whitaker from London",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stykkisholmur_Harbour_at_night_(21907475888).jpg",
+    "file": "File:Stykkisholmur Harbour at night (21907475888).jpg",
+    "subject": "Stykkishólmur",
+    "kind": "place"
+  },
+  "/images/generated/icelande/stykkisholmur-snaefellsjokull.jpg": {
+    "author": "Axel Kristinsson from Reykjavík, Iceland",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sn%C3%A6fellsj%C3%B6kull_in_the_Morning_(7622876302)_(cropped).jpg",
+    "file": "File:Snæfellsjökull in the Morning (7622876302) (cropped).jpg",
+    "subject": "Snæfellsjökull",
+    "kind": "place"
+  },
+  "/images/generated/icelande/vik-dyrholaey.jpg": {
+    "author": "JavierOlivares",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dyrh%C3%B3laey_Arch_from_Reynisfjara,V%C3%ADk_%C3%AD_M%C3%BDrdal,_Su%C3%B0urland.jpg",
+    "file": "File:Dyrhólaey Arch from Reynisfjara,Vík í Mýrdal, Suðurland.jpg",
+    "subject": "Dyrhólaey",
+    "kind": "place"
+  },
+  "/images/generated/icelande/vik-reynisfjara.jpg": {
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Reynisfjara,_Su%C3%B0urland,_Islandia,_2014-08-17,_DD_164.JPG",
+    "file": "File:Reynisfjara, Suðurland, Islandia, 2014-08-17, DD 164.JPG",
+    "subject": "Reynisfjara",
+    "kind": "place"
+  },
+  "/images/generated/icelande/vik-skogafoss.jpg": {
+    "author": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sk%C3%B3gafoss_July_2014.JPG",
+    "file": "File:Skógafoss July 2014.JPG",
+    "subject": "Skógafoss",
+    "kind": "place"
+  },
   "/images/generated/italie/catane-centrale.jpg": {
     "author": "VincentLR",
     "license": "CC BY-SA 4.0",
@@ -1464,6 +1984,278 @@ const photoCredits = {
     "source": "https://commons.wikimedia.org/wiki/File:Pontile_Zattere_(Venezia).jpg",
     "file": "File:Pontile Zattere (Venezia).jpg",
     "subject": "Zattere"
+  },
+  "/images/generated/turquie/antalya-aeroport.jpg": {
+    "author": "Zalasem1",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Control_tower_at_the_airport_in_Antalya.jpg",
+    "file": "File:Control tower at the airport in Antalya.jpg",
+    "subject": "Antalya",
+    "kind": "place"
+  },
+  "/images/generated/turquie/antalya-aspendos.jpg": {
+    "author": "Saffron Blaze",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aspendos_Basilica_Antalya_Turkey.jpg",
+    "file": "File:Aspendos Basilica Antalya Turkey.jpg",
+    "subject": "Aspendos",
+    "kind": "place"
+  },
+  "/images/generated/turquie/antalya-hero.jpg": {
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Antalya_Clock_Tower_02.jpg",
+    "file": "File:Antalya Clock Tower 02.jpg",
+    "subject": "Antalya",
+    "kind": "place"
+  },
+  "/images/generated/turquie/antalya-kaleici.jpg": {
+    "author": "Qubated",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Antalya_Kalei%C3%A7i.jpg",
+    "file": "File:Antalya Kaleiçi.jpg",
+    "subject": "Kaleiçi",
+    "kind": "place"
+  },
+  "/images/generated/turquie/bodrum-aeroport.jpg": {
+    "author": "Kayhan ERTUGRUL",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MILAS_BODRUM_AIRPORT_-_panoramio.jpg",
+    "file": "File:MILAS BODRUM AIRPORT - panoramio.jpg",
+    "subject": "Milas-Bodrum",
+    "kind": "place"
+  },
+  "/images/generated/turquie/bodrum-chateau.jpg": {
+    "author": "Hamdigumus",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bodrum_Kalesi_ve_Yelkenliler_2015.jpg",
+    "file": "File:Bodrum Kalesi ve Yelkenliler 2015.jpg",
+    "subject": "Bodrum",
+    "kind": "place"
+  },
+  "/images/generated/turquie/bodrum-gumusluk.jpg": {
+    "author": "Koray",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:G%C3%BCm%C3%BC%C5%9Fl%C3%BCk,_Bodrum_2.jpg",
+    "file": "File:Gümüşlük, Bodrum 2.jpg",
+    "subject": "Gümüşlük",
+    "kind": "place"
+  },
+  "/images/generated/turquie/bodrum-hero.jpg": {
+    "author": "Serhio Magpie",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bodrum_Castle_(2017).jpg",
+    "file": "File:Bodrum Castle (2017).jpg",
+    "subject": "Bodrum",
+    "kind": "place"
+  },
+  "/images/generated/turquie/bodrum-theatre.jpg": {
+    "author": "Carole Raddato from FRANKFURT, Germany",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_theatre_of_ancient_Halicarnassus,_built_in_the_4th_century_BC_during_the_reign_of_King_Mausolos_and_enlarged_in_the_2nd_century_AD,_the_original_capacity_of_the_theatre_was_10,000,_Bodrum,_Turkey_(16456817694).jpg",
+    "file": "File:The theatre of ancient Halicarnassus, built in the 4th century BC during the reign of King Mausolos and enlarged in the 2nd century AD, the original capacity of the theatre was 10,000, Bodrum, Turkey (16456817694).jpg",
+    "subject": "Théâtre",
+    "kind": "place"
+  },
+  "/images/generated/turquie/cappadoce-aeroport.jpg": {
+    "author": "Ccapan",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kayseri_Erkilet_Airport_1.jpg",
+    "file": "File:Kayseri Erkilet Airport 1.jpg",
+    "subject": "Kayseri",
+    "kind": "place"
+  },
+  "/images/generated/turquie/cappadoce-derinkuyu.jpg": {
+    "author": "Nevit Dilmen (talk)",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_9831_Nevit.jpg",
+    "file": "File:Derinkuyu Underground City 9831 Nevit.jpg",
+    "subject": "Derinkuyu",
+    "kind": "place"
+  },
+  "/images/generated/turquie/cappadoce-goreme-museum.jpg": {
+    "author": "Ji-Elle",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:G%C3%B6reme-Mus%C3%A9e_en_plein_air-Vue_g%C3%A9n%C3%A9rale.jpg",
+    "file": "File:Göreme-Musée en plein air-Vue générale.jpg",
+    "subject": "Musée",
+    "kind": "place"
+  },
+  "/images/generated/turquie/cappadoce-hero.jpg": {
+    "author": "Viault",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cappadoce_776.jpg",
+    "file": "File:Cappadoce 776.jpg",
+    "subject": "Cappadoce",
+    "kind": "place"
+  },
+  "/images/generated/turquie/cappadoce-vallee-amour.jpg": {
+    "author": "Lanzonnet",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cappadoce_vall%C3%A9e_de_l%27amour.JPG",
+    "file": "File:Cappadoce vallée de l'amour.JPG",
+    "subject": "Vallée",
+    "kind": "place"
+  },
+  "/images/generated/turquie/food-cappadoce-manti.jpg": {
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Manti_preparation_and_a_knife.jpg",
+    "file": "File:Manti preparation and a knife.jpg",
+    "subject": "Mantı",
+    "kind": "food"
+  },
+  "/images/generated/turquie/food-istanbul-balik-ekmek.jpg": {
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bal%C4%B1k-ekmek_in_Ankara.jpg",
+    "file": "File:Balık-ekmek in Ankara.jpg",
+    "subject": "Balık ekmek",
+    "kind": "food"
+  },
+  "/images/generated/turquie/food-istanbul-kunefe.jpg": {
+    "author": "Basak",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C3%BCnefe_20230904.jpg",
+    "file": "File:Künefe 20230904.jpg",
+    "subject": "Künefe",
+    "kind": "food"
+  },
+  "/images/generated/turquie/food-istanbul-simit.jpg": {
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Simit_(rectangular).jpg",
+    "file": "File:Simit (rectangular).jpg",
+    "subject": "Simit",
+    "kind": "food"
+  },
+  "/images/generated/turquie/food-konya-firin-kebabi.jpg": {
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Konya_style_kuzu_tand%C4%B1r.jpg",
+    "file": "File:Konya style kuzu tandır.jpg",
+    "subject": "kebabı",
+    "kind": "food"
+  },
+  "/images/generated/turquie/food-konya-sekeri.jpg": {
+    "author": "Zeynel Cebeci",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mevlana_Candies_-_Mevlana_%C5%9Eekeri.jpg",
+    "file": "File:Mevlana Candies - Mevlana Şekeri.jpg",
+    "subject": "Mevlana",
+    "kind": "food"
+  },
+  "/images/generated/turquie/food-pamukkale-gozleme.jpg": {
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:G%C3%B6zleme_cooking.jpg",
+    "file": "File:Gözleme cooking.jpg",
+    "subject": "Gözleme",
+    "kind": "food"
+  },
+  "/images/generated/turquie/food-selcuk-enginar.jpg": {
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zeytinya%C4%9Fl%C4%B1_enginar.jpg",
+    "file": "File:Zeytinyağlı enginar.jpg",
+    "subject": "Zeytinyağlı",
+    "kind": "food"
+  },
+  "/images/generated/turquie/istanbul-aeroport.jpg": {
+    "author": "Matti Blume",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Istanbul_Airport,_Arnavutk%C3%B6y_(P1090186).jpg",
+    "file": "File:Istanbul Airport, Arnavutköy (P1090186).jpg",
+    "subject": "Istanbul",
+    "kind": "place"
+  },
+  "/images/generated/turquie/istanbul-bosphore.jpg": {
+    "author": "A.Savin",
+    "license": "FAL",
+    "source": "https://commons.wikimedia.org/wiki/File:Istanbul_asv2020-02_img55_View_of_Be%C5%9Fikta%C5%9F.jpg",
+    "file": "File:Istanbul asv2020-02 img55 View of Beşiktaş.jpg",
+    "subject": "Istanbul",
+    "kind": "place"
+  },
+  "/images/generated/turquie/istanbul-grand-bazar.jpg": {
+    "author": "Photo Gallery",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grand_bazar_II.jpg",
+    "file": "File:Grand bazar II.jpg",
+    "subject": "Grand",
+    "kind": "place"
+  },
+  "/images/generated/turquie/istanbul-hero.jpg": {
+    "author": "A.Savin",
+    "license": "FAL",
+    "source": "https://commons.wikimedia.org/wiki/File:Istanbul_asv2020-02_img19_Topkap%C4%B1_Palace.jpg",
+    "file": "File:Istanbul asv2020-02 img19 Topkapı Palace.jpg",
+    "subject": "Istanbul",
+    "kind": "place"
+  },
+  "/images/generated/turquie/istanbul-sainte-sophie.jpg": {
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Sainte-sophie,_a_Constantinople.jpg",
+    "file": "File:Sainte-sophie, a Constantinople.jpg",
+    "subject": "Sainte-Sophie",
+    "kind": "place"
+  },
+  "/images/generated/turquie/konya-hero.jpg": {
+    "author": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:(MHNT)_Rethera_komarovi_drilon_MHNT_Konya_prov._Turquie,_male_ventral.jpg",
+    "file": "File:(MHNT) Rethera komarovi drilon MHNT Konya prov. Turquie, male ventral.jpg",
+    "subject": "Konya",
+    "kind": "place"
+  },
+  "/images/generated/turquie/konya-mevlana.jpg": {
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mevlana_M%C3%BCzesi_01.jpg",
+    "file": "File:Mevlana Müzesi 01.jpg",
+    "subject": "Mevlana",
+    "kind": "place"
+  },
+  "/images/generated/turquie/pamukkale-hero.jpg": {
+    "author": "A.Savin",
+    "license": "FAL",
+    "source": "https://commons.wikimedia.org/wiki/File:TR_Pamukkale_White_Terraces_asv2020-02_img16.jpg",
+    "file": "File:TR Pamukkale White Terraces asv2020-02 img16.jpg",
+    "subject": "Pamukkale",
+    "kind": "place"
+  },
+  "/images/generated/turquie/pamukkale-travertins.jpg": {
+    "author": "Herbert Weber, Hildesheim",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pamukkale-7090.jpg",
+    "file": "File:Pamukkale-7090.jpg",
+    "subject": "Pamukkale",
+    "kind": "place"
+  },
+  "/images/generated/turquie/selcuk-aeroport.jpg": {
+    "author": "T-9000 at English Wikipedia",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:IzmirRADAR.JPG",
+    "file": "File:IzmirRADAR.JPG",
+    "subject": "Izmir",
+    "kind": "place"
+  },
+  "/images/generated/turquie/selcuk-hero.jpg": {
+    "author": "Bernard Gagnon",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sel%C3%A7uk_Sultan_T%C3%BCrbe.jpg",
+    "file": "File:Selçuk Sultan Türbe.jpg",
+    "subject": "Selçuk",
+    "kind": "place"
+  },
+  "/images/generated/turquie/selcuk-sirince.jpg": {
+    "author": "Ahmet Tuna Yesilyayl…",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%C5%9Eirince_-_panoramio_(1).jpg",
+    "file": "File:Şirince - panoramio (1).jpg",
+    "subject": "Şirince",
+    "kind": "place"
   }
 };
 

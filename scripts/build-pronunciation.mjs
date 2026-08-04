@@ -27,7 +27,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const countries = ["france", "italie", "georgie", "chine"];
+const countries = ["france", "italie", "georgie", "chine", "turquie", "icelande", "cote-d-ivoire", "usa", "russie"];
 const destinations = await Promise.all(
   countries.map(async (id) => (await import(join(root, "src/data", `${id}.js`))).default),
 );
@@ -84,15 +84,21 @@ const models = {
   "es-es": "es/es_ES/davefx/medium/es_ES-davefx-medium",
   "it-it": "it/it_IT/paola/medium/it_IT-paola-medium",
   "pt-pt": "pt/pt_PT/tugão/medium/pt_PT-tugão-medium",
-  "fr-fr": "fr/fr_FR/upmc/medium/fr_FR-upmc-medium",
+  "fr-fr": "fr/fr_FR/siwis/medium/fr_FR-siwis-medium",
   "ka-ge": "ka/ka_GE/natia/medium/ka_GE-natia-medium",
+  "is-is": "is/is_IS/salka/medium/is_IS-salka-medium",
+  "en-us": "en/en_US/lessac/high/en_US-lessac-high",
+  // Pas de modèle libanais dédié dans le dépôt : `kareem` (jordanien) reste la
+  // voix arabe la plus proche disponible, aliasée sous son propre code plutôt
+  // que de mentir sur `profile.speech.lang` des villes du Liban.
+  "ar-lb": "ar/ar_JO/kareem/medium/ar_JO-kareem-medium",
 };
 
-// Voix multi-locuteurs : `upmc` en porte deux (0 et 1). Les modèles à un seul
-// locuteur ignorent ce réglage, on peut donc le laisser vide pour eux.
-const speakers = {
-  "fr-fr": 0,
-};
+// Voix multi-locuteurs : aucune aujourd'hui (siwis et les autres voix listées
+// ci-dessus n'ont qu'un seul locuteur). `upmc`, remplacée pour le français —
+// corpus de lecture académique, plat — en portait deux (0 et 1) et utilisait
+// ce réglage ; `siwis` sonne plus vivante, pas besoin de choisir un locuteur.
+const speakers = {};
 
 // Langues sans modèle Piper, servies par une voix du système macOS. `Sinji` est
 // une vraie voix cantonaise : pour Hong Kong, elle dit le nom avec le bon accent
