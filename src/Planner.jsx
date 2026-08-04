@@ -5,6 +5,7 @@ import Changelog from "./Changelog";
 import changelog from "./data/changelog";
 import { destinations, regionsOf } from "./data";
 import { buildItinerary, paces } from "./itinerary";
+import { track } from "./analytics";
 
 const presets = [
   { label: "Un week-end", days: 3 },
@@ -50,6 +51,7 @@ export default function Planner({ onCompose }) {
     setDestination(next);
     setFocus(null);
     setStep(0);
+    track("destination_selectionnee", { pays: next.country });
   };
 
   const surpriseMe = () => {
@@ -58,9 +60,17 @@ export default function Planner({ onCompose }) {
     const nextFocus = Math.random() > 0.55 && regionList.length ? pickRandom(regionList).id : null;
     setDestination(next);
     setFocus(nextFocus);
-    setDays(pickRandom(presets).days);
-    setPace(pickRandom(paces).id);
+    const nextDays = pickRandom(presets).days;
+    const nextPace = pickRandom(paces).id;
+    setDays(nextDays);
+    setPace(nextPace);
     setStep(fieldStepsFor(regionList.length > 0).length - 1);
+    track("itineraire_aleatoire", {
+      pays: next.country,
+      cadrage: nextFocus,
+      jours: nextDays,
+      rythme: nextPace,
+    });
   };
 
   const goNext = () => setStep((value) => Math.min(value + 1, fieldSteps.length - 1));
