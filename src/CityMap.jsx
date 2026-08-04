@@ -20,13 +20,47 @@ function toCoordinates({ x, y }, zoom) {
   return [latitude, longitude];
 }
 
+// Fits the view to every POI of the chapter, the way Leaflet's fitBounds would,
+// instead of relying on the hand-picked center/zoom recorded per city.
+function fitPois(pois, size, fallback) {
+  if (!pois?.length) return fallback;
+  const lats = pois.map((poi) => poi.coordinates[0]);
+  const lons = pois.map((poi) => poi.coordinates[1]);
+  const north = Math.max(...lats);
+  const south = Math.min(...lats);
+  const east = Math.max(...lons);
+  const west = Math.min(...lons);
+
+  const paddingX = Math.max(size.width * 0.24, 80);
+  const paddingY = Math.max(size.height * 0.18, 80);
+  const availWidth = Math.max(size.width - paddingX * 2, 160);
+  const availHeight = Math.max(size.height - paddingY * 2, 160);
+
+  let zoom = 15;
+  for (; zoom > 9; zoom -= 1) {
+    const nw = toWorld([north, west], zoom);
+    const se = toWorld([south, east], zoom);
+    if (se.x - nw.x <= availWidth && se.y - nw.y <= availHeight) break;
+  }
+
+  const nw = toWorld([north, west], zoom);
+  const se = toWorld([south, east], zoom);
+  const center = toCoordinates({ x: (nw.x + se.x) / 2, y: (nw.y + se.y) / 2 }, zoom);
+  return { center, zoom };
+}
+
 export default function CityMap({ stop, index, onExit, onOpenStory, origin }) {
   const canvasRef = useRef(null);
   const dragRef = useRef(null);
   const story = stop;
   const [size, setSize] = useState({ width: 1440, height: 900 });
-  const [center, setCenter] = useState(story.center);
-  const [zoom, setZoom] = useState(story.cityZoom);
+  const initialView = useMemo(
+    () => fitPois(story.pois, size, { center: story.center, zoom: story.cityZoom }),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [story],
+  );
+  const [center, setCenter] = useState(initialView.center);
+  const [zoom, setZoom] = useState(initialView.zoom);
   const [dragging, setDragging] = useState(false);
 
   useEffect(() => {
@@ -109,8 +143,9 @@ export default function CityMap({ stop, index, onExit, onOpenStory, origin }) {
   };
 
   const resetView = () => {
-    setCenter([...story.center]);
-    setZoom(story.cityZoom);
+    const fit = fitPois(story.pois, size, { center: story.center, zoom: story.cityZoom });
+    setCenter([...fit.center]);
+    setZoom(fit.zoom);
   };
 
   return (
@@ -154,8 +189,16 @@ export default function CityMap({ stop, index, onExit, onOpenStory, origin }) {
             >
               <span>{String(poiIndex + 1).padStart(2, "0")}</span>
               <div>
-                <strong>{poi.name}</strong>
-                <small>{poi.note}</small>
+                <span
+                  className="city-map-poi-photo"
+                  style={{ backgroundImage: `url(${poi.image ?? story.heroImage})` }}
+                  role="img"
+                  aria-label={poi.name}
+                />
+                <span className="city-map-poi-text">
+                  <strong>{poi.title ?? poi.name}</strong>
+                  <small>{poi.note}</small>
+                </span>
               </div>
             </div>
           ))}

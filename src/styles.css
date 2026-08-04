@@ -1493,9 +1493,27 @@ select,
 }
 
 .city-map-poi > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   padding: 7px 9px;
   border: 1px solid rgba(25,26,25,.23);
   background: rgba(250,249,246,.93);
+}
+
+/* Vignette du lieu : l'image du POI, son propre visuel de chapitre en repli. */
+.city-map-poi-photo {
+  display: block;
+  inline-size: 34px;
+  block-size: 34px;
+  flex: 0 0 auto;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.city-map-poi-text {
+  display: block;
 }
 
 .city-map-poi strong,
@@ -1517,6 +1535,11 @@ select,
 .city-map-poi:nth-child(even) {
   flex-direction: row-reverse;
   transform: translate(calc(-100% + 16px), -16px);
+}
+
+/* Étiquette posée à gauche du point : la vignette reste du côté du point. */
+.city-map-poi:nth-child(even) > div {
+  flex-direction: row-reverse;
 }
 
 .city-map-zoom {

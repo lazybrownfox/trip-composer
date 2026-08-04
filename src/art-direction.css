@@ -407,6 +407,11 @@ body,
   transform: translateX(0);
 }
 
+.city-map-poi-photo {
+  border: 1px solid var(--raya-line);
+  border-radius: 6px;
+}
+
 .city-map-zoom,
 .city-map-back {
   border-color: var(--raya-line);

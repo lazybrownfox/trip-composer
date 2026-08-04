@@ -4,6 +4,8 @@
 //   node scripts/fetch-photos.mjs            # tout ce qui manque
 //   node scripts/fetch-photos.mjs italie     # une destination
 //   node scripts/fetch-photos.mjs --force    # re-télécharge
+//   node scripts/fetch-photos.mjs italie --only=milan-navigli,syracuse-gare
+//                                             # ne touche (et ne revérifie) que ces slugs
 
 import { mkdir, readFile, rm, stat, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
@@ -444,6 +446,10 @@ async function verify(manifest, credits) {
 async function main() {
   const args = process.argv.slice(2);
   const force = args.includes("--force");
+  const onlyArg = args.find((arg) => arg.startsWith("--only="));
+  // Restreint le passage (téléchargement ET revérification) à ces slugs :
+  // le reste du pays, déjà en place, n'est ni relu ni retouché.
+  const onlySlugs = onlyArg ? new Set(onlyArg.slice("--only=".length).split(",")) : null;
   const only = args.filter((arg) => !arg.startsWith("--"));
 
   const ids = only.length ? only : ["france", "italie"];
@@ -454,7 +460,9 @@ async function main() {
 
   for (const id of ids) {
     const destination = (await import(join(root, "src/data", `${id}.js`))).default;
-    const manifest = manifestOf(destination);
+    const manifest = onlySlugs
+      ? manifestOf(destination).filter((entry) => onlySlugs.has(entry.slug))
+      : manifestOf(destination);
     console.log(`\n${destination.country} — ${manifest.length} visuels`);
 
     // Les fichiers déjà crédités pour ce pays sont réputés pris.
