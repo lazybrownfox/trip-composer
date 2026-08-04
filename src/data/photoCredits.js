@@ -1985,6 +1985,422 @@ const photoCredits = {
     "file": "File:Pontile Zattere (Venezia).jpg",
     "subject": "Zattere"
   },
+  "/images/generated/suisse/bale-dreilandereck.jpg": {
+    "author": "Armineaghayan",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dreil%C3%A4ndereck_by_ArmAg.jpg",
+    "file": "File:Dreiländereck by ArmAg.jpg",
+    "subject": "Dreiländereck",
+    "kind": "place"
+  },
+  "/images/generated/suisse/bale-hero.jpg": {
+    "author": "Anonym/e Künstler/in",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Zentralbibliothek_Z%C3%BCrich_-_B%C3%A2le_Capitale_du_Canton_de_m%C3%AAme_nom_en_Suisse_-_991061508969705501.jpg",
+    "file": "File:Zentralbibliothek Zürich - Bâle Capitale du Canton de même nom en Suisse - 991061508969705501.jpg",
+    "subject": "Bâle",
+    "kind": "place"
+  },
+  "/images/generated/suisse/bale-kunstmuseum.jpg": {
+    "author": "Wladyslaw Sojka",
+    "license": "FAL",
+    "source": "https://commons.wikimedia.org/wiki/File:Basel_-_2017_-_Kunstmuseum_Basel_-_Altbau.jpg",
+    "file": "File:Basel - 2017 - Kunstmuseum Basel - Altbau.jpg",
+    "subject": "Kunstmuseum",
+    "kind": "place"
+  },
+  "/images/generated/suisse/berne-arcades.jpg": {
+    "author": "Alain Rouiller",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Centre_et_vieille-ville_G%C3%AAnes_1877_(8379504547).jpg",
+    "file": "File:Centre et vieille-ville Gênes 1877 (8379504547).jpg",
+    "subject": "Vieille",
+    "kind": "place"
+  },
+  "/images/generated/suisse/berne-hero.jpg": {
+    "author": "Daniel Kraft",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bern_Panorama_von_Rosengarten_20211007.jpg",
+    "file": "File:Bern Panorama von Rosengarten 20211007.jpg",
+    "subject": "Berne",
+    "kind": "place"
+  },
+  "/images/generated/suisse/berne-ours.jpg": {
+    "author": "Sandro Senn",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:B%C3%A4rengraben_Bern.JPG",
+    "file": "File:Bärengraben Bern.JPG",
+    "subject": "Berne",
+    "kind": "place"
+  },
+  "/images/generated/suisse/berne-zytglogge.jpg": {
+    "author": "Dmitry A. Mottl",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Zytglogge_clock_tower.jpg",
+    "file": "File:The Zytglogge clock tower.jpg",
+    "subject": "Zytglogge",
+    "kind": "place"
+  },
+  "/images/generated/suisse/food-bale-fasnachtschuechli.jpg": {
+    "author": "No machine-readable author provided. Irmgard assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fasnachtschuechli1.jpg",
+    "file": "File:Fasnachtschuechli1.jpg",
+    "subject": "Fasnachtschüechli",
+    "kind": "food"
+  },
+  "/images/generated/suisse/food-bale-mehlsuppe.jpg": {
+    "author": "Luguriollum Basiliense",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Basler-Mehlsuppe_2020-01-10_01.jpg",
+    "file": "File:Basler-Mehlsuppe 2020-01-10 01.jpg",
+    "subject": "Mehlsuppe",
+    "kind": "food"
+  },
+  "/images/generated/suisse/food-berne-meringue.jpg": {
+    "author": "sobolevnrm",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Meringues_%C3%A0_la_cr%C3%A8me_de_Gruy%C3%A8re.jpg",
+    "file": "File:Meringues à la crème de Gruyère.jpg",
+    "subject": "Meringue",
+    "kind": "food"
+  },
+  "/images/generated/suisse/food-berne-rosti.jpg": {
+    "author": "Poupou l'quourouce",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:R%C3%B6sti_mit_Pfannenwender.jpg",
+    "file": "File:Rösti mit Pfannenwender.jpg",
+    "subject": "Rösti",
+    "kind": "food"
+  },
+  "/images/generated/suisse/food-geneve-greubons.jpg": {
+    "author": "The original uploader was PhilFree at French Wikipedia.",
+    "license": "CC BY-SA 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Taille_aux_greubons.jpg",
+    "file": "File:Taille aux greubons.jpg",
+    "subject": "greubons",
+    "kind": "food"
+  },
+  "/images/generated/suisse/food-interlaken-alplermagronen.jpg": {
+    "author": "Adrian Michael",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%C3%84lplermagronen_2021.jpeg",
+    "file": "File:Älplermagronen 2021.jpeg",
+    "subject": "Älplermagronen",
+    "kind": "food"
+  },
+  "/images/generated/suisse/food-lausanne-malakoff.jpg": {
+    "author": "Popo le Chien",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Malakoff.jpeg",
+    "file": "File:Malakoff.jpeg",
+    "subject": "Malakoff",
+    "kind": "food"
+  },
+  "/images/generated/suisse/food-lausanne-papet.jpg": {
+    "author": "Popo le Chien",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Papet_vaudois2.jpg",
+    "file": "File:Papet vaudois2.jpg",
+    "subject": "vaudois",
+    "kind": "food"
+  },
+  "/images/generated/suisse/food-lucerne-chuegelipastete.jpg": {
+    "author": "Sandstein",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Luzerner_Ch%C3%BCgelipastete_(Nachbildung).jpg",
+    "file": "File:Luzerner Chügelipastete (Nachbildung).jpg",
+    "subject": "Chügelipastete",
+    "kind": "food"
+  },
+  "/images/generated/suisse/food-lugano-risotto.jpg": {
+    "author": "Number55",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Risotto_ai_funghi_porcini.JPG",
+    "file": "File:Risotto ai funghi porcini.JPG",
+    "subject": "Risotto",
+    "kind": "food"
+  },
+  "/images/generated/suisse/food-st-moritz-buendnerfleisch.jpg": {
+    "author": "A.Savin",
+    "license": "FAL",
+    "source": "https://commons.wikimedia.org/wiki/File:Luzern_asv2022-10_B%C3%BCndnerland_Vorspeise_B%C3%BCndnerfleisch.jpg",
+    "file": "File:Luzern asv2022-10 Bündnerland Vorspeise Bündnerfleisch.jpg",
+    "subject": "Bündnerfleisch",
+    "kind": "food"
+  },
+  "/images/generated/suisse/food-st-moritz-capuns.jpg": {
+    "author": "Adrian Michael",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Capuns_Jos%C3%A9.jpeg",
+    "file": "File:Capuns José.jpeg",
+    "subject": "Capuns",
+    "kind": "food"
+  },
+  "/images/generated/suisse/food-zermatt-viande-sechee.jpg": {
+    "author": "Fanny Schertzer",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brisol%C3%A9e_-_F%C3%AAte_de_la_ch%C3%A2taigne.jpg",
+    "file": "File:Brisolée - Fête de la châtaigne.jpg",
+    "subject": "Viande",
+    "kind": "food"
+  },
+  "/images/generated/suisse/food-zurich-geschnetzeltes.jpg": {
+    "author": "Benreis",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kalbsleber_und_Z%C3%BCrcher_Geschnetzeltes_Zeughauskeller_Z%C3%BCrich.jpg",
+    "file": "File:Kalbsleber und Zürcher Geschnetzeltes Zeughauskeller Zürich.jpg",
+    "subject": "Geschnetzeltes",
+    "kind": "food"
+  },
+  "/images/generated/suisse/food-zurich-luxemburgerli.jpg": {
+    "author": "Orever",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Luxemburgerli_zurich_Sprungli.JPG",
+    "file": "File:Luxemburgerli zurich Sprungli.JPG",
+    "subject": "Luxemburgerli",
+    "kind": "food"
+  },
+  "/images/generated/suisse/food-zurich-tirggel.jpg": {
+    "author": "Boahee",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Industrielle_Produktion.JPG",
+    "file": "File:Industrielle Produktion.JPG",
+    "subject": "Tirggel",
+    "kind": "food"
+  },
+  "/images/generated/suisse/geneve-hero.jpg": {
+    "author": "Tiia Monto",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_Geneva_panorama.jpg",
+    "file": "File:Lake Geneva panorama.jpg",
+    "subject": "Genève",
+    "kind": "place"
+  },
+  "/images/generated/suisse/geneve-jet-eau.jpg": {
+    "author": "Wikibusters",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jet_d%27eau_de_Gen%C3%A8ve_(swiss).jpg",
+    "file": "File:Jet d'eau de Genève (swiss).jpg",
+    "subject": "Genève",
+    "kind": "place"
+  },
+  "/images/generated/suisse/geneve-nations.jpg": {
+    "author": "Henri Musielak",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gen%C3%A8ve_-_Le_Palais_des_Nations_et_la_sph%C3%A8re_armillaire_(1952).jpg",
+    "file": "File:Genève - Le Palais des Nations et la sphère armillaire (1952).jpg",
+    "subject": "Palais",
+    "kind": "place"
+  },
+  "/images/generated/suisse/geneve-vieille-ville.jpg": {
+    "author": "Yann (talk)",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_de_la_cath%C3%A9drale_Saint-Pierre_de_Gen%C3%A8ve_2009-07-11.jpg",
+    "file": "File:Façade de la cathédrale Saint-Pierre de Genève 2009-07-11.jpg",
+    "subject": "Cathédrale",
+    "kind": "place"
+  },
+  "/images/generated/suisse/interlaken-brienz.jpg": {
+    "author": "Carsten Steger",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Lake_Brienz_(view_from_the_southwest).jpg",
+    "file": "File:Aerial image of Lake Brienz (view from the southwest).jpg",
+    "subject": "Brienz",
+    "kind": "place"
+  },
+  "/images/generated/suisse/interlaken-hero.jpg": {
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Interlaken_Kursaal_mit_Jungfrau.jpg",
+    "file": "File:Interlaken Kursaal mit Jungfrau.jpg",
+    "subject": "Interlaken",
+    "kind": "place"
+  },
+  "/images/generated/suisse/interlaken-hohematte.jpg": {
+    "author": "Leonhard Lenz",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:H%C3%B6hematte_Interlaken_2022-10-02_07.jpg",
+    "file": "File:Höhematte Interlaken 2022-10-02 07.jpg",
+    "subject": "Höhematte",
+    "kind": "place"
+  },
+  "/images/generated/suisse/interlaken-jungfraujoch.jpg": {
+    "author": "Rosser1954",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Interlaken_from_the_Jungfraujoch,_Switzerland.jpg",
+    "file": "File:Interlaken from the Jungfraujoch, Switzerland.jpg",
+    "subject": "Jungfraujoch",
+    "kind": "place"
+  },
+  "/images/generated/suisse/lausanne-cathedrale.jpg": {
+    "author": "Zairon",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lausanne_Cath%C3%A9drale_Notre-Dame_07.jpg",
+    "file": "File:Lausanne Cathédrale Notre-Dame 07.jpg",
+    "subject": "Cathédrale",
+    "kind": "place"
+  },
+  "/images/generated/suisse/lausanne-hero.jpg": {
+    "author": "Gzzz",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Saint-Maire_Lausanne_2020.jpg",
+    "file": "File:Château Saint-Maire Lausanne 2020.jpg",
+    "subject": "Lausanne",
+    "kind": "place"
+  },
+  "/images/generated/suisse/lausanne-lavaux.jpg": {
+    "author": "Guérin Nicolas (messages)",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lavaux_c%C3%B4t%C3%A9_Lausanne_3.JPG",
+    "file": "File:Lavaux côté Lausanne 3.JPG",
+    "subject": "Lavaux",
+    "kind": "place"
+  },
+  "/images/generated/suisse/lucerne-hero.jpg": {
+    "author": "NOTE: This image is a panorama consisting of multiple frames that were merged or stitched ",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:CH.LU.Luzern_Kapellbr%C3%BCcke_01_16x9-R_16384x9216.jpg",
+    "file": "File:CH.LU.Luzern Kapellbrücke 01 16x9-R 16384x9216.jpg",
+    "subject": "Luzern",
+    "kind": "place"
+  },
+  "/images/generated/suisse/lucerne-kapellbrucke.jpg": {
+    "author": "A.Savin",
+    "license": "FAL",
+    "source": "https://commons.wikimedia.org/wiki/File:Luzern_asv2022-10_Kapellbr%C3%BCcke_img1.jpg",
+    "file": "File:Luzern asv2022-10 Kapellbrücke img1.jpg",
+    "subject": "Kapellbrücke",
+    "kind": "place"
+  },
+  "/images/generated/suisse/lucerne-lion.jpg": {
+    "author": "Godot13",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:L%C3%B6wendenkmal_-_The_Lion_Monument_(Lucerne)_02.jpg",
+    "file": "File:Löwendenkmal - The Lion Monument (Lucerne) 02.jpg",
+    "subject": "Löwendenkmal",
+    "kind": "place"
+  },
+  "/images/generated/suisse/lucerne-pilate.jpg": {
+    "author": "Print made by: Armand Cuvillier Printed by: Lemercier &amp; Cie Published by: Briquet",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Lucerne_et_le_Mont_Pilate_(BM_1935,0309.177).jpg",
+    "file": "File:Lucerne et le Mont Pilate (BM 1935,0309.177).jpg",
+    "subject": "Mont",
+    "kind": "place"
+  },
+  "/images/generated/suisse/lugano-hero.jpg": {
+    "author": "Aconcagua",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lugano_from_Sighignola.jpg",
+    "file": "File:Lugano from Sighignola.jpg",
+    "subject": "Lugano",
+    "kind": "place"
+  },
+  "/images/generated/suisse/lugano-lungolago.jpg": {
+    "author": "Massimo Macconi",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Lungolago_di_Paradiso,_Lugano_2004.jpg",
+    "file": "File:Lungolago di Paradiso, Lugano 2004.jpg",
+    "subject": "Lungolago",
+    "kind": "place"
+  },
+  "/images/generated/suisse/lugano-montebre.jpg": {
+    "author": "John Samuel",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Lake_Lugano_and_Monte_Br%C3%A8_13.jpg",
+    "file": "File:View of Lake Lugano and Monte Brè 13.jpg",
+    "subject": "Monte",
+    "kind": "place"
+  },
+  "/images/generated/suisse/lugano-santa-maria.jpg": {
+    "author": "Monster4711",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kirche_Santa_Maria_degli_Angioli.jpg",
+    "file": "File:Kirche Santa Maria degli Angioli.jpg",
+    "subject": "Santa",
+    "kind": "place"
+  },
+  "/images/generated/suisse/st-moritz-bobrun.jpg": {
+    "author": "Sandro Halank, Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2022-01-23_Olympia_Bob_Run_St._Moritz%E2%80%93Celerina_at_2021-22_St._Moritz%E2%80%93Celerina_Luge_World_Cup_and_European_Championships_by_Sandro_Halank%E2%80%93013.jpg",
+    "file": "File:2022-01-23 Olympia Bob Run St. Moritz–Celerina at 2021-22 St. Moritz–Celerina Luge World Cup and European Championships by Sandro Halank–013.jpg",
+    "subject": "Olympia",
+    "kind": "place"
+  },
+  "/images/generated/suisse/st-moritz-corvatsch.jpg": {
+    "author": "Rabiator larry",
+    "license": "CC BY 2.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:Corvatsch.jpg",
+    "file": "File:Corvatsch.jpg",
+    "subject": "Corvatsch",
+    "kind": "place"
+  },
+  "/images/generated/suisse/st-moritz-hero.jpg": {
+    "author": "Croisset, Francis de (1877-1937). Auteur de lettres",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:1_lettre_autographe_sign%C3%A9e_de_Francis_de_Croisset_%C3%A0_Jules_Massenet,_Saint-Moritz_(Suisse)_(manuscrit_autographe)_-_btv1b53106383b_(1_of_2).jpg",
+    "file": "File:1 lettre autographe signée de Francis de Croisset à Jules Massenet, Saint-Moritz (Suisse) (manuscrit autographe) - btv1b53106383b (1 of 2).jpg",
+    "subject": "Saint-Moritz",
+    "kind": "place"
+  },
+  "/images/generated/suisse/zermatt-gornergrat.jpg": {
+    "author": "Tobi 87",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Panorama_vom_Gornergrat-Zermatt.jpg",
+    "file": "File:Panorama vom Gornergrat-Zermatt.jpg",
+    "subject": "Gornergrat",
+    "kind": "place"
+  },
+  "/images/generated/suisse/zermatt-hero.jpg": {
+    "author": "chensiyuan",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1_zermatt_night_2012.jpg",
+    "file": "File:1 zermatt night 2012.jpg",
+    "subject": "Zermatt",
+    "kind": "place"
+  },
+  "/images/generated/suisse/zermatt-musee.jpg": {
+    "author": "Tiia Monto",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Matterhorn_Museum.jpg",
+    "file": "File:Matterhorn Museum.jpg",
+    "subject": "Matterhorn",
+    "kind": "place"
+  },
+  "/images/generated/suisse/zermatt-village.jpg": {
+    "author": "böhringer friedrich",
+    "license": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Hinterdorf_5_Gais_AR.jpg",
+    "file": "File:Hinterdorf 5 Gais AR.jpg",
+    "subject": "Hinterdorf",
+    "kind": "place"
+  },
+  "/images/generated/suisse/zurich-bahnhofstrasse.jpg": {
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_(Schweiz),_Auto_in_der_Bahnhofstrasse_--_2011_--_1425.jpg",
+    "file": "File:Zürich (Schweiz), Auto in der Bahnhofstrasse -- 2011 -- 1425.jpg",
+    "subject": "Bahnhofstrasse",
+    "kind": "place"
+  },
+  "/images/generated/suisse/zurich-grossmunster.jpg": {
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grossm%C3%BCnster_and_Limmat_River,_Zurich,_20250330_1239_7931.jpg",
+    "file": "File:Grossmünster and Limmat River, Zurich, 20250330 1239 7931.jpg",
+    "subject": "Grossmünster",
+    "kind": "place"
+  },
+  "/images/generated/suisse/zurich-hero.jpg": {
+    "author": "Daniel Kraft",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_view_Quaibr%C3%BCcke_20200702.jpg",
+    "file": "File:Zürich view Quaibrücke 20200702.jpg",
+    "subject": "Zurich",
+    "kind": "place"
+  },
   "/images/generated/turquie/antalya-aeroport.jpg": {
     "author": "Zalasem1",
     "license": "CC BY 4.0",
@@ -2255,6 +2671,342 @@ const photoCredits = {
     "source": "https://commons.wikimedia.org/wiki/File:%C5%9Eirince_-_panoramio_(1).jpg",
     "file": "File:Şirince - panoramio (1).jpg",
     "subject": "Şirince",
+    "kind": "place"
+  },
+  "/images/generated/usa/flagstaff-grand-canyon.jpg": {
+    "author": "Mgimelfarb",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_South_Rim_at_Sunset.jpg",
+    "file": "File:Grand Canyon South Rim at Sunset.jpg",
+    "subject": "Grand",
+    "kind": "place"
+  },
+  "/images/generated/usa/flagstaff-hero.jpg": {
+    "author": "PIERRE ANDRE LECLERCQ",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:66_Road,_Flagstaff,_Arizona,_%C3%89tats-Unis.jpg",
+    "file": "File:66 Road, Flagstaff, Arizona, États-Unis.jpg",
+    "subject": "Flagstaff",
+    "kind": "place"
+  },
+  "/images/generated/usa/flagstaff-lowell.jpg": {
+    "author": "Laurelle Stoughton",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lowell_Observatory_Obelisk_Monument.jpg",
+    "file": "File:Lowell Observatory Obelisk Monument.jpg",
+    "subject": "Lowell",
+    "kind": "place"
+  },
+  "/images/generated/usa/flagstaff-sedona.jpg": {
+    "author": "Brady Smith; Coconino National Forest",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_Rocks_of_Sedona_seen_from_Hwy_89A_(3910051537).jpg",
+    "file": "File:Red Rocks of Sedona seen from Hwy 89A (3910051537).jpg",
+    "subject": "Sedona",
+    "kind": "place"
+  },
+  "/images/generated/usa/food-flagstaff-burger.jpg": {
+    "author": "Glen MacLarty from Toronto, Canada",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Burger_from_The_Local_Gastropub_(7268273168).jpg",
+    "file": "File:Burger from The Local Gastropub (7268273168).jpg",
+    "subject": "Burger",
+    "kind": "food"
+  },
+  "/images/generated/usa/food-flagstaff-frybread.jpg": {
+    "author": "tinyfroglet",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Navajo_Fry_Bread.jpg",
+    "file": "File:Navajo Fry Bread.jpg",
+    "subject": "bread",
+    "kind": "food"
+  },
+  "/images/generated/usa/food-losangeles-kbbq.jpg": {
+    "author": "Benoît Prieur",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barbecue_cor%C3%A9en_Restaurant_Asahi_(Nantes)_en_mars_2023.JPG",
+    "file": "File:Barbecue coréen Restaurant Asahi (Nantes) en mars 2023.JPG",
+    "subject": "Barbecue",
+    "kind": "food"
+  },
+  "/images/generated/usa/food-nashville-biscuits.jpg": {
+    "author": "jeffreyw",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Biscuits_and_sausage_gravy_(8006401964).jpg",
+    "file": "File:Biscuits and sausage gravy (8006401964).jpg",
+    "subject": "Biscuits",
+    "kind": "food"
+  },
+  "/images/generated/usa/food-nashville-hotchicken.jpg": {
+    "author": "Myspiritanimalisamanatee",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nashville_Hot_Chicken_Drumsticks.jpg",
+    "file": "File:Nashville Hot Chicken Drumsticks.jpg",
+    "subject": "chicken",
+    "kind": "food"
+  },
+  "/images/generated/usa/food-nashville-sweettea.jpg": {
+    "author": "Beth O'Briant",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sweet_Tea_with_sweet_tea_ice_cubes.jpg",
+    "file": "File:Sweet Tea with sweet tea ice cubes.jpg",
+    "subject": "Sweet",
+    "kind": "food"
+  },
+  "/images/generated/usa/food-neworleans-beignets.jpg": {
+    "author": "IssamBarhoumi",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Beignet_maker.jpg",
+    "file": "File:Beignet maker.jpg",
+    "subject": "Beignets",
+    "kind": "food"
+  },
+  "/images/generated/usa/food-neworleans-gumbo.jpg": {
+    "author": "Infrogmation of New Orleans",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ChickenAndouilleGumboNOLA.JPG",
+    "file": "File:ChickenAndouilleGumboNOLA.JPG",
+    "subject": "Gumbo",
+    "kind": "food"
+  },
+  "/images/generated/usa/food-newyork-pastrami.jpg": {
+    "author": "Arnold Gatilao",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Canter%27s_Pastrami_sandwich.jpg",
+    "file": "File:Canter's Pastrami sandwich.jpg",
+    "subject": "Pastrami",
+    "kind": "food"
+  },
+  "/images/generated/usa/food-newyork-pizza.jpg": {
+    "author": "Rhododendrites",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:L%26B_Spumoni_Gardens_pizza_(41436).jpg",
+    "file": "File:L&B Spumoni Gardens pizza (41436).jpg",
+    "subject": "pizza",
+    "kind": "food"
+  },
+  "/images/generated/usa/food-sanfrancisco-chowder.jpg": {
+    "author": "Prayitno / Thank you for (12 millions +) view from Los Angeles, USA",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sourdough_Bread_Bowl_%2B_Clam_Chowder_Soup_(5838235665).jpg",
+    "file": "File:Sourdough Bread Bowl + Clam Chowder Soup (5838235665).jpg",
+    "subject": "chowder",
+    "kind": "food"
+  },
+  "/images/generated/usa/food-sanfrancisco-crab.jpg": {
+    "author": "Jon Sullivan",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Dungeness_crab_at_fishermans_wharf.jpg",
+    "file": "File:Dungeness crab at fishermans wharf.jpg",
+    "subject": "Dungeness",
+    "kind": "food"
+  },
+  "/images/generated/usa/food-santafe-sopapillas.jpg": {
+    "author": "Gerardolagunes",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mexican_food_Sopapillas_with_cinnamon_sugar_and_honey_2026_(2).jpg",
+    "file": "File:Mexican food Sopapillas with cinnamon sugar and honey 2026 (2).jpg",
+    "subject": "Sopapillas",
+    "kind": "food"
+  },
+  "/images/generated/usa/losangeles-griffith.jpg": {
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_Pollution.jpg",
+    "file": "File:Los Angeles Pollution.jpg",
+    "subject": "Griffith",
+    "kind": "place"
+  },
+  "/images/generated/usa/losangeles-hero.jpg": {
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_(California,_USA),_South_Olive_Street_--_2012_--_4847.jpg",
+    "file": "File:Los Angeles (California, USA), South Olive Street -- 2012 -- 4847.jpg",
+    "subject": "Los Angeles",
+    "kind": "place"
+  },
+  "/images/generated/usa/losangeles-hollywood.jpg": {
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_(California,_USA),_Hollywood_Boulevard_--_2012_--_5100.jpg",
+    "file": "File:Los Angeles (California, USA), Hollywood Boulevard -- 2012 -- 5100.jpg",
+    "subject": "Hollywood",
+    "kind": "place"
+  },
+  "/images/generated/usa/losangeles-venice.jpg": {
+    "author": "Blake Everett",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Venice_Beach,_Los_Angeles,_CA_01.jpg",
+    "file": "File:Venice Beach, Los Angeles, CA 01.jpg",
+    "subject": "Venice",
+    "kind": "place"
+  },
+  "/images/generated/usa/nashville-broadway.jpg": {
+    "author": "Warren LeMay from Chicago, IL, United States",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Layla%E2%80%99s_Honky_Tonk_Sign,_Broadway,_Nashville,_TN_(54384526538).jpg",
+    "file": "File:Layla’s Honky Tonk Sign, Broadway, Nashville, TN (54384526538).jpg",
+    "subject": "Broadway",
+    "kind": "place"
+  },
+  "/images/generated/usa/nashville-hero.jpg": {
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_Nashville,_Davidson_County,_Tennessee,_1957,_Volume_1,_Plate_0087.jpg",
+    "file": "File:Sanborn Fire Insurance Map from Nashville, Davidson County, Tennessee, 1957, Volume 1, Plate 0087.jpg",
+    "subject": "Nashville",
+    "kind": "place"
+  },
+  "/images/generated/usa/nashville-opry.jpg": {
+    "author": "Todd Van Hoosear",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grand_Ole_Opry_Former_Members_Plaques.jpg",
+    "file": "File:Grand Ole Opry Former Members Plaques.jpg",
+    "subject": "Grand",
+    "kind": "place"
+  },
+  "/images/generated/usa/nashville-studio-b.jpg": {
+    "author": "Cliff from I now live in Arlington, VA (Outside Washington DC), USA",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:RCA_Studio_B_(1).jpg",
+    "file": "File:RCA Studio B (1).jpg",
+    "subject": "Studio",
+    "kind": "place"
+  },
+  "/images/generated/usa/neworleans-bayou.jpg": {
+    "author": "USDAgov",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:NACD_conference_2023_in_New_Orleans_take_a_tour_around_the_St._Bernard_Central_Wetlands_area,_Louisiana,_Feb._14,_2023_-_29.jpg",
+    "file": "File:NACD conference 2023 in New Orleans take a tour around the St. Bernard Central Wetlands area, Louisiana, Feb. 14, 2023 - 29.jpg",
+    "subject": "New Orleans",
+    "kind": "place"
+  },
+  "/images/generated/usa/neworleans-french-quarter.jpg": {
+    "author": "Miguel Discart (Photos Vrac)",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:New_Orleans_French_Quarter_February_2024_by_Miguel_Discart_-_Jackson_Square_Artists.jpg",
+    "file": "File:New Orleans French Quarter February 2024 by Miguel Discart - Jackson Square Artists.jpg",
+    "subject": "French",
+    "kind": "place"
+  },
+  "/images/generated/usa/neworleans-frenchmen.jpg": {
+    "author": "Infrogmation of New Orleans",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Frenchmen_Street_Gentilly_New_Orleans_1st_April_2019_11.jpg",
+    "file": "File:Frenchmen Street Gentilly New Orleans 1st April 2019 11.jpg",
+    "subject": "Frenchmen",
+    "kind": "place"
+  },
+  "/images/generated/usa/neworleans-hero.jpg": {
+    "author": "Infrogmation of New Orleans",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Loyola_University_Dominican_Campus,_New_Orleans,_December_2021_-_01.jpg",
+    "file": "File:Loyola University Dominican Campus, New Orleans, December 2021 - 01.jpg",
+    "subject": "New Orleans",
+    "kind": "place"
+  },
+  "/images/generated/usa/newyork-aeroport.jpg": {
+    "author": "DimiTalen",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Interior_of_John_F._Kennedy_International_Airport_terminal_1,_New_York,_2007.jpg",
+    "file": "File:Interior of John F. Kennedy International Airport terminal 1, New York, 2007.jpg",
+    "subject": "New York",
+    "kind": "place"
+  },
+  "/images/generated/usa/newyork-brooklyn-bridge.jpg": {
+    "author": "Andrew Choy",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_at_Night.jpg",
+    "file": "File:Brooklyn Bridge at Night.jpg",
+    "subject": "Brooklyn",
+    "kind": "place"
+  },
+  "/images/generated/usa/newyork-central-park.jpg": {
+    "author": "Jet Lowe",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Central_Park_New_York_City_New_York_23_cropped.jpg",
+    "file": "File:Central Park New York City New York 23 cropped.jpg",
+    "subject": "Central",
+    "kind": "place"
+  },
+  "/images/generated/usa/newyork-hero.jpg": {
+    "author": "King of Hearts",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:General_Grant_National_Memorial_New_York_November_2016_003.jpg",
+    "file": "File:General Grant National Memorial New York November 2016 003.jpg",
+    "subject": "New York",
+    "kind": "place"
+  },
+  "/images/generated/usa/newyork-highline.jpg": {
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:High_Line,_New_York_City,_20231001_1737_1473.jpg",
+    "file": "File:High Line, New York City, 20231001 1737 1473.jpg",
+    "subject": "High",
+    "kind": "place"
+  },
+  "/images/generated/usa/sanfrancisco-alcatraz.jpg": {
+    "author": "Photograph: Radomianin",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Alcatraz_recreation_yard,_NW_view.jpg",
+    "file": "File:Alcatraz recreation yard, NW view.jpg",
+    "subject": "Alcatraz",
+    "kind": "place"
+  },
+  "/images/generated/usa/sanfrancisco-cablecar.jpg": {
+    "author": "Didier Duforest",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_cable_car_No_13_in_2022.jpg",
+    "file": "File:San Francisco cable car No 13 in 2022.jpg",
+    "subject": "Cable",
+    "kind": "place"
+  },
+  "/images/generated/usa/sanfrancisco-golden-gate.jpg": {
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_(CA,_USA),_Golden_Gate_Bridge_--_2022_--_3023_(bw).jpg",
+    "file": "File:San Francisco (CA, USA), Golden Gate Bridge -- 2022 -- 3023 (bw).jpg",
+    "subject": "Golden",
+    "kind": "place"
+  },
+  "/images/generated/usa/sanfrancisco-hero.jpg": {
+    "author": "Brocken Inaglory",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Calidris_alba_at_Ocean_Beach,_San_Francisco,_California_-_20101116.jpg",
+    "file": "File:Calidris alba at Ocean Beach, San Francisco, California - 20101116.jpg",
+    "subject": "San Francisco",
+    "kind": "place"
+  },
+  "/images/generated/usa/santafe-bandelier.jpg": {
+    "author": "MARELBU",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bandelier_National_Monument,_New_Mexico_-_Tsankawi_-_panoramio_(3).jpg",
+    "file": "File:Bandelier National Monument, New Mexico - Tsankawi - panoramio (3).jpg",
+    "subject": "Bandelier",
+    "kind": "place"
+  },
+  "/images/generated/usa/santafe-canyon-road.jpg": {
+    "author": "MARELBU",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_Fe,_NM_-_Old_Canyon_Road_-_panoramio.jpg",
+    "file": "File:Santa Fe, NM - Old Canyon Road - panoramio.jpg",
+    "subject": "Canyon",
+    "kind": "place"
+  },
+  "/images/generated/usa/santafe-hero.jpg": {
+    "author": "Tstock09",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_fe_county_covid_sign.jpg",
+    "file": "File:Santa fe county covid sign.jpg",
+    "subject": "Santa Fe",
+    "kind": "place"
+  },
+  "/images/generated/usa/santafe-palace.jpg": {
+    "author": "Asaavedra32",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_Fe_Palace_of_the_Governors.JPG",
+    "file": "File:Santa Fe Palace of the Governors.JPG",
+    "subject": "Palace",
     "kind": "place"
   }
 };

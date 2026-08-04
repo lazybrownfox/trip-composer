@@ -124,6 +124,29 @@ const queryOverrides = {
   "chine/guilin-liriver": "Li River Guilin karst cruise",
   "chine/guilin-gare": "Guilin railway station",
   "chine/food-hong-kong-fishballs": "Curry fish balls Hong Kong",
+  "usa/newyork-highline": "High Line park Chelsea New York",
+  "usa/food-newyork-bagel": "New York bagel with cream cheese",
+  "usa/food-newyork-pizza": "New York pizza slice",
+  "usa/nashville-studio-b": "RCA Studio B Nashville",
+  "usa/nashville-broadway": "Broadway honky tonk Nashville",
+  "usa/neworleans-bayou": "Louisiana bayou boat tour",
+  "usa/food-neworleans-gumbo": "Gumbo bowl Louisiana",
+  "usa/food-neworleans-poboy": "Po boy sandwich New Orleans",
+  "usa/santafe-palace": "Palace of the Governors Santa Fe",
+  "usa/food-santafe-chile": "New Mexico green chile",
+  "usa/food-santafe-posole": "Posole stew New Mexico",
+  "usa/flagstaff-grand-canyon": "Grand Canyon South Rim",
+  "usa/flagstaff-sedona": "Sedona red rocks Oak Creek",
+  "usa/food-flagstaff-frybread": "Navajo fry bread",
+  "usa/food-flagstaff-pricklypear": "Prickly pear lemonade",
+  "usa/sanfrancisco-cablecar": "San Francisco cable car Lombard Street",
+  "usa/food-sanfrancisco-chowder": "Clam chowder bread bowl San Francisco",
+  "usa/food-sanfrancisco-burrito": "Mission burrito San Francisco",
+  "usa/food-santafe-chile": "Hatch green chile New Mexico",
+  "usa/food-santafe-posole": "Pozole New Mexico",
+  "usa/food-sanfrancisco-crab": "Dungeness crab San Francisco",
+  "usa/food-losangeles-taco": "Fish taco Los Angeles",
+  "usa/food-losangeles-burger": "In-N-Out burger animal style",
   "chine/food-hong-kong-dimsum": "Dim sum dumplings Hong Kong",
   "chine/food-hong-kong-eggtart": "Portuguese egg tart Hong Kong",
   "chine/food-shenzhen-street": "Dongmen street food Shenzhen",
@@ -137,6 +160,8 @@ const queryOverrides = {
   "chine/food-xian-biangbiang": "Biangbiang noodles Xi'an",
   "chine/food-suzhou-noodles": "Suzhou noodle soup",
   "chine/chongqing-hero": "Chongqing skyline",
+  "suisse/geneve-hero": "Jet d'Eau Geneva lake panorama",
+  "suisse/lucerne-hero": "Kapellbrücke Lucerne panorama",
 };
 
 // Le carnet écrit les lieux en français, Commons les classe en italien ou en
@@ -182,6 +207,8 @@ const placeAliases = {
   Catane: ["Catania"],
   Syracuse: ["Siracusa"],
   Ortygie: ["Ortigia", "Ortygia"],
+  Genève: ["Geneva"],
+  Lucerne: ["Luzern"],
 };
 
 // Quelques plats se rangent sous un autre nom que celui du carnet.
@@ -212,6 +239,9 @@ const expectOverrides = {
   "chine/food-chongqing-suanlafen": ["Suanlafen", "Vermicelli"],
   "chine/food-xian-biangbiang": ["Biangbiang"],
   "chine/food-suzhou-noodles": ["Suzhou Noodle"],
+  "usa/food-sanfrancisco-burrito": ["Mission", "Burrito"],
+  "usa/food-santafe-chile": ["Hatch", "Chile", "Chili"],
+  "usa/food-santafe-posole": ["Pozole", "Posole"],
 };
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));

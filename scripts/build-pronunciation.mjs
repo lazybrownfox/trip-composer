@@ -27,7 +27,18 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const countries = ["france", "italie", "georgie", "chine", "turquie", "icelande", "cote-d-ivoire", "usa", "russie"];
+const countries = [
+  "france",
+  "italie",
+  "georgie",
+  "chine",
+  "turquie",
+  "icelande",
+  "cote-d-ivoire",
+  "usa",
+  "russie",
+  "suisse",
+];
 const destinations = await Promise.all(
   countries.map(async (id) => (await import(join(root, "src/data", `${id}.js`))).default),
 );
@@ -79,7 +90,7 @@ const models = {
   "hi-in": "hi/hi_IN/pratham/medium/hi_IN-pratham-medium",
   "ar-jo": "ar/ar_JO/kareem/medium/ar_JO-kareem-medium",
   "tr-tr": "tr/tr_TR/dfki/medium/tr_TR-dfki-medium",
-  "ru-ru": "ru/ru_RU/denis/medium/ru_RU-denis-medium",
+  "ru-ru": "ru/ru_RU/irina/medium/ru_RU-irina-medium",
   "el-gr": "el/el_GR/joy/medium/el_GR-joy-medium",
   "es-es": "es/es_ES/davefx/medium/es_ES-davefx-medium",
   "it-it": "it/it_IT/paola/medium/it_IT-paola-medium",
@@ -92,6 +103,12 @@ const models = {
   // voix arabe la plus proche disponible, aliasée sous son propre code plutôt
   // que de mentir sur `profile.speech.lang` des villes du Liban.
   "ar-lb": "ar/ar_JO/kareem/medium/ar_JO-kareem-medium",
+  // Même logique pour les trois régions linguistiques suisses : aucune voix
+  // Piper « CH » dédiée, donc alias vers la voix nationale la plus proche
+  // (France/Allemagne/Italie) plutôt que de renommer `profile.speech.lang`.
+  "fr-ch": "fr/fr_FR/siwis/medium/fr_FR-siwis-medium",
+  "de-ch": "de/de_DE/thorsten/high/de_DE-thorsten-high",
+  "it-ch": "it/it_IT/paola/medium/it_IT-paola-medium",
 };
 
 // Voix multi-locuteurs : aucune aujourd'hui (siwis et les autres voix listées
@@ -118,6 +135,9 @@ const ipaVoices = {
   "fr-fr": "fr-fr",
   "it-it": "it",
   "ka-ge": "ka",
+  "fr-ch": "fr-fr",
+  "de-ch": "de",
+  "it-ch": "it",
 };
 
 const normalise = (lang) => (lang ?? "").toLowerCase().replace("_", "-");

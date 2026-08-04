@@ -14,5 +14,11 @@
   "is/is_IS/salka/medium/is_IS-salka-medium.onnx": "392a8e033772de8f7d4afa3258580f0fd509678b55014c3dc1a0d3e231475d0e",
   "is/is_IS/salka/medium/is_IS-salka-medium.onnx.json": "e4290b7c398b956871fec6a5029e5d1511b44be80452511087d0d3b6408c293a",
   "en/en_US/lessac/high/en_US-lessac-high.onnx": "4cabf7c3a638017137f34a1516522032d4fe3f38228a843cc9b764ddcbcd9e09",
-  "en/en_US/lessac/high/en_US-lessac-high.onnx.json": "db42b97d9859f257bc1561b8ed980e7fb2398402050a74ddd6cbec931a92412f"
+  "en/en_US/lessac/high/en_US-lessac-high.onnx.json": "db42b97d9859f257bc1561b8ed980e7fb2398402050a74ddd6cbec931a92412f",
+  "ru/ru_RU/denis/medium/ru_RU-denis-medium.onnx": "15fab56e11a097858ee115545d0f697fc2a316c41a291a5362349fb870411b0a",
+  "ru/ru_RU/denis/medium/ru_RU-denis-medium.onnx.json": "831c860dac0b5073eaa81610a0a638ec23d90a6cf8e5f871b4485c2cec3767c8",
+  "de/de_DE/thorsten/high/de_DE-thorsten-high.onnx": "9df1c43c61149ef9b39e618e2b861fbe41e1fcea9390b2dac62e8761573ea4f1",
+  "de/de_DE/thorsten/high/de_DE-thorsten-high.onnx.json": "6de734444e4c3f9e33b7ebe2746dbc19b71e85f613e79c65acf623200b99a76a",
+  "ru/ru_RU/irina/medium/ru_RU-irina-medium.onnx": "8ff38212d23da300bbe3705c645e6e5b9475f0bfde01558eb17813e22acaaaaa",
+  "ru/ru_RU/irina/medium/ru_RU-irina-medium.onnx.json": "c2ec28bb38e2b59e93b959b3e40348c1afebbd272f30fed5d41205d08e98a9d7"
 }

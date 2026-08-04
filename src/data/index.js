@@ -5,10 +5,11 @@ import georgie from "./georgie";
 import icelande from "./icelande";
 import italie from "./italie";
 import russie from "./russie";
+import suisse from "./suisse";
 import turquie from "./turquie";
 import usa from "./usa";
 
-export const destinations = [france, italie, georgie, chine, turquie, icelande, coteDIvoire, usa, russie];
+export const destinations = [france, italie, georgie, chine, turquie, icelande, coteDIvoire, usa, russie, suisse];
 
 export const destinationById = Object.fromEntries(
   destinations.map((destination) => [destination.id, destination]),
