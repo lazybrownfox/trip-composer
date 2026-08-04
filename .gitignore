@@ -3,3 +3,8 @@ dist/
 .claude-flow/
 .DS_Store
 .vercel
+
+# Clés de mesure d'audience : cf. .env.example, qui reste versionné et vide.
+.env
+.env.local
+.env.*.local

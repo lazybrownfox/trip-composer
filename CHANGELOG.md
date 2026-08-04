@@ -3,6 +3,28 @@
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/). Reflété dans
 l'app via `src/data/changelog.js` (lien discret en bas de l'accueil).
 
+## [0.5.0] - 2026-08-04
+
+### Ajouté
+- Mesure d'audience : Vercel Analytics pour le trafic, PostHog pour le produit —
+  capture automatique plus trois événements délibérés (`itineraire_compose` avec pays,
+  cadrage, durée, étapes et rythme ; `ville_ouverte` ; `chapitre_ouvert`).
+- `.env.example` et une section du README : la clé passe par variable
+  d'environnement, jamais par le dépôt. Sans clé, la mesure ne démarre pas et l'app
+  tourne normalement ; elle ne démarre jamais en développement.
+
+### Modifié
+- Visuels allégés à la main : 148 Mo → 89 Mo à dimensions égales. Neuf images
+  dépassent encore 1 Mo, dont `chine/chongqing-hero.jpg` à 3,4 Mo.
+
+### Notes
+- PostHog est configuré sans cookie ni stockage local (`persistence: "memory"`), sans
+  profil et sans enregistrement de session : la mesure est anonyme et agrégée, donc
+  aucune bannière de consentement à poser sur un site qui n'a ni compte ni panier.
+- `posthog-js` pèse plus de 200 ko, un tiers du bundle : il est importé à la demande,
+  dans son propre morceau, et seulement quand une clé existe. Le bundle principal
+  reste à 573 ko.
+
 ## [0.4.1] - 2026-08-04
 
 ### Ajouté

@@ -3,6 +3,14 @@
 // à chaque commit notable.
 const changelog = [
   {
+    version: "0.5.0",
+    date: "2026-08-04",
+    items: [
+      "Les photographies se chargent nettement plus vite : elles ont perdu 40 % de leur poids sans rien perdre de leur taille à l'écran.",
+      "Mesure d'audience anonyme et sans cookie — ni bannière, ni suivi d'une visite à l'autre.",
+    ],
+  },
+  {
     version: "0.4.1",
     date: "2026-08-04",
     items: [

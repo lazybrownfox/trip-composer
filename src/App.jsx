@@ -7,6 +7,7 @@ import DestinationDrawer from "./DestinationDrawer";
 import Planner from "./Planner";
 import WorldMap from "./WorldMap";
 import { buildItinerary } from "./itinerary";
+import { track } from "./analytics";
 
 export default function App() {
   const [brief, setBrief] = useState(null);
@@ -38,6 +39,15 @@ export default function App() {
     setCityFocused(false);
     setStoryEntry(null);
     setPendingBrief(null);
+    // Le moment qui compte : deux réponses ont produit un itinéraire. On mesure la
+    // forme du voyage demandé, jamais qui l'a demandé.
+    track("itineraire_compose", {
+      pays: pendingBrief.destination.country,
+      cadrage: pendingBrief.focus ?? null,
+      jours: pendingItinerary?.days,
+      etapes: pendingItinerary?.stops.length,
+      rythme: pendingBrief.pace,
+    });
   };
 
   // Preload the destination map behind the computing screen (keyed identically to the
@@ -64,6 +74,16 @@ export default function App() {
     setSelectedId(id);
     setDrawerOpen(true);
     setCityFocused(false);
+  };
+
+  const openCity = () => {
+    setCityFocused(true);
+    track("ville_ouverte", { pays: destination.country, ville: selectedStop.city });
+  };
+
+  const openStory = (entry) => {
+    setStoryEntry(entry);
+    track("chapitre_ouvert", { ville: selectedStop.city, entree: entry });
   };
 
   const continueStory = () => {
@@ -121,7 +141,7 @@ export default function App() {
               stop={selectedStop}
               index={selectedIndex}
               onExit={() => setCityFocused(false)}
-              onOpenStory={setStoryEntry}
+              onOpenStory={openStory}
               origin={cityOrigin}
             />
           ) : null}
@@ -161,8 +181,8 @@ export default function App() {
                   onClose={() => setDrawerOpen(false)}
                   onPrevious={() => moveSelection(-1)}
                   onNext={() => moveSelection(1)}
-                  onExplore={() => setCityFocused(true)}
-                  onOpenStory={setStoryEntry}
+                  onExplore={openCity}
+                  onOpenStory={openStory}
                 />
               ) : !cityFocused ? (
                 <button className="drawer-reopen" type="button" onClick={() => setDrawerOpen(true)}>

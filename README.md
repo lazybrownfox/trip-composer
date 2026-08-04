@@ -56,6 +56,15 @@ Chaque destination est un fichier `src/data/<pays>.js` (`france.js`, `italie.js`
 
 Pour ajouter une destination : créer le fichier sur ce modèle, l'ajouter à `destinations` dans `src/data/index.js`, puis lancer les deux pipelines de contenu pour ses photos et — si sa langue n'est pas encore couverte — sa voix.
 
+## Mesure d'audience
+
+Deux outils, tous deux sans cookie — donc sans bannière de consentement, parce qu'il n'y a rien à consentir : la mesure est anonyme et agrégée, personne n'est suivi d'une visite à l'autre.
+
+- **Vercel Analytics** pour le trafic. Rien à configurer côté code ; à activer une fois dans les réglages du projet Vercel.
+- **PostHog** pour le produit : la capture automatique, plus trois moments qui disent si Roote fonctionne — `itineraire_compose` (avec pays, cadrage, durée, nombre d'étapes, rythme), `ville_ouverte` et `chapitre_ouvert`.
+
+La clé se passe par variable d'environnement, jamais dans le dépôt : copier `.env.example` en `.env.local` pour un essai local, renseigner les mêmes variables côté Vercel pour la production. Sans clé, la mesure ne démarre pas et l'app tourne normalement — et elle ne démarre jamais en développement, pour ne pas polluer les chiffres.
+
 ## Crédits
 
 - **Photographies** — Wikimedia Commons ; auteur, licence et page source de chaque image dans `src/data/photoCredits.js`.
