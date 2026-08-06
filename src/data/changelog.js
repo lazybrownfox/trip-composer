@@ -3,6 +3,16 @@
 // à chaque commit notable.
 const changelog = [
   {
+    version: "0.9.0",
+    date: "2026-08-06",
+    items: [
+      "L'arrivée sur une ville plonge enfin depuis le ciel vers la terre, en un vrai zoom cartographique progressif.",
+      "Une transition animée relie désormais deux étapes consécutives sur la carte du monde.",
+      "Sur mobile, la fiche destination se tire comme une feuille et ne masque plus le pays choisi sur la carte.",
+      "Six nouveaux visuels pour la Côte d'Ivoire.",
+    ],
+  },
+  {
     version: "0.5.0",
     date: "2026-08-04",
     items: [

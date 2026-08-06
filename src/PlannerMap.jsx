@@ -88,14 +88,21 @@ export default function PlannerMap({ selectedId, focus, onSelect }) {
     const [[x0, y0], [x1, y1]] = bounds;
     const boxWidth = Math.max(x1 - x0, 1);
     const boxHeight = Math.max(y1 - y0, 1);
-    const fillRatio = 0.5;
+    // Sur mobile, la fiche pays est une languette ancrée en bas de l'écran :
+    // on centre le pays choisi dans la moitié haute encore dégagée plutôt
+    // qu'au milieu de tout l'écran, sous peine de le zoomer sous la fiche.
+    const compact = size.width < 900;
+    const fillRatio = compact ? 0.62 : 0.5;
+    const availableHeight = compact ? size.height * 0.5 : size.height * fillRatio;
     const scale = Math.max(
       1,
-      Math.min((size.width * fillRatio) / boxWidth, (size.height * fillRatio) / boxHeight, 3.2),
+      Math.min((size.width * fillRatio) / boxWidth, availableHeight / boxHeight, 3.2),
     );
     const cx = (x0 + x1) / 2;
     const cy = (y0 + y1) / 2;
-    return { scale, x: size.width / 2 - scale * cx, y: size.height / 2 - scale * cy };
+    const targetX = size.width / 2;
+    const targetY = compact ? size.height * 0.32 : size.height / 2;
+    return { scale, x: targetX - scale * cx, y: targetY - scale * cy };
   }, [path, selectedFeature, size]);
 
   const selected = selectedId ? destinationByCountryId[selectedId] : null;

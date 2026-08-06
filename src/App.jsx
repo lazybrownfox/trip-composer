@@ -1,5 +1,5 @@
-import { useMemo, useState } from "react";
-import { ArrowLeft } from "lucide-react";
+import { useEffect, useMemo, useState } from "react";
+import { ArrowLeft, TrainFront } from "lucide-react";
 import CityMap from "./CityMap";
 import CityStory from "./CityStory";
 import ComputingScreen from "./ComputingScreen";
@@ -9,6 +9,10 @@ import WorldMap from "./WorldMap";
 import { buildItinerary } from "./itinerary";
 import { track } from "./analytics";
 
+// Durée pendant laquelle la carte du monde reste affichée, avec l'arc animé
+// entre les deux villes, avant d'entrer automatiquement dans la suivante.
+const TRANSIT_DURATION = 1700;
+
 export default function App() {
   const [brief, setBrief] = useState(null);
   const [pendingBrief, setPendingBrief] = useState(null);
@@ -17,6 +21,7 @@ export default function App() {
   const [cityFocused, setCityFocused] = useState(false);
   const [storyEntry, setStoryEntry] = useState(null);
   const [cityOrigin, setCityOrigin] = useState({ x: 720, y: 450 });
+  const [transit, setTransit] = useState(null);
 
   const itinerary = useMemo(
     () => (brief ? buildItinerary(brief.destination, brief) : null),
@@ -27,6 +32,21 @@ export default function App() {
     () => (pendingBrief ? buildItinerary(pendingBrief.destination, pendingBrief) : null),
     [pendingBrief],
   );
+
+  // Laisse la carte rejouer la transition (recentrage + arc animé) entre les
+  // deux villes avant d'entrer automatiquement dans la suivante. Placé avant
+  // le retour anticipé (pas d'itinéraire ⇒ <Planner/>) pour respecter les
+  // Rules of Hooks : un hook ne peut pas apparaître après un return
+  // conditionnel, sous peine de désynchroniser l'ordre des hooks entre rendus.
+  useEffect(() => {
+    if (!transit) return undefined;
+    const timer = window.setTimeout(() => {
+      setCityFocused(true);
+      setDrawerOpen(true);
+      setTransit(null);
+    }, TRANSIT_DURATION);
+    return () => window.clearTimeout(timer);
+  }, [transit]);
 
   const compose = (nextBrief) => {
     setPendingBrief(nextBrief);
@@ -63,12 +83,14 @@ export default function App() {
   const selectedIndex = stops.findIndex((stop) => stop.id === selectedStop.id);
 
   const moveSelection = (direction) => {
+    if (transit) return;
     const nextIndex = Math.min(Math.max(selectedIndex + direction, 0), stops.length - 1);
     setSelectedId(stops[nextIndex].id);
     setCityFocused(false);
   };
 
   const selectMapStop = (id) => {
+    if (transit) return;
     const nextStop = stops.find((stop) => stop.id === id);
     setSelectedId(id);
     setDrawerOpen(true);
@@ -93,15 +115,17 @@ export default function App() {
   };
 
   const continueStory = () => {
-    if (selectedIndex >= stops.length - 1) return;
+    if (transit || selectedIndex >= stops.length - 1) return;
+    const fromStop = selectedStop;
     const nextStop = stops[selectedIndex + 1];
-    setSelectedId(nextStop.id);
     setStoryEntry(null);
-    setDrawerOpen(true);
-    setCityFocused(true);
+    setDrawerOpen(false);
+    setCityFocused(false);
+    setSelectedId(nextStop.id);
+    setTransit({ from: fromStop, to: nextStop });
     track("etape_suivante", {
       pays: destination.country,
-      ville_depart: selectedStop.city,
+      ville_depart: fromStop.city,
       ville_arrivee: nextStop.city,
       position_arrivee: selectedIndex + 2,
     });

@@ -3,6 +3,30 @@
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/). Reflété dans
 l'app via `src/data/changelog.js` (lien discret en bas de l'accueil).
 
+## [0.9.0] - 2026-08-06
+
+### Corrigé
+- L'arrivée sur une ville plonge enfin depuis le ciel vers la terre : c'est un vrai
+  niveau de zoom cartographique (tuiles) qui descend progressivement vers le
+  cadrage final, et non un `transform: scale()` cosmétique — qui laissait voir un
+  rectangle plus petit que l'écran quand on essayait de partir d'une vue large.
+  Résout le point noté « connu » en 0.4.1.
+- Sur mobile, le pays choisi restait parfois masqué par la fiche destination : la
+  fiche est maintenant ancrée en bas et plafonnée en hauteur, et le recentrage de
+  la carte vise la moitié haute encore dégagée.
+
+### Ajouté
+- Transition animée (arc) sur la carte du monde entre deux étapes consécutives,
+  avant l'entrée automatique dans la ville suivante.
+- Sur mobile, la fiche destination devient une feuille tirable (bottom sheet) :
+  poignée à glisser pour l'ouvrir/fermer plutôt qu'un simple bouton.
+- Six nouveaux visuels pour la Côte d'Ivoire (Abidjan, Assinie, Korhogo, plats
+  locaux), crédités Wikimedia Commons.
+
+### Modifié
+- Molette de zoom du plan de ville plus fine et proportionnelle au geste, au lieu
+  de sauts par palier entier.
+
 ## [0.5.0] - 2026-08-04
 
 ### Ajouté

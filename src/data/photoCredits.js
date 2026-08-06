@@ -369,6 +369,14 @@ const photoCredits = {
     "subject": "Parc",
     "kind": "place"
   },
+  "/images/generated/cote-d-ivoire/abidjan-cathedrale.jpg": {
+    "author": "Charles BCB",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:La_cath%C3%A9drale_Saint-Paul_Abidjan_02.jpg",
+    "file": "File:La cathédrale Saint-Paul Abidjan 02.jpg",
+    "subject": "Cathédrale",
+    "kind": "place"
+  },
   "/images/generated/cote-d-ivoire/abidjan-hero.jpg": {
     "author": "Charles BCB",
     "license": "CC BY-SA 4.0",
@@ -383,6 +391,14 @@ const photoCredits = {
     "source": "https://commons.wikimedia.org/wiki/File:Plateau_2010,_Abidjan.jpg",
     "file": "File:Plateau 2010, Abidjan.jpg",
     "subject": "Plateau",
+    "kind": "place"
+  },
+  "/images/generated/cote-d-ivoire/abidjan-rue-princesse.jpg": {
+    "author": "Mbzt",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:P1090403_Paris_VI_rue_Princesse_rwk.JPG",
+    "file": "File:P1090403 Paris VI rue Princesse rwk.JPG",
+    "subject": "Princesse",
     "kind": "place"
   },
   "/images/generated/cote-d-ivoire/assinie-hero.jpg": {
@@ -401,12 +417,28 @@ const photoCredits = {
     "subject": "Lagune",
     "kind": "place"
   },
+  "/images/generated/cote-d-ivoire/assinie-plage.jpg": {
+    "author": "hansley thibaud",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Transport_of_goods_on_the_beach_at_the_border_of_ghana_and_the_ivory_coast.jpg",
+    "file": "File:Transport of goods on the beach at the border of ghana and the ivory coast.jpg",
+    "subject": "Plage",
+    "kind": "place"
+  },
   "/images/generated/cote-d-ivoire/food-abidjan-alloco.jpg": {
     "author": "Chado07",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Alloco_(frites_de_bananes).jpg",
     "file": "File:Alloco (frites de bananes).jpg",
     "subject": "Alloco",
+    "kind": "food"
+  },
+  "/images/generated/cote-d-ivoire/food-abidjan-bangui.jpg": {
+    "author": "AnonymousUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Bangui_1960.jpg",
+    "file": "File:Bangui 1960.jpg",
+    "subject": "Bangui",
     "kind": "food"
   },
   "/images/generated/cote-d-ivoire/food-abidjan-garba.jpg": {
@@ -473,6 +505,14 @@ const photoCredits = {
     "subject": "sauce",
     "kind": "food"
   },
+  "/images/generated/cote-d-ivoire/food-man-riz-gras.jpg": {
+    "author": "Abdoulrahamane 99MDS Barry",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Riz_au_gras_et_Ati%C3%A9k%C3%A9.jpg",
+    "file": "File:Riz au gras et Atiéké.jpg",
+    "subject": "gras",
+    "kind": "food"
+  },
   "/images/generated/cote-d-ivoire/food-san-pedro-attieke.jpg": {
     "author": "Jessica Sagou",
     "license": "CC BY-SA 4.0",
@@ -534,6 +574,14 @@ const photoCredits = {
     "license": "CC0",
     "source": "https://commons.wikimedia.org/wiki/File:Grande_mosqu%C3%A9e_de_Korhogo.jpg",
     "file": "File:Grande mosquée de Korhogo.jpg",
+    "subject": "Korhogo",
+    "kind": "place"
+  },
+  "/images/generated/cote-d-ivoire/korhogo-marche.jpg": {
+    "author": "Jan Broekhuijse",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Textielverkoper_op_de_markt_in_Korhogo_TMnr_20012788_-_Korhogo,_C%C3%B4te_d%27Ivoire,_1966.jpg",
+    "file": "File:COLLECTIE TROPENMUSEUM Textielverkoper op de markt in Korhogo TMnr 20012788 - Korhogo, Côte d'Ivoire, 1966.jpg",
     "subject": "Korhogo",
     "kind": "place"
   },

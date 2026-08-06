@@ -1,7 +1,19 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { ArrowLeft, BookOpen, LocateFixed, MapPin, Minus, Plus } from "lucide-react";
+import { track } from "./analytics";
 
 const TILE_SIZE = 256;
+
+// L'entrée dans une ville doit se lire comme un zoom réel qui continue de
+// plonger depuis la carte du monde (ciel → terre), jamais l'inverse : on
+// démarre le vrai niveau de zoom de la carte plus bas (vue large, "vue du
+// ciel") puis on remonte vers le cadrage final. Comme il s'agit du niveau de
+// zoom réel (et pas d'un `transform: scale` cosmétique), les tuiles couvrent
+// toujours tout le cadre — jamais de rectangle qui flotte plus petit que
+// l'écran.
+const ENTRY_ZOOM_DROP = 2.6;
+const ENTRY_DURATION = 1800;
+const easeOutCubic = (t) => 1 - (1 - t) ** 3;
 
 function toWorld([latitude, longitude], zoom) {
   const scale = TILE_SIZE * 2 ** zoom;
@@ -52,6 +64,7 @@ function fitPois(pois, size, fallback) {
 export default function CityMap({ stop, index, onExit, onOpenStory, origin }) {
   const canvasRef = useRef(null);
   const dragRef = useRef(null);
+  const layerRef = useRef(null);
   const story = stop;
   const [size, setSize] = useState({ width: 1440, height: 900 });
   const initialView = useMemo(
@@ -60,8 +73,28 @@ export default function CityMap({ stop, index, onExit, onOpenStory, origin }) {
     [story],
   );
   const [center, setCenter] = useState(initialView.center);
-  const [zoom, setZoom] = useState(initialView.zoom);
+  const [zoom, setZoom] = useState(() => {
+    const reduceMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    return reduceMotion ? initialView.zoom : Math.max(initialView.zoom - ENTRY_ZOOM_DROP, 4);
+  });
   const [dragging, setDragging] = useState(false);
+
+  useEffect(() => {
+    const reduceMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    if (reduceMotion) return undefined;
+    const targetZoom = initialView.zoom;
+    const startZoom = Math.max(targetZoom - ENTRY_ZOOM_DROP, 4);
+    const start = performance.now();
+    let frame;
+    const tick = (now) => {
+      const progress = Math.min((now - start) / ENTRY_DURATION, 1);
+      setZoom(startZoom + (targetZoom - startZoom) * easeOutCubic(progress));
+      if (progress < 1) frame = requestAnimationFrame(tick);
+    };
+    frame = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(frame);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   useEffect(() => {
     const element = canvasRef.current;
@@ -73,23 +106,48 @@ export default function CityMap({ stop, index, onExit, onOpenStory, origin }) {
     return () => observer.disconnect();
   }, []);
 
+  useEffect(() => {
+    const section = layerRef.current;
+    if (!section) return undefined;
+    const observer = new IntersectionObserver((entries) => {
+      if (entries[0].isIntersecting) {
+        track("ville_ouverte_scrolled");
+        observer.disconnect(); // ne déclencher qu'une fois
+      }
+    });
+    observer.observe(section);
+    return () => observer.disconnect();
+  }, []);
+
+  // Le zoom lui-même est continu (cf. `changeZoom`) pour un ressenti fin et
+  // doux, mais les tuiles ne sont chargées qu'aux niveaux entiers du serveur.
+  // L'écart entre le zoom réel et ce niveau entier est comblé par un simple
+  // transform CSS (scaleFactor), animé en douceur — technique standard des
+  // cartes à tuiles (Leaflet, Google Maps) pour un zoom fluide.
+  const tileZoom = Math.round(zoom);
+  const scaleFactor = 2 ** (zoom - tileZoom);
+
   const { tiles, poiPoints } = useMemo(() => {
     const centerWorld = toWorld(center, zoom);
-    const left = centerWorld.x - size.width / 2;
-    const top = centerWorld.y - size.height / 2;
-    const tileCount = 2 ** zoom;
-    const minX = Math.floor(left / TILE_SIZE) - 1;
-    const maxX = Math.floor((left + size.width) / TILE_SIZE) + 1;
-    const minY = Math.max(0, Math.floor(top / TILE_SIZE) - 1);
-    const maxY = Math.min(tileCount - 1, Math.floor((top + size.height) / TILE_SIZE) + 1);
+    const tileCenterWorld = toWorld(center, tileZoom);
+    const left = tileCenterWorld.x - size.width / 2;
+    const top = tileCenterWorld.y - size.height / 2;
+    const tileCount = 2 ** tileZoom;
+    // Marge élargie : à mi-chemin entre deux niveaux, la mise à l'échelle
+    // visuelle peut découvrir un peu plus que le cadre initial.
+    const margin = 2;
+    const minX = Math.floor(left / TILE_SIZE) - margin;
+    const maxX = Math.floor((left + size.width) / TILE_SIZE) + margin;
+    const minY = Math.max(0, Math.floor(top / TILE_SIZE) - margin);
+    const maxY = Math.min(tileCount - 1, Math.floor((top + size.height) / TILE_SIZE) + margin);
     const nextTiles = [];
 
     for (let tileY = minY; tileY <= maxY; tileY += 1) {
       for (let tileX = minX; tileX <= maxX; tileX += 1) {
         const wrappedX = ((tileX % tileCount) + tileCount) % tileCount;
         nextTiles.push({
-          key: `${zoom}-${tileX}-${tileY}`,
-          url: `https://a.basemaps.cartocdn.com/light_nolabels/${zoom}/${wrappedX}/${tileY}.png`,
+          key: `${tileZoom}-${tileX}-${tileY}`,
+          url: `https://a.basemaps.cartocdn.com/light_nolabels/${tileZoom}/${wrappedX}/${tileY}.png`,
           left: tileX * TILE_SIZE - left,
           top: tileY * TILE_SIZE - top,
         });
@@ -107,7 +165,7 @@ export default function CityMap({ stop, index, onExit, onOpenStory, origin }) {
         };
       }),
     };
-  }, [center, size, story, zoom]);
+  }, [center, size, story, zoom, tileZoom]);
 
   const startDrag = (event) => {
     if (event.button !== 0) return;
@@ -138,8 +196,11 @@ export default function CityMap({ stop, index, onExit, onOpenStory, origin }) {
     }
   };
 
-  const changeZoom = (direction) => {
-    setZoom((current) => Math.min(Math.max(current + direction, 4), 18));
+  const changeZoom = (delta) => {
+    setZoom((current) => {
+      const next = Math.min(Math.max(current + delta, 4), 18);
+      return Math.round(next * 100) / 100;
+    });
   };
 
   const resetView = () => {
@@ -150,6 +211,7 @@ export default function CityMap({ stop, index, onExit, onOpenStory, origin }) {
 
   return (
     <section
+      ref={layerRef}
       className={`city-map-layer atmosphere-${story.atmosphere}`}
       aria-label={`Plan de ${stop.city}`}
       style={{
@@ -166,10 +228,17 @@ export default function CityMap({ stop, index, onExit, onOpenStory, origin }) {
         onPointerCancel={stopDrag}
         onWheel={(event) => {
           event.preventDefault();
-          changeZoom(event.deltaY < 0 ? 1 : -1);
+          // Pas fin proportionnel au geste (molette ou trackpad) plutôt qu'un
+          // saut d'un niveau de tuile entier à chaque cran.
+          const step = Math.min(Math.abs(event.deltaY) / 320, 0.6);
+          changeZoom(event.deltaY < 0 ? step : -step);
         }}
       >
-        <div className="city-map-tiles" aria-hidden="true">
+        <div
+          className="city-map-tiles"
+          aria-hidden="true"
+          style={{ transform: `scale(${scaleFactor})` }}
+        >
           {tiles.map((tile) => (
             <img
               key={tile.key}
@@ -210,7 +279,7 @@ export default function CityMap({ stop, index, onExit, onOpenStory, origin }) {
 
       <div className="city-map-zoom" aria-label="Zoom du plan">
         <button type="button" onClick={() => changeZoom(1)} aria-label="Zoomer"><Plus size={15} /></button>
-        <span>{zoom}</span>
+        <span>{Math.round(zoom)}</span>
         <button type="button" onClick={() => changeZoom(-1)} aria-label="Dézoomer"><Minus size={15} /></button>
         <span className="city-map-zoom-divider" aria-hidden="true" />
         <button className="city-map-reset" type="button" onClick={resetView}>

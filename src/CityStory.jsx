@@ -261,14 +261,30 @@ export default function CityStory({ stop, index, count, country, entry = "ambien
         restaurant={story.restaurant}
       />
 
-      <footer className="city-story-next">
+      <footer
+        className={`city-story-next${index >= count - 1 ? " is-disabled" : ""}`}
+        role={index >= count - 1 ? undefined : "button"}
+        tabIndex={index >= count - 1 ? undefined : 0}
+        aria-disabled={index >= count - 1 || undefined}
+        onClick={index >= count - 1 ? undefined : onNext}
+        onKeyDown={
+          index >= count - 1
+            ? undefined
+            : (event) => {
+                if (event.key === "Enter" || event.key === " ") {
+                  event.preventDefault();
+                  onNext();
+                }
+              }
+        }
+      >
         <span><TrainFront size={16} /> Prochain mouvement</span>
         <h2>{story.train[0]}</h2>
         <p>{story.train[2]} · {story.train[1]}</p>
-        <button type="button" onClick={onNext} disabled={index >= count - 1}>
+        <span className="city-story-next-cta">
           {index >= count - 1 ? "Fin du parcours" : "Continuer le voyage"}
           {index < count - 1 ? <ArrowRight size={16} /> : null}
-        </button>
+        </span>
       </footer>
     </article>
   );

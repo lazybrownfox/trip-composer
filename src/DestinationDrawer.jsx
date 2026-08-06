@@ -1,4 +1,10 @@
+import { useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, BedDouble, Map, Sparkles, TrainFront, X } from "lucide-react";
+
+// Distance de tirage (px) au-delà de laquelle on bascule d'état plutôt que de
+// revenir à la position de départ — pertinent uniquement sur mobile, où la
+// fiche démarre en languette au bas de l'écran.
+const SHEET_DRAG_THRESHOLD = 46;
 
 const anchorIcons = {
   sleep: BedDouble,
@@ -75,8 +81,68 @@ export default function DestinationDrawer({
   const monumentImage = story.pois[2]?.image ?? story.pois.at(-1)?.image ?? story.heroImage;
   const trainImage = story.pois[0]?.image ?? story.heroImage;
 
+  // Sur mobile la fiche démarre en languette au bas de l'écran (carte visible
+  // au-dessus) ; on la tire vers le haut pour l'ouvrir en grand. Sans effet
+  // sur desktop, où la fiche reste toujours affichée en entier.
+  const [expanded, setExpanded] = useState(false);
+  const [isSheetDragging, setIsSheetDragging] = useState(false);
+  const [dragOffset, setDragOffset] = useState(0);
+  const dragRef = useRef(null);
+
+  const handlePointerDown = (event) => {
+    dragRef.current = { startY: event.clientY, moved: false };
+    setIsSheetDragging(true);
+    event.currentTarget.setPointerCapture(event.pointerId);
+  };
+
+  const handlePointerMove = (event) => {
+    if (!dragRef.current) return;
+    const delta = event.clientY - dragRef.current.startY;
+    if (Math.abs(delta) > 4) dragRef.current.moved = true;
+    // Ne laisse tirer que dans le sens utile : vers le haut pour ouvrir,
+    // vers le bas pour réduire.
+    setDragOffset(expanded ? Math.max(0, delta) : Math.min(0, delta));
+  };
+
+  const endDrag = (event) => {
+    if (!dragRef.current) return;
+    const { moved } = dragRef.current;
+    dragRef.current = null;
+    setIsSheetDragging(false);
+    if (event.currentTarget.hasPointerCapture(event.pointerId)) {
+      event.currentTarget.releasePointerCapture(event.pointerId);
+    }
+    if (!moved) {
+      setExpanded((value) => !value);
+    } else if (Math.abs(dragOffset) > SHEET_DRAG_THRESHOLD) {
+      setExpanded(dragOffset < 0);
+    }
+    setDragOffset(0);
+  };
+
   return (
-    <aside className="destination-drawer place-drawer" aria-label={`Découvrir ${stop.city}`}>
+    <aside
+      className={`destination-drawer place-drawer${expanded ? " is-expanded" : ""}${isSheetDragging ? " is-sheet-dragging" : ""}`}
+      aria-label={`Découvrir ${stop.city}`}
+      style={dragOffset ? { transform: `translateY(${dragOffset}px)` } : undefined}
+    >
+      <button
+        type="button"
+        className="drawer-handle"
+        aria-expanded={expanded}
+        aria-label={expanded ? "Réduire la fiche" : "Tirer pour ouvrir la fiche"}
+        onPointerDown={handlePointerDown}
+        onPointerMove={handlePointerMove}
+        onPointerUp={endDrag}
+        onPointerCancel={endDrag}
+      >
+        <span className="drawer-handle-grip" aria-hidden="true" />
+        <span className="drawer-handle-label">
+          <strong>{stop.city}</strong>
+          <small>{stop.days}</small>
+        </span>
+      </button>
+
       <div className="place-cover" style={{ backgroundImage: `url(${story.heroImage})` }}>
         <div className="place-cover-shade" aria-hidden="true" />
         <div className="place-cover-copy">
