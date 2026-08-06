@@ -9,11 +9,15 @@ const hours = Array.from({ length: DAY_END - DAY_START + 1 }, (_, index) => DAY_
 export default function DayClock({ pois, activeIndex = 0, onSelect, scrollRef, dayLabel }) {
   const { blocks, gaps, freeHours } = useMemo(() => dayPlan(pois), [pois]);
   const [progress, setProgress] = useState(0);
+  // Le repère ne s'affiche que pendant le défilement, pour ne jamais s'imposer
+  // au lecteur immobile — il s'efface de lui-même un instant après l'arrêt.
+  const [isScrolling, setIsScrolling] = useState(false);
 
   useEffect(() => {
     const root = scrollRef?.current;
     if (!root) return undefined;
     let frame = 0;
+    let hideTimer = 0;
     const read = () => {
       frame = 0;
       const travel = root.scrollHeight - root.clientHeight;
@@ -21,12 +25,16 @@ export default function DayClock({ pois, activeIndex = 0, onSelect, scrollRef, d
     };
     const onScroll = () => {
       if (!frame) frame = requestAnimationFrame(read);
+      setIsScrolling(true);
+      window.clearTimeout(hideTimer);
+      hideTimer = window.setTimeout(() => setIsScrolling(false), 900);
     };
     read();
     root.addEventListener("scroll", onScroll, { passive: true });
     return () => {
       root.removeEventListener("scroll", onScroll);
       if (frame) cancelAnimationFrame(frame);
+      window.clearTimeout(hideTimer);
     };
   }, [scrollRef]);
 
@@ -36,19 +44,16 @@ export default function DayClock({ pois, activeIndex = 0, onSelect, scrollRef, d
   const freeLabel = `${Math.round(freeHours)} h laissées libres`;
 
   return (
-    <aside className="day-clock" aria-label="L’horloge de la journée">
+    <aside
+      className={`day-clock${isScrolling ? " is-scrolling" : ""}`}
+      aria-label="L’horloge de la journée"
+    >
       <header className="day-clock-head">
         <span>{dayLabel ?? "La journée"}</span>
         <small>{freeLabel}</small>
       </header>
 
       <div className="day-clock-rail">
-        <div className="day-clock-rule" aria-hidden="true" />
-        <div
-          className="day-clock-elapsed"
-          style={{ blockSize: `${positionOf(now)}%` }}
-          aria-hidden="true"
-        />
         <div className="day-clock-now" style={{ insetBlockStart: `${positionOf(now)}%` }} aria-hidden="true">
           <span>{formatHour(now)}</span>
         </div>
@@ -77,7 +82,6 @@ export default function DayClock({ pois, activeIndex = 0, onSelect, scrollRef, d
         ))}
 
         {blocks.map((block) => {
-          const distance = Math.abs(block.index - activeIndex);
           const state = block.index === activeIndex ? "is-active" : block.end <= now ? "is-passed" : "";
           // Sous une heure et quart, la bande n'a plus la place d'un nom entier.
           const tight = block.end - block.start < 1.25 ? "is-tight" : "";
@@ -89,14 +93,12 @@ export default function DayClock({ pois, activeIndex = 0, onSelect, scrollRef, d
               style={{
                 insetBlockStart: `${positionOf(block.start)}%`,
                 blockSize: `${positionOf(block.end) - positionOf(block.start)}%`,
-                "--fade": Math.max(0.18, 1 - distance * 0.3),
               }}
               onClick={() => onSelect?.(block.index)}
               aria-label={`${block.title}, de ${formatHour(block.start)} à ${formatHour(block.end)}`}
             >
               <span className="day-clock-time">{formatHour(block.start)}</span>
               <span className="day-clock-label">{block.label}</span>
-              <i aria-hidden="true" />
             </button>
           );
         })}

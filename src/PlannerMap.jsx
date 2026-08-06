@@ -83,7 +83,21 @@ export default function PlannerMap({ selectedId, focus, onSelect }) {
   }, [selectedId]);
 
   const zoom = useMemo(() => {
-    if (!selectedFeature) return { scale: 1, x: 0, y: 0 };
+    if (!selectedFeature) {
+      if (size.width >= 900) return { scale: 1, x: 0, y: 0 };
+      // Le monde entier tenu en largeur reste minuscule sur un écran étroit
+      // (toute la hauteur disponible n'est jamais utilisée) : en vue libre
+      // mobile, on le fait déborder verticalement pour qu'il occupe l'écran
+      // façon affiche, quitte à rogner ses bords est/ouest.
+      const [[x0, y0], [x1, y1]] = path.bounds({ type: "Sphere" });
+      const boxHeight = Math.max(y1 - y0, 1);
+      const scale = Math.max(1, Math.min((size.height * 0.5) / boxHeight, 1.6));
+      const cx = (x0 + x1) / 2;
+      const cy = (y0 + y1) / 2;
+      const targetX = size.width / 2;
+      const targetY = size.height * 0.42;
+      return { scale, x: targetX - scale * cx, y: targetY - scale * cy };
+    }
     const bounds = path.bounds(selectedFeature);
     const [[x0, y0], [x1, y1]] = bounds;
     const boxWidth = Math.max(x1 - x0, 1);
@@ -129,6 +143,7 @@ export default function PlannerMap({ selectedId, focus, onSelect }) {
         <path
           className={`planner-sphere${selectedId ? " is-zoomed" : ""}`}
           d={path({ type: "Sphere" }) ?? ""}
+          style={{ transform: `translate(${zoom.x}px, ${zoom.y}px) scale(${zoom.scale})` }}
         />
         <g
           className="planner-map-scene"

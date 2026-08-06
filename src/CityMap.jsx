@@ -12,8 +12,12 @@ const TILE_SIZE = 256;
 // toujours tout le cadre — jamais de rectangle qui flotte plus petit que
 // l'écran.
 const ENTRY_ZOOM_DROP = 2.6;
-const ENTRY_DURATION = 1800;
+export const ENTRY_DURATION = 1800;
 const easeOutCubic = (t) => 1 - (1 - t) ** 3;
+
+// Les points d'intérêt n'apparaissent qu'une fois le zoom d'entrée posé, un
+// par un, plutôt que tous en même temps dès le premier rendu.
+const POI_REVEAL_STAGGER = 90;
 
 function toWorld([latitude, longitude], zoom) {
   const scale = TILE_SIZE * 2 ** zoom;
@@ -78,10 +82,14 @@ export default function CityMap({ stop, index, onExit, onOpenStory, origin }) {
     return reduceMotion ? initialView.zoom : Math.max(initialView.zoom - ENTRY_ZOOM_DROP, 4);
   });
   const [dragging, setDragging] = useState(false);
+  const [poisRevealed, setPoisRevealed] = useState(false);
 
   useEffect(() => {
     const reduceMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
-    if (reduceMotion) return undefined;
+    if (reduceMotion) {
+      setPoisRevealed(true);
+      return undefined;
+    }
     const targetZoom = initialView.zoom;
     const startZoom = Math.max(targetZoom - ENTRY_ZOOM_DROP, 4);
     const start = performance.now();
@@ -89,7 +97,11 @@ export default function CityMap({ stop, index, onExit, onOpenStory, origin }) {
     const tick = (now) => {
       const progress = Math.min((now - start) / ENTRY_DURATION, 1);
       setZoom(startZoom + (targetZoom - startZoom) * easeOutCubic(progress));
-      if (progress < 1) frame = requestAnimationFrame(tick);
+      if (progress < 1) {
+        frame = requestAnimationFrame(tick);
+      } else {
+        setPoisRevealed(true);
+      }
     };
     frame = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(frame);
@@ -249,26 +261,27 @@ export default function CityMap({ stop, index, onExit, onOpenStory, origin }) {
             />
           ))}
         </div>
-        <div className="city-map-pois">
+        <div className={`city-map-pois ${poisRevealed ? "is-ready" : ""}`}>
           {poiPoints.map((poi, poiIndex) => (
             <div
               className={`city-map-poi poi-${poiIndex + 1}`}
               key={poi.name}
-              style={{ left: poi.x, top: poi.y }}
+              style={{ left: poi.x, top: poi.y, "--poi-delay": `${poiIndex * POI_REVEAL_STAGGER}ms` }}
             >
               <span>{String(poiIndex + 1).padStart(2, "0")}</span>
-              <div>
+              <button
+                type="button"
+                className="city-map-poi-card"
+                onClick={() => onOpenStory({ poi: poiIndex })}
+                aria-label={`Ouvrir le chapitre : ${poi.title ?? poi.name}`}
+              >
                 <span
                   className="city-map-poi-photo"
                   style={{ backgroundImage: `url(${poi.image ?? story.heroImage})` }}
                   role="img"
-                  aria-label={poi.name}
+                  aria-label={poi.title ?? poi.name}
                 />
-                <span className="city-map-poi-text">
-                  <strong>{poi.title ?? poi.name}</strong>
-                  <small>{poi.note}</small>
-                </span>
-              </div>
+              </button>
             </div>
           ))}
         </div>
@@ -281,7 +294,6 @@ export default function CityMap({ stop, index, onExit, onOpenStory, origin }) {
         <button type="button" onClick={() => changeZoom(1)} aria-label="Zoomer"><Plus size={15} /></button>
         <span>{Math.round(zoom)}</span>
         <button type="button" onClick={() => changeZoom(-1)} aria-label="Dézoomer"><Minus size={15} /></button>
-        <span className="city-map-zoom-divider" aria-hidden="true" />
         <button className="city-map-reset" type="button" onClick={resetView}>
           <LocateFixed size={14} /> Recentrer
         </button>

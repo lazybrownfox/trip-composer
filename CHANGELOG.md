@@ -3,6 +3,31 @@
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/). Reflété dans
 l'app via `src/data/changelog.js` (lien discret en bas de l'accueil).
 
+## [0.10.0] - 2026-08-06
+
+### Ajouté
+- Les cartes polaroïd des points d'intérêt, sur le plan de ville, sont
+  désormais cliquables : elles ouvrent le récit directement sur ce lieu au
+  lieu de partir systématiquement du premier chapitre.
+- Sur mobile, quand aucun pays n'est encore choisi, le globe déborde
+  verticalement pour occuper l'écran façon affiche plutôt que de rester
+  minuscule, cantonné à la largeur disponible.
+- La fiche destination gagne une barre d'étape dédiée (précédent/suivant,
+  compteur, « Découvrir la ville ») au lieu d'un en-tête minimal.
+
+### Modifié
+- Les cartes polaroïd des points d'intérêt n'affichent plus que la photo du
+  lieu — le titre et la note, redondants avec le récit qu'elles ouvrent,
+  sont retirés.
+
+### Corrigé
+- Sur mobile, le lien « Journal des versions » se retrouvait caché derrière
+  la fiche destination ancrée en bas.
+- Le bloc actif de l'horloge de journée grandissait aussi verticalement pour
+  se signaler, ce qui le faisait déborder sur le libellé du bloc voisin
+  quand les créneaux sont serrés (durées courtes, bord à bord) : l'échelle
+  est maintenant strictement horizontale.
+
 ## [0.9.0] - 2026-08-06
 
 ### Corrigé

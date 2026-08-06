@@ -3,6 +3,16 @@
 // à chaque commit notable.
 const changelog = [
   {
+    version: "0.10.0",
+    date: "2026-08-06",
+    items: [
+      "Les cartes polaroïd des points d'intérêt sur le plan de ville sont cliquables : elles ouvrent le récit directement sur ce lieu, et n'affichent plus que sa photo.",
+      "Sur mobile, le globe (avant tout choix de pays) occupe désormais tout l'écran façon affiche.",
+      "La fiche destination gagne une barre d'étape dédiée avec « Découvrir la ville ».",
+      "Correction : le bloc actif de l'horloge de journée pouvait déborder sur le libellé du bloc voisin quand les créneaux sont très courts.",
+    ],
+  },
+  {
     version: "0.9.0",
     date: "2026-08-06",
     items: [

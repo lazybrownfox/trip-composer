@@ -911,7 +911,6 @@ select,
   position: absolute;
   inset: 0;
   background: #e7e6e1;
-  filter: grayscale(1) contrast(.92) brightness(1.03);
 }
 
 .city-map-canvas .leaflet-tile-pane {
@@ -1505,6 +1504,9 @@ select,
 .city-map-tiles {
   transform-origin: 50% 50%;
   transition: transform .16s cubic-bezier(.22, 1, .36, 1);
+  /* Le fond de plan reste monochrome, mais pas les aperçus des lieux
+     (cf. .city-map-poi-card) : le filtre ne s'applique qu'aux tuiles. */
+  filter: grayscale(1) contrast(.92) brightness(1.03);
 }
 
 .city-map-canvas.is-dragging .city-map-tiles {
@@ -1526,7 +1528,30 @@ select,
   gap: 10px;
   transform: translate(-16px, -16px);
   white-space: nowrap;
+  opacity: 0;
   transition: left .16s cubic-bezier(.22, 1, .36, 1), top .16s cubic-bezier(.22, 1, .36, 1);
+}
+
+/* Les points d'intérêt se posent un à un une fois le zoom d'entrée arrivé,
+   plutôt que tous ensemble dès le premier rendu. */
+.city-map-pois.is-ready .city-map-poi {
+  animation: city-poi-in .5s cubic-bezier(.16, 1, .3, 1) both;
+  animation-delay: var(--poi-delay, 0ms);
+}
+
+.city-map-pois.is-ready .city-map-poi > span {
+  animation: city-poi-dot-in .5s cubic-bezier(.16, 1, .3, 1) both;
+  animation-delay: var(--poi-delay, 0ms);
+}
+
+@keyframes city-poi-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes city-poi-dot-in {
+  from { transform: scale(.35); }
+  to { transform: scale(1); }
 }
 
 .city-map-canvas.is-dragging .city-map-poi {
@@ -1548,44 +1573,28 @@ select,
   font-weight: 700;
 }
 
-.city-map-poi > div {
+/* Carte façon polaroid, réduite à sa photo : même grammaire visuelle que
+   .food-polaroid, sans légende. Cliquable, elle ouvre le chapitre du lieu
+   sur sa propre page de détail. */
+.city-map-poi-card {
   display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 7px 9px;
-  border: 1px solid rgba(25,26,25,.23);
-  background: rgba(250,249,246,.93);
+  inline-size: 116px;
+  padding: 6px;
+  border: 1px solid rgba(25,26,25,.2);
+  background: #faf9f6;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
 }
 
 /* Vignette du lieu : l'image du POI, son propre visuel de chapitre en repli. */
 .city-map-poi-photo {
   display: block;
-  inline-size: 34px;
-  block-size: 34px;
-  flex: 0 0 auto;
+  inline-size: 100%;
+  aspect-ratio: 4 / 3;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
-}
-
-.city-map-poi-text {
-  display: block;
-}
-
-.city-map-poi strong,
-.city-map-poi small {
-  display: block;
-}
-
-.city-map-poi strong {
-  font-family: var(--serif);
-  font-size: 11px;
-}
-
-.city-map-poi small {
-  margin-top: 1px;
-  color: #6d6e6a;
-  font-size: 7px;
 }
 
 .city-map-poi:nth-child(even) {
@@ -1593,15 +1602,10 @@ select,
   transform: translate(calc(-100% + 16px), -16px);
 }
 
-/* Étiquette posée à gauche du point : la vignette reste du côté du point. */
-.city-map-poi:nth-child(even) > div {
-  flex-direction: row-reverse;
-}
-
 .city-map-zoom {
   position: absolute;
   z-index: 407;
-  inset: 104px calc(clamp(28px, 5vw, 72px) + 346px) auto auto;
+  inset: auto clamp(28px, 5vw, 72px) 28px auto;
   display: flex;
   align-items: center;
   padding: 3px;

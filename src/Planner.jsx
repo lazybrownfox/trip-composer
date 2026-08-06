@@ -107,7 +107,7 @@ export default function Planner({ onCompose }) {
           <>
             <div className="planner-panel-head">
               <span className="planner-step">01 · Le lieu</span>
-              <h1>Où voulez-vous vous perdre&nbsp;?</h1>
+              <h1>Par où commencer&nbsp;?</h1>
               <p>
                 Choisissez un pays sur la carte, donnez une durée. Roote pose les étapes, les
                 liaisons et deux ou trois ancres par ville — le reste vous appartient.

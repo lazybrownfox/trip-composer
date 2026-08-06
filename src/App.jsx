@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { ArrowLeft, TrainFront } from "lucide-react";
-import CityMap from "./CityMap";
+import CityMap, { ENTRY_DURATION } from "./CityMap";
 import CityStory from "./CityStory";
 import ComputingScreen from "./ComputingScreen";
 import DestinationDrawer from "./DestinationDrawer";
@@ -11,7 +11,12 @@ import { track } from "./analytics";
 
 // Durée pendant laquelle la carte du monde reste affichée, avec l'arc animé
 // entre les deux villes, avant d'entrer automatiquement dans la suivante.
-const TRANSIT_DURATION = 1700;
+const TRANSIT_DURATION = 3700;
+
+// `entry` identifie le point d'entrée du récit : soit une ambiance nommée
+// ("ambience" | "cuisine" | "monument"), soit un POI précis ({ poi: N })
+// quand on ouvre le récit depuis sa carte polaroid sur le plan.
+const entryKey = (entry) => (typeof entry === "string" ? entry : `poi-${entry?.poi}`);
 
 export default function App() {
   const [brief, setBrief] = useState(null);
@@ -111,7 +116,18 @@ export default function App() {
 
   const openStory = (entry) => {
     setStoryEntry(entry);
-    track("chapitre_ouvert", { ville: selectedStop.city, entree: entry });
+    track("chapitre_ouvert", { ville: selectedStop.city, entree: entryKey(entry) });
+  };
+
+  // Raccourci « Découvrir la ville » : on rejoue le même plongeon dans la
+  // carte que « Voir le plan de la ville », puis on enchaîne automatiquement
+  // sur le récit une fois ce plongeon terminé, plutôt que d'y sauter à cru.
+  const discoverCity = () => {
+    if (transit) return;
+    setCityFocused(true);
+    track("ville_ouverte", { pays: destination.country, ville: selectedStop.city, via: "decouvrir" });
+    const reduceMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    window.setTimeout(() => openStory("ambience"), reduceMotion ? 0 : ENTRY_DURATION);
   };
 
   const continueStory = () => {
@@ -220,6 +236,7 @@ export default function App() {
                   onNext={() => moveSelection(1)}
                   onExplore={openCity}
                   onOpenStory={openStory}
+                  onDiscover={discoverCity}
                 />
               ) : !cityFocused ? (
                 <button className="drawer-reopen" type="button" onClick={() => setDrawerOpen(true)}>
@@ -232,7 +249,7 @@ export default function App() {
 
         {itinerary && storyEntry ? (
           <CityStory
-            key={`${selectedStop.id}-${storyEntry}`}
+            key={`${selectedStop.id}-${entryKey(storyEntry)}`}
             stop={selectedStop}
             index={selectedIndex}
             count={stops.length}

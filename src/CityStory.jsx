@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, Clock3, ExternalLink, MapPin, Navigation, TrainFront, X } from "lucide-react";
 import StoryMiniMap from "./StoryMiniMap";
 import DayClock from "./DayClock";
@@ -116,10 +116,17 @@ function FoodTable({ restaurant, city }) {
 export default function CityStory({ stop, index, count, country, entry = "ambience", onClose, onNext }) {
   const story = stop;
   const profile = stop.profile;
-  const heroQuadrant = quadrantFor[entry] ?? "ambience";
+  const entryPoi = typeof entry === "object" && entry !== null ? entry.poi : null;
+  const heroQuadrant = typeof entry === "string" ? quadrantFor[entry] ?? "ambience" : "ambience";
   const storyRef = useRef(null);
   const placeRefs = useRef([]);
-  const [activePoi, setActivePoi] = useState(0);
+  const [activePoi, setActivePoi] = useState(entryPoi ?? 0);
+
+  useLayoutEffect(() => {
+    if (entryPoi == null) return;
+    placeRefs.current[entryPoi]?.scrollIntoView({ block: "start" });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   useEffect(() => {
     const previousOverflow = document.body.style.overflow;

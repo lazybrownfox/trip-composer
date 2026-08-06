@@ -1,5 +1,5 @@
 import { useRef, useState } from "react";
-import { ArrowLeft, ArrowRight, BedDouble, Map, Sparkles, TrainFront, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, BedDouble, Expand, Map, Sparkles, TrainFront, X } from "lucide-react";
 
 // Distance de tirage (px) au-delà de laquelle on bascule d'état plutôt que de
 // revenir à la position de départ — pertinent uniquement sur mobile, où la
@@ -73,6 +73,7 @@ export default function DestinationDrawer({
   onNext,
   onExplore,
   onOpenStory,
+  onDiscover,
 }) {
   const story = stop;
   const profile = stop.profile;
@@ -157,18 +158,6 @@ export default function DestinationDrawer({
       </div>
 
       <div className="place-drawer-content">
-        <div className="place-drawer-topline">
-          <span>Étape {String(index + 1).padStart(2, "0")}</span>
-          <div className="drawer-nav">
-            <button type="button" onClick={onPrevious} disabled={index === 0} aria-label="Destination précédente">
-              <ArrowLeft size={14} />
-            </button>
-            <button type="button" onClick={onNext} disabled={index === count - 1} aria-label="Destination suivante">
-              <ArrowRight size={14} />
-            </button>
-          </div>
-        </div>
-
         <p className="place-summary">{stop.description}</p>
 
         <div className="place-detail-list" aria-label={`Détails ${stop.city}`}>
@@ -196,6 +185,19 @@ export default function DestinationDrawer({
             <small>vitesse max.</small>
           </span>
         </article>
+
+        <div className="drawer-stepbar">
+          <button type="button" onClick={onPrevious} disabled={index === 0} aria-label="Destination précédente">
+            <ArrowLeft size={13} />
+          </button>
+          <span>Étape {String(index + 1).padStart(2, "0")} / {String(count).padStart(2, "0")}</span>
+          <button type="button" onClick={onNext} disabled={index === count - 1} aria-label="Destination suivante">
+            <ArrowRight size={13} />
+          </button>
+          <button type="button" className="drawer-stepbar-discover" onClick={onDiscover}>
+            <Expand size={12} /> Découvrir la ville
+          </button>
+        </div>
       </div>
 
       <button type="button" className="drawer-close" onClick={onClose} aria-label="Fermer la fiche">
