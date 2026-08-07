@@ -378,10 +378,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/cote-d-ivoire/abidjan-hero.jpg": {
-    "author": "Charles BCB",
+    "author": "Abiba Pauline",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:La_cath%C3%A9drale_Saint-Paul_Abidjan_02.jpg",
-    "file": "File:La cathédrale Saint-Paul Abidjan 02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Stand_Wikimedia_C%C3%B4te_d%E2%80%99Ivoire_au_DRIF_2027,_Abidjan_02.jpg",
+    "file": "File:Stand Wikimedia Côte d’Ivoire au DRIF 2027, Abidjan 02.jpg",
     "subject": "Abidjan",
     "kind": "place"
   },
@@ -618,10 +618,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/cote-d-ivoire/san-pedro-hero.jpg": {
-    "author": "Outamcy",
+    "author": "HONORE BOSSON",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Port_Autonome_de_San_P%C3%A9dro.jpg",
-    "file": "File:Port Autonome de San Pédro.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Port_autonome_de_San-P%C3%A9dro_(Bosson)_(1).jpg",
+    "file": "File:Port autonome de San-Pédro (Bosson) (1).jpg",
     "subject": "San-Pédro",
     "kind": "place"
   },
@@ -860,9 +860,12 @@ const photoCredits = {
     "source": "https://commons.wikimedia.org/wiki/File:Callelongue_(Marseille)_(14042466487).jpg"
   },
   "/images/generated/france/marseille-hero.jpg": {
-    "author": "Benh LIEU SONG",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Marseille_Vieux_Port_Night.jpg"
+    "author": "Chensiyuan",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1_marseille_vieux_port_pano.jpg",
+    "file": "File:1 marseille vieux port pano.jpg",
+    "subject": "Marseille",
+    "kind": "place"
   },
   "/images/generated/france/marseille-mucem.jpg": {
     "author": "DimiTalen",
@@ -1258,10 +1261,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/georgie/sighnaghi-hero.jpg": {
-    "author": "Sergey Sebelev",
+    "author": "Vladimir Pankratov",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Sighnaghi_Panorama_(for_WV_Banner).jpg",
-    "file": "File:Sighnaghi Panorama (for WV Banner).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:St._George%E2%80%99s_Church_in_Sighnaghi_Panorama.jpg",
+    "file": "File:St. George’s Church in Sighnaghi Panorama.jpg",
     "subject": "Sighnaghi",
     "kind": "place"
   },
@@ -1679,10 +1682,10 @@ const photoCredits = {
     "subject": "Duomo"
   },
   "/images/generated/italie/florence-hero.jpg": {
-    "author": "Rhododendrites",
+    "author": "Diego Delso",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Duomo_Firenze_terrace_(61451p)2.jpg",
-    "file": "File:Duomo Firenze terrace (61451p)2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vista_de_Florencia_desde_Piazzale_Michelangelo,_Italia,_2022-09-18,_DD_212-214_HDR.jpg",
+    "file": "File:Vista de Florencia desde Piazzale Michelangelo, Italia, 2022-09-18, DD 212-214 HDR.jpg",
     "subject": "Florence",
     "kind": "place"
   },
@@ -2461,10 +2464,10 @@ const photoCredits = {
     "kind": "food"
   },
   "/images/generated/suisse/geneve-hero.jpg": {
-    "author": "Tiia Monto",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Lake_Geneva_panorama.jpg",
-    "file": "File:Lake Geneva panorama.jpg",
+    "author": "Ank Kumar",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jet_d%27eau,_Lake_Geneva_(Ank_Kumar)_02.jpg",
+    "file": "File:Jet d'eau, Lake Geneva (Ank Kumar) 02.jpg",
     "subject": "Genève",
     "kind": "place"
   },
@@ -2709,10 +2712,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/turquie/antalya-hero.jpg": {
-    "author": "Bernard Gagnon",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Antalya_Clock_Tower_02.jpg",
-    "file": "File:Antalya Clock Tower 02.jpg",
+    "author": "REHBER0770",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Antalya_kalei%C3%A7i_2.jpg",
+    "file": "File:Antalya kaleiçi 2.jpg",
     "subject": "Antalya",
     "kind": "place"
   },
@@ -2909,10 +2912,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/turquie/konya-hero.jpg": {
-    "author": "Mardetanha",
+    "author": "Bernard Gagnon",
     "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Mevlana_Museum_(Green_Mausoleum)_in_Konya_Turkey_By_Mardetanha_(10).JPG",
-    "file": "File:Mevlana Museum (Green Mausoleum) in Konya Turkey By Mardetanha (10).JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Mevlana_M%C3%BCzesi_01.jpg",
+    "file": "File:Mevlana Müzesi 01.jpg",
     "subject": "Konya",
     "kind": "place"
   },
