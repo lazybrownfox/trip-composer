@@ -95,9 +95,9 @@ const cities = [
         text: "Date traditionnelle de la fondation ; la ville n’a jamais cessé d’être habitée depuis.",
       },
       local: {
-        label: "Club de la ville",
-        title: "Roma et Lazio",
-        text: "Un seul stade pour deux clubs rivaux : le derby della Capitale divise les familles.",
+        label: "Eau publique",
+        title: "Les nasoni",
+        text: "Plus de 2 500 fontaines publiques, reconnaissables à leur bec recourbé, distribuent en continu une eau potable et fraîche dans toute la ville — une habitude romaine vieille de plus d’un siècle, gratuite et toujours entretenue.",
       },
       food: {
         label: "À la trattoria",
@@ -205,7 +205,7 @@ const cities = [
         text: "La coupole de Brunelleschi est achevée, sans cintre ni échafaudage central : le geste fondateur de la Renaissance.",
       },
       local: {
-        label: "Rituel local",
+        label: "Quatre quartiers",
         title: "Calcio storico",
         text: "Chaque juin, quatre quartiers s’affrontent en costume dans un jeu de balle très peu réglementé.",
       },
@@ -315,7 +315,7 @@ const cities = [
         text: "La République détourne la quatrième croisade vers Constantinople et devient la première puissance maritime d’Europe.",
       },
       local: {
-        label: "Rituel local",
+        label: "Debout au bacaro",
         title: "L’ombra",
         text: "Un verre de vin blanc pris debout au bacaro, en fin d’après-midi, entre deux courses.",
       },
@@ -425,9 +425,9 @@ const cities = [
         text: "L’éruption du Vésuve ensevelit Pompéi et Herculanum, et fige l’une des meilleures archives urbaines de l’Antiquité.",
       },
       local: {
-        label: "Club de la ville",
-        title: "SSC Napoli",
-        text: "Les fresques de Maradona dans les Quartiers espagnols tiennent lieu de sanctuaire.",
+        label: "Artisanat",
+        title: "Via San Gregorio Armeno",
+        text: "Toute l’année, cette ruelle du centre historique vit de la fabrication de figurines de crèche — santons traditionnels côtoyant footballeurs, papes et personnalités du moment, dans un mélange assumé de sacré et de pop culture.",
       },
       food: {
         label: "Dans la rue",
@@ -535,9 +535,9 @@ const cities = [
         text: "Le chantier du Duomo commence ; il ne sera véritablement achevé qu’au XXᵉ siècle.",
       },
       local: {
-        label: "Club de la ville",
-        title: "Milan et Inter",
-        text: "Deux clubs, un seul stade à San Siro : le derby se joue à domicile pour tout le monde.",
+        label: "Rituel du soir",
+        title: "L’invention de l’aperitivo",
+        text: "C’est à Milan, à la fin du XIXᵉ siècle, que Gaspare Campari popularise l’usage d’offrir de quoi grignoter avec chaque verre commandé en fin de journée — un rituel repris depuis dans toute l’Italie.",
       },
       food: {
         label: "À table",
@@ -645,7 +645,7 @@ const cities = [
         text: "Roger II est couronné roi de Sicile : la cour normande fait travailler ensemble artisans arabes, grecs et latins.",
       },
       local: {
-        label: "Rituel local",
+        label: "Via Maqueda",
         title: "La passeggiata",
         text: "En début de soirée, la via Maqueda piétonne se remplit d’un bout à l’autre.",
       },
@@ -755,7 +755,7 @@ const cities = [
         text: "Un séisme rase la ville ; elle est reconstruite en pierre de lave selon un plan orthogonal, d’un seul geste baroque.",
       },
       local: {
-        label: "Rituel local",
+        label: "La ville entière",
         title: "Sant’Agata",
         text: "Début février, trois jours de procession mobilisent la ville entière, de nuit comme de jour.",
       },
@@ -865,7 +865,7 @@ const cities = [
         text: "Syracuse écrase l’expédition athénienne en Sicile et devient la plus grande cité du monde grec.",
       },
       local: {
-        label: "Scène locale",
+        label: "Dans le théâtre d’origine",
         title: "Le théâtre antique",
         text: "L’INDA y monte chaque printemps des tragédies dans le théâtre d’origine, à ciel ouvert.",
       },

@@ -95,9 +95,9 @@ const cities = [
         text: "Vakhtang Gorgassali déplace sa capitale ici, pour les sources chaudes selon la légende.",
       },
       local: {
-        label: "Sport national",
-        title: "Les Lelos",
-        text: "Le rugby remplit le stade Boris Paitchadzé : cinquante mille personnes debout pour l’hymne.",
+        label: "Architecture",
+        title: "Les balcons de bois sculpté",
+        text: "Dans la vieille ville, des balcons en bois finement ouvragés, mêlant influences persanes, ottomanes et européennes, débordent au-dessus des ruelles — un style forgé par la position de la Géorgie au carrefour des empires.",
       },
       food: {
         label: "À table",
@@ -726,7 +726,7 @@ const cities = [
         eyebrow: "Ville · L’après-midi",
         title: "Traverser une citadelle restaurée à neuf",
         description:
-          "Mosquée ottomane, église, synagogue et madrasa dans la même enceinte — la restauration de 2012 est spectaculaire et très discutée.",
+          "Mosquée ottomane, église, synagogue et madrasa dans la même enceinte — la restauration de 2012 a tout remis à neuf, et ne fait pas l’unanimité.",
         address: "Château de Rabati, Akhaltsikhé",
         timing: "2 h · avec le musée",
         tip: "La cour haute est payante, la ville basse ne l’est pas et suffit largement.",

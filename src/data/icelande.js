@@ -360,7 +360,7 @@ const cities = [
           "De l’autre côté de la route, le courant pousse les icebergs de la lagune jusqu’à l’océan, qui les rejette ensuite sur le sable noir, polis et translucides comme du verre. Chaque marée redessine entièrement la scène.",
         address: "Fellsfjara, Sveitarfélagið Hornafjörður",
         timing: "45 min",
-        tip: "Y aller à marée descendante : les blocs les plus spectaculaires viennent d’être déposés et n’ont pas encore fondu au soleil.",
+        tip: "Y aller à marée descendante : les blocs les plus gros viennent d’être déposés et n’ont pas encore fondu au soleil.",
       },
       {
         name: "Vestrahorn",
@@ -370,7 +370,7 @@ const cities = [
         eyebrow: "Excursion · Fin de journée",
         title: "Photographier la montagne dans les dunes noires",
         description:
-          "Ce massif de gabbro aux arêtes acérées se dresse juste au-dessus d’une plage de dunes de sable noir, sur une presqu’île qui appartient encore à une ferme privée. La lumière du soir, quand elle sort, y est parmi les plus spectaculaires du pays.",
+          "Ce massif de gabbro aux arêtes acérées se dresse juste au-dessus d’une plage de dunes de sable noir, sur une presqu’île qui appartient encore à une ferme privée. La lumière du soir, quand elle sort, y allume les arêtes une à une.",
         address: "Stokksnes, Sveitarfélagið Hornafjörður",
         timing: "1 h · avec le trajet",
         tip: "L’entrée du site privé se paie à la petite station-café au pied de la route : le ticket donne aussi accès à un vieux village viking reconstitué pour le cinéma.",

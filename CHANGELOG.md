@@ -3,6 +3,78 @@
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/). Reflété dans
 l'app via `src/data/changelog.js` (lien discret en bas de l'accueil).
 
+## [0.13.0] - 2026-08-07
+
+### Ajouté
+- `TONE.md` : brief éditorial qui fixe la voix du contenu. Trois principes
+  (concret plutôt que lyrique, chaleureux sans emprunter, proposer plutôt que
+  prescrire), un lexique arbitré, et le relevé de ce que l'audit trouve
+  réellement — dont deux non-problèmes : la copy ne contient **aucun**
+  impératif (217 infinitifs de conseil, le registre est déjà bon) et seulement
+  une vingtaine de clichés.
+
+### Modifié
+- Les cartes de portrait de ville affichaient une catégorie plutôt qu'un fait :
+  « Rituel local » revenait huit fois, « Urbanisme » quatre. Les 30 étiquettes
+  dupliquées sont réécrites en angle propre à la ville — Florence « Quatre
+  quartiers », Lausanne « Chaque nuit », Los Angeles « La lumière ». 73 cartes,
+  73 étiquettes distinctes.
+- Seize adjectifs de brochure remplacés par ce qu'ils prétendaient résumer :
+  « les terrasses sont spectaculaires » devient « les terrasses s'éclairent d'un
+  coup à la tombée du jour ». Les trois « riche » restants sont littéraux.
+
+### Corrigé
+- L'accueil annonçait « Quatre pays sont balisés » alors qu'il y en a dix ; le
+  décompte est maintenant calculé. `PRODUCT.md` portait la même erreur.
+- L'alerte de durée parlait du « contenu balisé », un terme d'équipe qui n'a de
+  sens qu'en interne.
+
+## [0.12.0] - 2026-08-07
+
+### Ajouté
+- Back office de curation photo et texte (`tools/curation`, `npm run curate`) :
+  revue ville par ville de chaque image à côté de son texte éditorial,
+  confirmation/rejet/remplacement, recherche multi-sources (Wikimedia Commons,
+  Openverse, Pexels), upload par fichier ou par URL, et un mode focus plein
+  écran pour enchaîner au clavier. Toute image entrante est recadrée à 1800 px
+  et réencodée avant écriture, pour ne pas regonfler le dépôt.
+
+### Modifié
+- Photos revues à la main via l'outil : Moscou (place Rouge, métro, Kremlin,
+  blinis, borsch), Chine (Hong Kong, Shenzhen, Chongqing, Guilin) et Syracuse.
+
+## [0.11.1] - 2026-08-07
+
+### Corrigé
+- `cote-d-ivoire/abidjan-hero.jpg` avait régressé vers un cadrage plus étroit :
+  retour au skyline large du Plateau.
+- Sept photos de ville ni bonnes avant ni bonnes après ont été refaites depuis
+  Commons : Sighnaghi, Konya, San-Pédro, Florence, Antalya, Marseille, Genève.
+
+### Notes
+- L'hypothèse de départ — « l'audit d'iconicité de la 0.8.0 a dégradé les
+  photos » — était fausse. Sur neuf fichiers suspects, la comparaison visuelle
+  avant/après a montré que l'audit en avait amélioré cinq malgré un ratio
+  inhabituel. Un ratio étrange peut être un panorama volontaire : ne jamais
+  conclure à une régression sur le seul historique git.
+
+## [0.11.0] - 2026-08-07
+
+### Modifié
+- L'horloge de la journée passe d'un composant verbeux à un rail vertical fin
+  calé à gauche, en `mix-blend-mode: difference` pour s'inverser proprement sur
+  fond clair comme sombre. Ticks aux heures majeures, texte réduit au bloc actif
+  et à l'heure courante, masquage 120 ms après la fin du défilement.
+- Le composeur perd son étape « Le départ » : l'aperçu de l'itinéraire et le
+  bouton de composition rejoignent l'étape « Le rythme ». Les libellés du
+  stepper, jusque-là réservés aux lecteurs d'écran, deviennent visibles ; les
+  quatre eyebrows redondants qui les répétaient sont supprimés.
+- Les durées d'étape s'écrivent « 3 jours » au lieu de « Jours 1–3 ».
+
+### Corrigé
+- Photos des gares de Chongqing, Hong Kong et Xi'an : elles montraient un arrêt
+  de bus, une salle d'attente et une façade secondaire au lieu de la gare.
+
 ## [0.10.0] - 2026-08-06
 
 ### Ajouté

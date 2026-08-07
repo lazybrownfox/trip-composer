@@ -95,7 +95,7 @@ const cities = [
         text: "Des colons néerlandais fondent La Nouvelle-Amsterdam à la pointe de Manhattan ; la ville prend son nom actuel en 1664 quand les Anglais s’en emparent sans combat.",
       },
       local: {
-        label: "Transport",
+        label: "Nuit comprise",
         title: "Le métro qui ne ferme jamais",
         text: "Ouvert en 1904, le réseau tourne vingt-quatre heures sur vingt-quatre, sept jours sur sept — l’un des rares au monde à ne jamais fermer ses portes pour la nuit.",
       },
@@ -192,7 +192,7 @@ const cities = [
         text: "Des colons fondent Fort Nashborough au bord de la rivière Cumberland, avant-poste qui deviendra Nashville, nommé en l’honneur d’un général de la guerre d’indépendance.",
       },
       local: {
-        label: "Industrie",
+        label: "La country",
         title: "Music Row",
         text: "Ce quartier de maisons basses reconverties en studios et maisons de disques concentre depuis les années 1950 l’essentiel de l’industrie musicale country, aujourd’hui élargie à d’autres genres.",
       },
@@ -289,7 +289,7 @@ const cities = [
         text: "Les Français fondent La Nouvelle-Orléans en l’honneur du régent Philippe d’Orléans, avant que la ville ne passe sous domination espagnole puis redevienne française, jusqu’à la vente de la Louisiane aux États-Unis en 1803.",
       },
       local: {
-        label: "Tradition",
+        label: "Derrière le brass band",
         title: "La second line",
         text: "Cortège de rue mené par un brass band, né dans les funérailles jazz traditionnelles, aujourd’hui repris pour toutes sortes de célébrations, mariages compris.",
       },
@@ -386,7 +386,7 @@ const cities = [
         text: "Les colons espagnols fondent Santa Fe comme capitale de la province du Nouveau-Mexique, dix ans avant l’arrivée des pèlerins du Mayflower à Plymouth — elle reste la plus ancienne capitale d’État du pays.",
       },
       local: {
-        label: "Urbanisme",
+        label: "Tout est ocre",
         title: "Le style Santa Fe",
         text: "Un code municipal adopté en 1957 impose à tout nouveau bâtiment du centre historique de reprendre les codes de l’architecture adobe et pueblo revival, préservant l’uniformité ocre de la ville.",
       },
@@ -587,7 +587,7 @@ const cities = [
       food: {
         label: "Sur le port",
         title: "La clam chowder au levain",
-        text: "Soupe crémeuse aux palourdes, servie directement dans un bol creusé dans un pain au levain, la spécialité incontournable du front de mer de Fisherman’s Wharf.",
+        text: "Soupe crémeuse aux palourdes, servie directement dans un bol creusé dans un pain au levain, comme sur tout le front de mer de Fisherman’s Wharf.",
       },
       foodMoments: [
         { title: "Clam chowder au levain", note: "Servie dans un bol de pain creusé", hanzi: "Clam chowder in sourdough", syllables: "Clam chow·der in sour·dough", image: asset("food-sanfrancisco-chowder"), rotation: "2.5deg" },
@@ -651,7 +651,7 @@ const cities = [
           "Inauguré en 1958, le Walk of Fame s’étend sur plus d’un kilomètre et demi de trottoir incrusté d’étoiles roses. Le TCL Chinese Theatre voisin, ouvert en 1927, garde dans le ciment de sa cour les empreintes de mains de stars du cinéma depuis près d’un siècle.",
         address: "Hollywood Blvd, Los Angeles",
         timing: "1 h 30",
-        tip: "Repérer les empreintes de mains dans la cour du Chinese Theatre plutôt que de chercher une étoile précise sur le trottoir : c’est le rituel le plus authentique du quartier.",
+        tip: "Repérer les empreintes de mains dans la cour du Chinese Theatre plutôt que de chercher une étoile précise sur le trottoir : au moins on trouve du premier coup.",
       },
       {
         name: "Venice Beach",
@@ -677,7 +677,7 @@ const cities = [
         text: "Des colons espagnols fondent El Pueblo de Nuestra Señora la Reina de los Ángeles ; la ville reste un modeste bourg agricole jusqu’au boom pétrolier puis cinématographique du début du XXe siècle.",
       },
       local: {
-        label: "Industrie",
+        label: "La lumière",
         title: "Le système des studios",
         text: "Attirés dès les années 1910 par la lumière constante et les décors variés à proximité, les studios de cinéma se sont concentrés à Hollywood, faisant de la ville la capitale mondiale du cinéma.",
       },

@@ -21,6 +21,16 @@ const stepLabels = {
   rythme: "Le rythme",
 };
 
+// Le décompte des pays se disait « Quatre » en dur : il a menti dès le cinquième.
+const numberWords = [
+  "Aucun", "Un", "Deux", "Trois", "Quatre", "Cinq", "Six", "Sept",
+  "Huit", "Neuf", "Dix", "Onze", "Douze", "Treize", "Quatorze", "Quinze",
+];
+
+function spellCount(value) {
+  return numberWords[value] ?? String(value);
+}
+
 function fieldStepsFor(hasRegions) {
   return hasRegions ? ["cadrage", "duree", "rythme"] : ["duree", "rythme"];
 }
@@ -129,8 +139,8 @@ export default function Planner({ onCompose }) {
             </div>
 
             <p className="planner-empty">
-              Quatre pays sont balisés pour l’instant. Cliquez-en un sur la carte, ou laissez
-              le hasard décider.
+              {spellCount(destinations.length)} pays sont balisés pour l’instant. Cliquez-en un
+              sur la carte, ou laissez le hasard décider.
             </p>
           </>
         ) : (

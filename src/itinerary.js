@@ -210,7 +210,10 @@ export function assessDuration(destination, days, focus = null) {
   }, 0);
 
   if (days < shortest) {
-    return { level: "irrealiste", message: `Compter au moins ${shortest} jour${shortest > 1 ? "s" : ""} sur place.` };
+    return {
+      level: "irrealiste",
+      message: `Il faut compter au moins ${shortest} jour${shortest > 1 ? "s" : ""} sur place.`,
+    };
   }
   if (spread > 2500 && days < 8) {
     return {
@@ -221,7 +224,7 @@ export function assessDuration(destination, days, focus = null) {
   if (days > cities.reduce((sum, city) => sum + (city.maxDays ?? 3), 0)) {
     return {
       level: "large",
-      message: "La durée dépasse le contenu balisé : des journées entières resteront libres.",
+      message: "Ce pays n’est pas encore balisé sur toute cette durée : des journées entières resteront libres.",
     };
   }
   return { level: "ok", message: "" };

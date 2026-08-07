@@ -108,7 +108,7 @@ const cities = [
         text: "Les travaux d’Haussmann redessinent la ville en avenues, immeubles alignés et perspectives encore lisibles aujourd’hui.",
       },
       local: {
-        label: "Rituel local",
+        label: "Le vrai tarif",
         title: "Le comptoir du matin",
         text: "Un café pris debout coûte moins cher qu’en salle : c’est le vrai tarif parisien.",
       },
@@ -218,9 +218,9 @@ const cities = [
         text: "Fondée sous le nom de Lugdunum, la cité devient capitale des Gaules et garde son théâtre antique sur la colline.",
       },
       local: {
-        label: "Club de la ville",
-        title: "L’Olympique Lyonnais",
-        text: "Le stade de Décines déplace la ville entière les soirs de match européen.",
+        label: "Les traboules",
+        title: "Un réseau secret à travers les immeubles",
+        text: "Ces passages couverts traversant les cours d’immeubles, imaginés par les canuts pour transporter la soie à l’abri de la pluie, ont aussi servi de voies d’évasion à la Résistance — Lyon en compte plus de deux cents, certaines encore ouvertes au public.",
       },
       food: {
         label: "Au bouchon",
@@ -341,9 +341,9 @@ const cities = [
         text: "Fondée par des marins grecs sous le nom de Massalia, c’est la plus ancienne ville de France.",
       },
       local: {
-        label: "Club de la ville",
-        title: "L’Olympique de Marseille",
-        text: "Au Vélodrome, le virage Nord chante avant le coup d’envoi — la ville s’arrête vraiment.",
+        label: "Un savoir-faire protégé",
+        title: "Le vrai savon de Marseille",
+        text: "Depuis un édit royal de 1688, l’appellation impose au moins 72 % d’huile végétale et interdit tout colorant ou parfum de synthèse — une poignée de savonneries artisanales perpétuent encore la recette dans la ville.",
       },
       food: {
         label: "Dans la rue",
@@ -451,7 +451,7 @@ const cities = [
         text: "Le comté de Nice est rattaché à la France par plébiscite, après des siècles sous la maison de Savoie.",
       },
       local: {
-        label: "Scène locale",
+        label: "Batailles de fleurs",
         title: "Le carnaval",
         text: "Chaque février, les chars et les batailles de fleurs occupent la place Masséna deux semaines durant.",
       },
@@ -561,7 +561,7 @@ const cities = [
         text: "Le mariage d’Aliénor d’Aquitaine et d’Henri Plantagenêt fait passer la ville sous couronne anglaise pour trois siècles.",
       },
       local: {
-        label: "Rituel local",
+        label: "Des huîtres au réveil",
         title: "Le marché des Capucins",
         text: "Le dimanche matin, on y mange des huîtres au comptoir avant même dix heures.",
       },
@@ -671,7 +671,7 @@ const cities = [
         text: "La ville devient siège du Conseil de l’Europe, choisie précisément pour son histoire de frontière disputée.",
       },
       local: {
-        label: "Rituel local",
+        label: "Depuis 1570",
         title: "Le marché de Noël",
         text: "Depuis 1570, le Christkindelsmärik occupe le centre pendant tout le mois de décembre.",
       },

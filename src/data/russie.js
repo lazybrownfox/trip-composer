@@ -82,7 +82,7 @@ const cities = [
         text: "La première mention écrite de Moscou apparaît dans une chronique, à l’occasion d’un banquet donné par le prince Iouri Dolgorouki — la ville n’est alors qu’une modeste place forte.",
       },
       local: {
-        label: "Transport",
+        label: "Marbre et mosaïques",
         title: "Le métro-palais",
         text: "Conçues sous Staline pour incarner la grandeur du pouvoir soviétique, les stations les plus anciennes rivalisent en marbre et en mosaïques avec bien des musées de la ville.",
       },
@@ -276,7 +276,7 @@ const cities = [
         text: "La ville apparaît pour la première fois dans les chroniques russes, plusieurs générations avant Moscou, à une époque où elle rivalisait pour le titre de capitale régionale de la Russie du nord-est.",
       },
       local: {
-        label: "Urbanisme",
+        label: "Rien ne dépasse",
         title: "Aucun immeuble moderne",
         text: "Classée ville-musée, Souzdal interdit toute construction en hauteur depuis des décennies, préservant une silhouette de clochers et de toits de bois sans équivalent ailleurs dans le pays.",
       },
@@ -351,7 +351,7 @@ const cities = [
       },
       {
         name: "Temple de toutes les religions",
-        note: "Un bâtiment unique en son genre",
+        note: "Quinze religions, un seul toit",
         coordinates: [55.8283, 49.0561],
         image: asset("kazan-temple"),
         eyebrow: "L’après-midi",
@@ -373,7 +373,7 @@ const cities = [
         text: "Ivan le Terrible s’empare de la ville et met fin au khanat de Kazan, dernier grand État tatar de la région, intégrant définitivement le territoire à la Russie.",
       },
       local: {
-        label: "Identité",
+        label: "Tatarstan",
         title: "Deux religions d’État",
         text: "Le Tatarstan reste la seule région de Russie où islam et orthodoxie sont officiellement traitées à parité, une coexistence symbolisée par le Kremlin de Kazan lui-même.",
       },
@@ -525,7 +525,7 @@ const cities = [
         eyebrow: "Le matin",
         title: "Marcher entre plantes tropicales et vue sur la mer Noire",
         description:
-          "Créé à la fin du XIXe siècle par un riche propriétaire terrien, ce jardin botanique en terrasses domine la ville et la mer, rassemblant des essences venues du monde entier acclimatées au microclimat subtropical unique de la région.",
+          "Créé à la fin du XIXe siècle par un riche propriétaire terrien, ce jardin botanique en terrasses domine la ville et la mer, rassemblant des essences venues du monde entier acclimatées au microclimat subtropical de la région.",
         address: "Kurortny Prospekt 74, Sotchi",
         timing: "1 h 30",
         tip: "Prendre le téléphérique du jardin plutôt que monter à pied : la vue sur la baie depuis les cabines vaut à elle seule la visite.",
@@ -541,7 +541,7 @@ const cities = [
           "Le parc olympique côtier, construit pour les Jeux d’hiver de 2014, contraste avec la station de montagne de Krasnaïa Poliana, à quarante-cinq minutes de route, où les mêmes Jeux ont accueilli les épreuves de ski dans le Caucase.",
         address: "Parc olympique, Sotchi",
         timing: "Une demi-journée",
-        tip: "Prendre le téléphérique de Krasnaïa Poliana même hors saison de ski : la vue sur les sommets du Caucase reste spectaculaire toute l’année.",
+        tip: "Prendre le téléphérique de Krasnaïa Poliana même hors saison de ski : la vue porte sur les sommets du Caucase toute l’année.",
       },
       {
         name: "Sources thermales de Matsesta",

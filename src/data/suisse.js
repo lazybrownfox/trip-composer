@@ -212,7 +212,7 @@ const suisse = {
           text: "Genève rejoint la Confédération suisse comme vingt-deuxième canton, après des siècles d'indépendance en cité-État protestante encerclée de territoires catholiques savoyards.",
         },
         local: {
-          label: "Institution",
+          label: "Quarante organisations",
           title: "La ville des organisations internationales",
           text: "Après avoir accueilli la Société des Nations dès 1920, Genève est devenue le siège européen de l'ONU et le foyer de plus de 40 organisations internationales, de la Croix-Rouge à l'Organisation mondiale du commerce.",
         },
@@ -316,10 +316,10 @@ const suisse = {
           eyebrow: "L'après-midi",
           title: "Marcher entre les terrasses de vigne classées à l'UNESCO",
           description:
-            "Façonnées par les moines cisterciens et bénédictins dès le XIe siècle, ces terrasses de vigne en gradins face au lac Léman s'étendent sur près de 30 kilomètres jusqu'à Montreux, et restent l'un des paysages viticoles les plus spectaculaires d'Europe.",
+            "Façonnées par les moines cisterciens et bénédictins dès le XIe siècle, ces terrasses de vigne en gradins face au lac Léman s'étendent sur près de 30 kilomètres jusqu'à Montreux.",
           address: "Sentier viticole de Lavaux, entre Lutry et Chexbres",
           timing: "Une demi-journée · randonnée",
-          tip: "Marcher au coucher du soleil plutôt qu'en pleine journée : la pierre des terrasses restitue la chaleur emmagasinée et la lumière rasante sur le lac est la plus spectaculaire du vignoble.",
+          tip: "Marcher au coucher du soleil plutôt qu'en pleine journée : la pierre des terrasses restitue la chaleur emmagasinée et la lumière rasante passe à travers les rangs.",
           image: asset("lausanne-lavaux"),
         },
       ],
@@ -333,7 +333,7 @@ const suisse = {
           text: "Pierre de Coubertin installe le Comité international olympique à Lausanne, jugeant la neutralité suisse plus sûre que la France en pleine Première Guerre mondiale — la ville porte depuis le titre de capitale olympique.",
         },
         local: {
-          label: "Institution",
+          label: "Chaque nuit",
           title: "Le guet de la cathédrale",
           text: "Chaque nuit depuis le Moyen Âge, un guet crie l'heure depuis la tour de la cathédrale, une tradition ininterrompue qui en fait la dernière fonction de ce type encore active en Europe.",
         },
@@ -454,7 +454,7 @@ const suisse = {
           text: "Le duc Berthold V de Zähringen fonde la ville sur une presqu'île de l'Aar, choisie pour sa position défensive naturelle entourée d'eau sur trois côtés.",
         },
         local: {
-          label: "Institution",
+          label: "Un compromis",
           title: "Capitale sans être la plus grande ville",
           text: "Berne est la capitale fédérale de la Suisse depuis 1848, un statut politique qu'elle doit à un compromis entre cantons plutôt qu'à sa taille : Zurich et Genève la dépassent toutes deux en population.",
         },
@@ -575,7 +575,7 @@ const suisse = {
           text: "Lucerne rejoint l'alliance des trois cantons fondateurs (Uri, Schwytz, Unterwald) pour former ce qui deviendra la Confédération suisse, quarante ans après leur pacte fondateur de 1291.",
         },
         local: {
-          label: "Tourisme",
+          label: "Dès 1860",
           title: "Le berceau du tourisme alpin",
           text: "Dès les années 1860, les hôtels de luxe construits face au lac ont accueilli une clientèle britannique et américaine venue découvrir les Alpes, faisant de Lucerne l'un des premiers foyers du tourisme de montagne moderne.",
         },
@@ -636,7 +636,7 @@ const suisse = {
       description:
         "Voir les parapentes atterrir sur la prairie centrale, prendre le train le plus haut d'Europe jusqu'au Jungfraujoch, longer le lac de Brienz aux eaux turquoise.",
       intro:
-        "Interlaken occupe une bande de terre étroite entre les lacs de Thoune et de Brienz, un site si spectaculaire que Lord Byron et Mendelssohn s'y sont arrêtés au XIXe siècle ; la ville reste depuis la base logistique pour rejoindre la Jungfrau, le Mönch et l'Eiger.",
+        "Interlaken occupe une bande de terre étroite entre les lacs de Thoune et de Brienz, un site qui a retenu Lord Byron et Mendelssohn au XIXe siècle ; la ville reste depuis la base logistique pour rejoindre la Jungfrau, le Mönch et l'Eiger.",
       ambience: ["Atmosphère", "Les voiles de parapente qui se posent sur la prairie de la Höhematte"],
       cuisine: ["À goûter", "Une fondue aux trois fromages de l'Oberland bernois"],
       monument: ["À voir", "Le Jungfraujoch, la gare ferroviaire la plus haute d'Europe"],
@@ -696,7 +696,7 @@ const suisse = {
           text: "Le chemin de fer de la Jungfrau atteint son terminus après seize années de travaux creusés dans la roche de l'Eiger et du Mönch, un chantier resté l'un des plus audacieux jamais menés dans les Alpes.",
         },
         local: {
-          label: "Tourisme",
+          label: "Entre deux lacs",
           title: "La capitale suisse du sport extrême",
           text: "Grâce à son relief encaissé entre deux lacs et des sommets proches de 4000 mètres, Interlaken concentre l'une des plus fortes densités au monde d'activités de sport extrême : parapente, canyoning, saut à l'élastique et base jump.",
         },
@@ -817,7 +817,7 @@ const suisse = {
           text: "Edward Whymper atteint le premier le sommet du Cervin, un exploit endeuillé par la mort de quatre de ses compagnons de cordée pendant la descente, un drame qui rendra la montagne et le village mondialement célèbres.",
         },
         local: {
-          label: "Urbanisme",
+          label: "Calèches et voiturettes",
           title: "Un village sans moteur à essence",
           text: "Depuis les années 1960, seuls les véhicules électriques et les calèches circulent dans les rues de Zermatt, un choix pris pour préserver l'air pur et le silence recherchés par ses visiteurs.",
         },
@@ -950,7 +950,7 @@ const suisse = {
         foodMoments: [
           {
             title: "Capuns",
-            note: "Feuilles de blettes farcies, plat emblématique des Grisons",
+            note: "Feuilles de blettes farcies, comme on les fait dans les Grisons",
             hanzi: "Capuns",
             syllables: "Ca·puns",
             image: asset("food-st-moritz-capuns"),
@@ -1059,9 +1059,9 @@ const suisse = {
           text: "Huldrych Zwingli commence à prêcher la Réforme depuis la chaire du Grossmünster, faisant de Zurich l'un des foyers fondateurs du protestantisme réformé, distinct du luthéranisme allemand.",
         },
         local: {
-          label: "Économie",
+          label: "Pas Berne",
           title: "La capitale bancaire du pays",
-          text: "Bien que Berne soit la capitale politique, Zurich concentre les sièges des plus grandes banques et assurances suisses, ainsi que sa bourse, faisant d'elle le véritable centre économique de la Confédération.",
+          text: "Bien que Berne soit la capitale politique, Zurich concentre les sièges des plus grandes banques et assurances suisses, ainsi que sa bourse, faisant d'elle le centre économique de la Confédération.",
         },
         food: {
           label: "Spécialité",
@@ -1301,7 +1301,7 @@ const suisse = {
           text: "Le Tessin devient un canton suisse à part entière, mettant fin à des siècles de statut de bailliage commun administré tour à tour par les cantons alémaniques voisins.",
         },
         local: {
-          label: "Identité",
+          label: "On parle italien",
           title: "La Suisse italienne",
           text: "Seul canton suisse majoritairement italophone, le Tessin cultive une identité à part, tournée vers Milan autant que vers Berne, avec une architecture, une cuisine et un rythme de vie clairement méridionaux.",
         },

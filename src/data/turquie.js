@@ -577,7 +577,7 @@ const cities = [
         eyebrow: "Port · Fin d’après-midi",
         title: "Monter entre les tours nationales",
         description:
-          "Bâti à partir de 1402 par les chevaliers hospitaliers avec les pierres du mausolée d’Halicarnasse voisin, il abrite aujourd’hui un musée d’archéologie sous-marine unique en son genre.",
+          "Bâti à partir de 1402 par les chevaliers hospitaliers avec les pierres du mausolée d’Halicarnasse voisin, il abrite aujourd’hui un musée d’archéologie sous-marine bâti autour d’épaves antiques.",
         address: "Bodrum Kalesi, Bodrum",
         timing: "2 h · avec le musée",
         tip: "La tour anglaise, tout en haut, garde la meilleure vue sur les deux baies au coucher du soleil.",

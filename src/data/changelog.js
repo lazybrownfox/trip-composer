@@ -3,6 +3,39 @@
 // à chaque commit notable.
 const changelog = [
   {
+    version: "0.13.0",
+    date: "2026-08-07",
+    items: [
+      "Passe de ton sur le contenu : les cartes de portrait de ville n'affichent plus une catégorie (« Rituel local », « Urbanisme ») mais un angle propre à la ville. Trente villes réécrites, plus aucune étiquette en double.",
+      "Nettoyage des adjectifs de brochure dans les descriptions de lieux : on décrit ce qu'on voit plutôt que de le qualifier de spectaculaire.",
+      "Correction : l'accueil annonçait quatre pays balisés alors qu'il y en a dix. Le décompte se met désormais à jour tout seul.",
+    ],
+  },
+  {
+    version: "0.12.0",
+    date: "2026-08-07",
+    items: [
+      "Photos revues à la main pour Moscou, la Chine et la Sicile, via un nouvel outil de curation interne.",
+    ],
+  },
+  {
+    version: "0.11.1",
+    date: "2026-08-07",
+    items: [
+      "Correction : la photo d'Abidjan avait régressé vers un cadrage plus étroit. Sept autres photos de ville, mauvaises de longue date, ont été refaites (Florence, Marseille, Genève, Antalya, Konya, Sighnaghi, San-Pédro).",
+    ],
+  },
+  {
+    version: "0.11.0",
+    date: "2026-08-07",
+    items: [
+      "L'horloge de la journée devient un rail vertical fin calé au bord de l'écran : elle ne s'affiche que pendant le défilement et n'écrit que l'heure du bloc en cours.",
+      "Le composeur perd son étape récapitulative : l'aperçu de l'itinéraire s'affiche directement sous le choix du rythme, et les étapes du composeur sont enfin lisibles.",
+      "Les durées d'étape s'écrivent « 3 jours » plutôt que « Jours 1–3 ».",
+      "Correction : photos des gares de Chongqing, Hong Kong et Xi'an, qui montraient un arrêt de bus ou une salle d'attente au lieu de la gare.",
+    ],
+  },
+  {
     version: "0.10.0",
     date: "2026-08-06",
     items: [

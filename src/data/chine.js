@@ -40,7 +40,7 @@ const cities = [
                 "text": "Le port entre dans une nouvelle ère maritime qui façonne encore son architecture et ses circulations."
           },
           "local": {
-                "label": "Rituel local",
+                "label": "Le mercredi soir",
                 "title": "Happy Valley",
                 "text": "Les courses hippiques du mercredi soir font partie du paysage social hongkongais."
           },
@@ -264,7 +264,7 @@ const cities = [
     pois: [
       {"name":"Gare de Chongqing West","note":"Arrivée dans la ville verticale","coordinates":[29.502,106.435],"image":asset("chongqing-gare"),"eyebrow":"Arrivée · Jour 7","title":"Changer immédiatement de niveau","description":"Chongqing West est la première leçon de la ville : distances immenses, relief et circulation verticale. Le taxi est le meilleur sas vers le centre.","address":"168 Fengzhong Road, Shapingba District","timing":"45 min · taxi vers Yuzhong","tip":"Montrer l’adresse en chinois au chauffeur et vérifier le point de dépose sur la carte."},
       {"name":"Liziba","note":"Le métro traverse l’immeuble","coordinates":[29.5521,106.5332],"image":asset("chongqing-liziba"),"eyebrow":"Ligne 2 · Mouvement","title":"Traverser un immeuble en métro","description":"Prendre la ligne 2 avant de rejoindre la plateforme d’observation. Le trajet lui-même raconte mieux la ville que le célèbre point photo.","address":"Liziba Main Street, Yuzhong District","timing":"45 min · hors heure de pointe","tip":"Faire un aller-retour d’une station pour vivre la séquence depuis l’intérieur du train."},
-      {"name":"Hongyadong","note":"À la tombée du jour","coordinates":[29.5627,106.579],"image":asset("chongqing-hongyadong"),"eyebrow":"Yuzhong · Nuit","title":"La ville s’allume par strates","description":"Les terrasses de Hongyadong sont spectaculaires, mais la meilleure vue se trouve de l’autre côté de la rue et depuis le pont Qiansimen.","address":"88 Jiabin Road, Yuzhong District","timing":"1 h 30 · de 18 h 30 à 20 h","tip":"Arriver avant l’éclairage complet pour voir la ville changer progressivement."},
+      {"name":"Hongyadong","note":"À la tombée du jour","coordinates":[29.5627,106.579],"image":asset("chongqing-hongyadong"),"eyebrow":"Yuzhong · Nuit","title":"La ville s’allume par strates","description":"Les terrasses de Hongyadong s’éclairent d’un coup à la tombée du jour, mais la meilleure vue se trouve de l’autre côté de la rue et depuis le pont Qiansimen.","address":"88 Jiabin Road, Yuzhong District","timing":"1 h 30 · de 18 h 30 à 20 h","tip":"Arriver avant l’éclairage complet pour voir la ville changer progressivement."},
       {"name":"Jiefangbei","note":"Le cœur piéton","coordinates":[29.5571,106.577],"image":asset("chongqing-jiefangbei"),"eyebrow":"Centre · Fin de soirée","title":"Suivre la vapeur du hotpot","description":"Autour du monument de la Libération, les rues piétonnes mènent aux tables de hotpot et aux passages sur plusieurs niveaux.","address":"Minquan Road, Yuzhong District","timing":"2 h · après 20 h","tip":"Commander un bouillon partagé moitié épicé, moitié clair si c’est votre premier hotpot local."},
       {"name":"Chaotianmen","note":"La rencontre des deux fleuves","coordinates":[29.57,106.588],"image":asset("chongqing-chaotianmen"),"eyebrow":"Confluence · Matin","title":"Regarder les deux fleuves se rejoindre","description":"Au bout de la péninsule, le Yangtsé et le Jialing dessinent la géographie qui explique toute la ville.","address":"8 Jiesheng Street, Yuzhong District","timing":"1 h · tôt le matin","tip":"Monter ensuite vers le vieux quartier par les escaliers plutôt que par la route principale."},
     ],
@@ -277,9 +277,9 @@ const cities = [
                 "text": "Chongqing devient une municipalité autonome et accélère son développement le long du Yangtsé."
           },
           "local": {
-                "label": "Club de la ville",
-                "title": "Tonglianglong FC",
-                "text": "Un club dont le nom reprend la célèbre danse du dragon de Tongliang."
+                "label": "Le brouillard",
+                "title": "Une capitale dans les nuages",
+                "text": "Nichée dans une cuvette au confluent du Yangtsé et du Jialing, Chongqing reste enveloppée de brume une bonne partie de l’année — un brouillard qui servait aussi de bouclier naturel à la capitale de guerre chinoise pendant la Seconde Guerre mondiale."
           },
           "food": {
                 "label": "Dans la rue",
@@ -357,9 +357,9 @@ const cities = [
                 "text": "Sous le nom de Chang’an, la ville devient une capitale impériale et un départ de la Route de la Soie."
           },
           "local": {
-                "label": "Club de la ville",
-                "title": "Shaanxi Union",
-                "text": "Un football populaire porté par une communauté de supporters particulièrement expressive."
+                "label": "Aujourd’hui",
+                "title": "La Silicon Valley aérospatiale chinoise",
+                "text": "Berceau de l’industrie spatiale et des semi-conducteurs, Xi’an concentre aujourd’hui plus de centres de recherche que toute autre ville du pays après Pékin et Shanghai — un contraste total avec son image de capitale impériale figée dans le temps."
           },
           "food": {
                 "label": "Dans la rue",
@@ -438,9 +438,9 @@ const cities = [
                 "text": "L’ouverture du port international déclenche la métamorphose urbaine visible autour du Bund."
           },
           "local": {
-                "label": "Club de la ville",
-                "title": "Shanghai Shenhua",
-                "text": "L’un des grands noms du football chinois, profondément associé à l’identité locale."
+                "label": "Vitesse",
+                "title": "Le train le plus rapide du monde",
+                "text": "Reliant l’aéroport de Pudong au centre-ville en huit minutes, le Transrapid shanghaïen file à 431 km/h par lévitation magnétique — la ligne commerciale régulière la plus rapide de la planète."
           },
           "food": {
                 "label": "Petit-déjeuner",
@@ -517,7 +517,7 @@ const cities = [
                 "text": "La capitale du royaume de Wu fixe un plan de canaux dont la ville conserve encore la trace."
           },
           "local": {
-                "label": "Scène locale",
+                "label": "Né ici",
                 "title": "Opéra Kunqu",
                 "text": "Une forme théâtrale née dans la région, faite de gestes précis et de chant très codifié."
           },

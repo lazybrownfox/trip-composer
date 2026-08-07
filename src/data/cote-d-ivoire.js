@@ -192,7 +192,7 @@ const cities = [
         text: "Le village natal du président Houphouët-Boigny est proclamé capitale officielle de la Côte d’Ivoire, même si la plupart des institutions et ambassades restent aujourd’hui encore à Abidjan.",
       },
       local: {
-        label: "Urbanisme",
+        label: "Six à huit voies",
         title: "Des avenues surdimensionnées",
         text: "Larges de six à huit voies, éclairées et bordées de lampadaires jusque dans les quartiers les moins denses, elles ont été pensées pour une capitale bien plus peuplée que celle qui existe aujourd’hui.",
       },
@@ -483,7 +483,7 @@ const cities = [
         text: "L’inauguration du port en eau profonde, planifié dès l’indépendance pour désengorger Abidjan, fait naître une ville nouvelle là où ne se trouvait qu’un petit village de pêcheurs.",
       },
       local: {
-        label: "Économie",
+        label: "Le cacao",
         title: "La ceinture cacaoyère",
         text: "Toute la région autour de San-Pédro concentre une large part des plantations de cacao du pays, premier producteur mondial devant le Ghana et l’Indonésie.",
       },
@@ -580,7 +580,7 @@ const cities = [
         text: "L’administration coloniale française installe un poste dans cette région montagneuse peuplée par les Dan, réputés pour leurs masques rituels aujourd’hui exposés dans les plus grands musées du monde.",
       },
       local: {
-        label: "Tradition",
+        label: "Esprits protecteurs",
         title: "Les masques dan",
         text: "Sculptés pour incarner des esprits protecteurs ou des figures de danse rituelle, les masques dan de la région de Man comptent parmi les plus recherchés de l’art traditionnel ouest-africain.",
       },
