@@ -38,7 +38,14 @@ export default function DayClock({ pois, activeIndex = 0, onSelect, scrollRef, d
   if (!blocks.length) return null;
 
   const now = DAY_START + progress * (DAY_END - DAY_START);
-  const freeLabel = `${Math.round(freeHours)} h libres`;
+  // Le temps libre se compte en demi-journées partout dans le produit (cf.
+  // itinerary.js : « chaque jour vaut deux demi-journées »). Le rail couvre une
+  // journée, donc sa moitié vaut une demi-journée — on convertit plutôt que
+  // d'exposer une seconde unité que le lecteur ne peut pas rapprocher.
+  const freeSlots = Math.round(freeHours / ((DAY_END - DAY_START) / 2));
+  const freeLabel = freeSlots
+    ? `${freeSlots} demi-journée${freeSlots > 1 ? "s" : ""} libre${freeSlots > 1 ? "s" : ""}`
+    : "Journée pleine";
 
   return (
     <aside className={`day-clock${isScrolling ? " is-scrolling" : ""}`} aria-label="La journée">

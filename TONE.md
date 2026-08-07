@@ -144,9 +144,13 @@ composé par Roote.
 | Un lieu dans une ville | **lieu** | point d'intérêt, POI, attraction |
 | Le temps non planifié | **demi-journée libre** | temps libre, marge, respiration |
 
-Note d'unité : le composeur compte en **demi-journées**, le rail horaire compte
-en **heures** (« 6 h libres »). Les deux sont justes à leur échelle mais le
-lecteur ne peut pas les rapprocher. À trancher — pas encore tranché.
+Note d'unité : **tranché le 07/08 — on parle en demi-journées, partout.** Le
+rail horaire comptait en heures (« 6 h libres »), une seconde unité que le
+lecteur ne pouvait pas rapprocher des demi-journées du composeur. Il convertit
+désormais avec l'arithmétique déjà posée dans `itinerary.js` (« chaque jour vaut
+deux demi-journées ») : le rail couvre une journée, donc sa moitié vaut une
+demi-journée. Trois états — `Journée pleine`, `1 demi-journée libre`,
+`2 demi-journées libres`.
 
 ## Ce qui est hors périmètre
 

@@ -3,6 +3,13 @@
 // à chaque commit notable.
 const changelog = [
   {
+    version: "0.13.2",
+    date: "2026-08-07",
+    items: [
+      "Le temps libre se compte en demi-journées partout : le rail horaire, dernière surface à parler en heures, s'aligne sur le reste du produit.",
+    ],
+  },
+  {
     version: "0.13.1",
     date: "2026-08-07",
     items: [

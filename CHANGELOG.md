@@ -3,6 +3,15 @@
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/). Reflété dans
 l'app via `src/data/changelog.js` (lien discret en bas de l'accueil).
 
+## [0.13.2] - 2026-08-07
+
+### Modifié
+- Le temps libre se compte en demi-journées partout. Le rail horaire était la
+  dernière surface à parler en heures (« 6 h libres ») : il convertit désormais
+  avec l'arithmétique du reste du produit — une journée vaut deux demi-journées.
+  Trois états seulement : journée pleine, une demi-journée libre, deux
+  demi-journées libres.
+
 ## [0.13.1] - 2026-08-07
 
 ### Modifié
