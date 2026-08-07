@@ -278,7 +278,7 @@ const cities = [
       local: {
         label: "Rien ne dépasse",
         title: "Aucun immeuble moderne",
-        text: "Classée ville-musée, Souzdal interdit toute construction en hauteur depuis des décennies, préservant une silhouette de clochers et de toits de bois sans équivalent ailleurs dans le pays.",
+        text: "Classée ville-musée, Souzdal interdit toute construction en hauteur depuis des décennies, préservant une silhouette de clochers et de toits de bois.",
       },
       food: {
         label: "Spécialité locale",
@@ -664,7 +664,7 @@ const cities = [
         text: "Irkoutsk, porte d’entrée du lac, est fondée comme fort cosaque sur la route du commerce des fourrures vers la Chine, avant de devenir la grande ville marchande de Sibérie orientale au XIXe siècle.",
       },
       local: {
-        label: "Records naturels",
+        label: "1 600 mètres de fond",
         title: "Un cinquième de l’eau douce mondiale",
         text: "Avec plus de 1 600 mètres de profondeur, le Baïkal est à la fois le lac le plus profond et le plus ancien du monde, et abrite la seule espèce de phoque exclusivement d’eau douce, la nerpa.",
       },

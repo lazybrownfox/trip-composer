@@ -693,7 +693,7 @@ const suisse = {
         speech: { lang: "de-CH", label: "allemand (suisse)", hanzi: "Interlaken", syllables: "In·ter·la·ken" },
         history: {
           year: "1912",
-          text: "Le chemin de fer de la Jungfrau atteint son terminus après seize années de travaux creusés dans la roche de l'Eiger et du Mönch, un chantier resté l'un des plus audacieux jamais menés dans les Alpes.",
+          text: "Le chemin de fer de la Jungfrau atteint son terminus après seize années de travaux creusés dans la roche de l'Eiger et du Mönch.",
         },
         local: {
           label: "Entre deux lacs",

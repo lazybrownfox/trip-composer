@@ -3,6 +3,13 @@
 // à chaque commit notable.
 const changelog = [
   {
+    version: "0.13.3",
+    date: "2026-08-07",
+    items: [
+      "Douze superlatifs qui n'engageaient rien (« sans équivalent ailleurs dans le pays ») remplacés par ce qu'ils prétendaient dire. Ceux qui reposent sur un chiffre vérifiable sont gardés.",
+    ],
+  },
+  {
     version: "0.13.2",
     date: "2026-08-07",
     items: [

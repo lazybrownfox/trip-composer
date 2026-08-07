@@ -224,7 +224,7 @@ const cities = [
       "Marcher entre les colonnes de basalte de Reynisfjara, se faire tremper par les embruns de Skógafoss, dormir dans le seul vrai village de la côte sud.",
     tags: ["Reynisfjara", "Skógafoss", "Sable noir"],
     intro:
-      "Vík í Mýrdal est le village le plus au sud de l’Islande, planté entre l’océan et le glacier Mýrdalsjökull qui recouvre le volcan Katla, en sommeil mais surveillé de près. La côte alentour aligne les cascades et les plages de sable noir les plus photographiées du pays.",
+      "Vík í Mýrdal est le village le plus au sud de l’Islande, planté entre l’océan et le glacier Mýrdalsjökull qui recouvre le volcan Katla, en sommeil mais surveillé de près. La côte alentour aligne les cascades et les plages de sable noir.",
     ambience: ["Atmosphère", "L’embrun glacé qui remonte la falaise de Reynisfjara"],
     cuisine: ["À goûter", "Un skyr aux myrtilles sauvages cueillies sur la lande"],
     monument: ["À voir", "Les colonnes de basalte de Reynisfjara"],
@@ -638,7 +638,7 @@ const cities = [
           "Ce piton isolé au bord de la mer, dont le nom signifie « montagne de l’église », doit sa silhouette conique à sa position hors de la chaîne de collines voisine. Une petite cascade, Kirkjufellsfoss, se trouve juste en contrebas et sert de premier plan classique.",
         address: "Kirkjufell, Grundarfjörður",
         timing: "1 h",
-        tip: "Venir tôt le matin ou tard le soir en été : le site est devenu l’un des plus photographiés d’Islande, et le petit parking sature vite en journée.",
+        tip: "Venir tôt le matin ou tard le soir en été : le site attire beaucoup de monde, et le petit parking sature vite en journée.",
       },
       {
         name: "Snæfellsjökull",

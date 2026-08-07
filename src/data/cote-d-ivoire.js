@@ -357,7 +357,7 @@ const cities = [
         eyebrow: "La journée",
         title: "Profiter d’un vent constant sur une plage presque vide",
         description:
-          "Le vent régulier qui souffle sur cette bande de sable a fait d’Assinie l’un des spots de kitesurf les plus courus d’Afrique de l’Ouest, avec des écoles installées directement sur la plage, loin de la foule de Grand-Bassam plus au sud.",
+          "Le vent régulier qui souffle sur cette bande de sable a fait d’Assinie un rendez-vous de kitesurf, avec des écoles installées directement sur la plage, loin de la foule de Grand-Bassam plus au sud.",
         address: "Plage d’Assinie",
         timing: "Une demi-journée",
         tip: "Réserver une session en fin de matinée : le vent thermique se lève progressivement et devient le plus stable entre onze heures et quinze heures.",
@@ -418,7 +418,7 @@ const cities = [
       "Regarder les sacs de cacao s’empiler sur les quais du plus grand port cacaoyer du monde, puis filer vers les plages désertes de Grand-Béréby et la forêt primaire du parc de Taï.",
     tags: ["Port de cacao", "Grand-Béréby", "Parc national de Taï"],
     intro:
-      "San-Pédro n’existait pas avant 1970 : la ville a été créée de toutes pièces autour d’un port en eau profonde pour exporter le cacao de la région, devenant en quelques décennies le premier port cacaoyer du monde — juste à côté, les plages de Grand-Béréby et la forêt de Taï restent parmi les plus sauvages du pays.",
+      "San-Pédro n’existait pas avant 1970 : la ville a été créée de toutes pièces autour d’un port en eau profonde pour exporter le cacao de la région, devenant en quelques décennies le premier port cacaoyer du monde — juste à côté, les plages de Grand-Béréby et la forêt de Taï restent peu fréquentées.",
     ambience: ["Atmosphère", "L’odeur de cacao qui flotte au-dessus des quais du port"],
     cuisine: ["À goûter", "Un attiéké au poisson, dans une gargote du marché central"],
     monument: ["À voir", "Le port autonome et ses montagnes de sacs de cacao"],
@@ -577,12 +577,12 @@ const cities = [
       speech: { lang: "fr-FR", label: "français", hanzi: "Man", syllables: "Man" },
       history: {
         year: "1908",
-        text: "L’administration coloniale française installe un poste dans cette région montagneuse peuplée par les Dan, réputés pour leurs masques rituels aujourd’hui exposés dans les plus grands musées du monde.",
+        text: "L’administration coloniale française installe un poste dans cette région montagneuse peuplée par les Dan, réputés pour leurs masques rituels, aujourd’hui exposés bien au-delà de la région.",
       },
       local: {
         label: "Esprits protecteurs",
         title: "Les masques dan",
-        text: "Sculptés pour incarner des esprits protecteurs ou des figures de danse rituelle, les masques dan de la région de Man comptent parmi les plus recherchés de l’art traditionnel ouest-africain.",
+        text: "Sculptés pour incarner des esprits protecteurs ou des figures de danse rituelle, les masques dan de la région de Man sont recherchés par les collectionneurs d’art ouest-africain.",
       },
       food: {
         label: "Élevage local",

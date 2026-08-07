@@ -162,11 +162,14 @@ validés. **Ne pas y retoucher** dans le cadre d'une passe de ton.
 
 1. ~~**Les 30 labels `profile.local` dupliqués**~~ — fait le 07/08.
 2. **Le nettoyage des ~20 clichés** — une demi-heure.
-3. ~~**Le registre des descriptions**~~ — fait le 07/08 pour la Suisse et la
-   Russie, où le défaut était concentré. Reste à faire une passe sur les
-   **superlatifs vagues** : distinguer ceux qui s'appuient sur un chiffre
-   vérifiable (« pente record de 48 % » — à garder) de ceux qui n'engagent
-   rien (« sans équivalent ailleurs dans le pays » — à couper).
+3. ~~**Le registre des descriptions**~~ — fait le 07/08. Ouvertures : Suisse et
+   Russie, où le défaut était concentré. Superlatifs : 32 relevés, **20 gardés**
+   parce qu'ils reposent sur un fait vérifiable (le maglev de Shanghai, les
+   1 600 m du Baïkal, la pente de 48 % du Pilate, le plus ancien parlement
+   encore existant), **12 corrigés** parce qu'ils n'engageaient rien
+   (« sans équivalent ailleurs dans le pays », « parmi les plus
+   photographiées »). Un superlatif adossé à un chiffre est une information ;
+   sans chiffre, c'est de la brochure.
 4. ~~**Le lexique**~~ — fait le 07/08. Audit des 11 occurrences de termes
    bannis : 10 étaient des emplois génériques légitimes, une seule visait
    l'objet du produit (`Fin du parcours` → `Fin du voyage`).

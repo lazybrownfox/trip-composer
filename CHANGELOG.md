@@ -3,6 +3,15 @@
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/). Reflété dans
 l'app via `src/data/changelog.js` (lien discret en bas de l'accueil).
 
+## [0.13.3] - 2026-08-07
+
+### Modifié
+- Douze superlatifs qui n'engageaient rien (« sans équivalent ailleurs dans le
+  pays », « parmi les plus photographiées du pays ») remplacés par ce qu'ils
+  prétendaient dire. Les vingt autres reposent sur un fait vérifiable — le
+  maglev de Shanghai, les 1 600 mètres du Baïkal, la pente de 48 % du Pilate —
+  et sont gardés : adossé à un chiffre, un superlatif est une information.
+
 ## [0.13.2] - 2026-08-07
 
 ### Modifié

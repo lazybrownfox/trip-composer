@@ -247,7 +247,7 @@ const cities = [
         eyebrow: "Le matin",
         title: "Marcher entre balcons en fer forgé et façades coloniales",
         description:
-          "Reconstruit après deux incendies dévastateurs à la fin du XVIIIe siècle sous administration espagnole, le quartier a gardé une architecture plus ibérique que française malgré son nom. La cathédrale Saint-Louis, sur Jackson Square, reste l’un des repères les plus photographiés du pays.",
+          "Reconstruit après deux incendies dévastateurs à la fin du XVIIIe siècle sous administration espagnole, le quartier a gardé une architecture plus ibérique que française malgré son nom. La cathédrale Saint-Louis domine Jackson Square.",
         address: "French Quarter, New Orleans",
         timing: "2 h",
         tip: "Prendre un café et des beignets chez Café du Monde, ouvert vingt-quatre heures sur vingt-quatre depuis 1862, juste en face de Jackson Square.",
@@ -321,7 +321,7 @@ const cities = [
       "Marcher dans le plus ancien bâtiment public encore en usage du pays, remonter Canyon Road de galerie en galerie, terminer sur une assiette de chile rouge et vert « Christmas ».",
     tags: ["Architecture adobe", "Canyon Road", "Culture pueblo"],
     intro:
-      "Fondée en 1610 par les colons espagnols comme capitale du Nouveau-Mexique, Santa Fe est la plus ancienne capitale d’État des États-Unis — un statut qu’elle porte dans une architecture d’adobe protégée par un code urbain strict depuis 1957, et dans une scène artistique parmi les plus denses du pays.",
+      "Fondée en 1610 par les colons espagnols comme capitale du Nouveau-Mexique, Santa Fe est la plus ancienne capitale d’État des États-Unis — un statut qu’elle porte dans une architecture d’adobe protégée par un code urbain strict depuis 1957.",
     ambience: ["Atmosphère", "La lumière crue du désert d’altitude sur les façades d’adobe ocre"],
     cuisine: ["À goûter", "Un chile rouge et vert « Christmas », la spécialité locale par excellence"],
     monument: ["À voir", "Le Palace of the Governors, plus vieux bâtiment public du pays"],
@@ -415,7 +415,7 @@ const cities = [
     coordinates: [35.1983, -111.6513],
     gateway: false,
     description:
-      "Regarder le soleil se coucher sur le Grand Canyon depuis le rebord du South Rim, redescendre par les rochers rouges de Sedona, finir la soirée sous l’un des ciels les plus purs du pays.",
+      "Regarder le soleil se coucher sur le Grand Canyon depuis le rebord du South Rim, redescendre par les rochers rouges de Sedona, finir la soirée sous un ciel que la ville éclaire le moins possible.",
     tags: ["Grand Canyon", "Route 66", "Observatoire Lowell"],
     intro:
       "Perchée à plus de deux mille mètres d’altitude dans la plus grande forêt de pins ponderosa du monde, Flagstaff sert avant tout de camp de base : le Grand Canyon à un peu plus d’une heure au nord, les rochers rouges de Sedona à quarante-cinq minutes au sud, et un ciel nocturne assez sombre pour qu’on y ait découvert Pluton.",
