@@ -160,11 +160,6 @@ function allocateDays(cities, totalDays) {
   return allocation;
 }
 
-function dayLabel(startDay, count) {
-  if (count <= 1) return `Jour ${startDay}`;
-  return `Jours ${startDay}–${startDay + count - 1}`;
-}
-
 function durationLabel(count) {
   return count <= 1 ? "1 jour" : `${count} jours`;
 }
@@ -256,10 +251,9 @@ export function buildItinerary(destination, { days = 7, pace = "equilibre", focu
     const { anchors, freeSlots } = buildAnchors(city, count, outboundLink, !next);
     const stop = {
       ...city,
-      days: dayLabel(cursor, count),
+      days: durationLabel(count),
       dayCount: count,
       startDay: cursor,
-      duration: durationLabel(count),
       mode: inboundLink ? inboundLink.duration : "Arrivée",
       inboundLink,
       outboundLink,

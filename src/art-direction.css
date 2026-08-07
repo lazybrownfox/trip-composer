@@ -4,8 +4,6 @@
   --raya-ink: #181917;
   --raya-line: rgba(24, 25, 23, .16);
   --raya-shadow: 0 20px 65px rgba(24, 25, 23, .14);
-  /* Largeur de l'horloge de la journée : tout le chapitre se décale d'autant. */
-  --story-rail: 118px;
 }
 
 body,
@@ -2008,9 +2006,9 @@ button.say-city.is-speaking .say-roman {
 .planner-step {
   display: block;
   color: #85867f;
-  font-size: 6px;
+  font-size: 9px;
   font-weight: 700;
-  letter-spacing: .1em;
+  letter-spacing: .08em;
   text-transform: uppercase;
 }
 
@@ -2097,43 +2095,63 @@ button.say-city.is-speaking .say-roman {
   line-height: 1.5;
 }
 
-.planner-stepper-dots {
+.planner-destination-head {
   display: flex;
-  gap: 6px;
-  margin-top: 4px;
+  align-items: baseline;
+  justify-content: center;
+  gap: 9px;
 }
 
-.planner-stepper-dots button {
-  position: relative;
-  inline-size: 22px;
-  block-size: 16px;
-  padding: 0;
+.planner-destination-seal {
+  font-family: var(--font-display);
+  font-size: 19px;
+  color: var(--red);
+}
+
+.planner-destination-name {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(22px, 2.4vw, 27px);
+  font-weight: 300;
+  letter-spacing: -.02em;
+  text-align: center;
+}
+
+.planner-stepper {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 13px;
+}
+
+.planner-stepper button {
+  padding: 7px 13px;
   border: none;
-  background: none;
-  cursor: default;
-}
-
-.planner-stepper-dots button::before {
-  content: "";
-  position: absolute;
-  inset: 50% 0 auto 0;
-  transform: translateY(-50%);
-  block-size: 4px;
   border-radius: 999px;
-  background: var(--raya-line);
-  transition: background .18s ease;
+  background: none;
+  color: #9a9b94;
+  font-family: var(--font-ui);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  cursor: default;
+  transition: background .18s ease, color .18s ease;
 }
 
-.planner-stepper-dots button.done::before {
-  background: rgba(24, 25, 23, .4);
-}
-
-.planner-stepper-dots button.done {
+.planner-stepper button.done {
+  color: #6d6e69;
   cursor: pointer;
 }
 
-.planner-stepper-dots button.active::before {
-  background: var(--red);
+.planner-stepper button.done:hover {
+  color: var(--raya-ink);
+}
+
+.planner-stepper button.active {
+  background: var(--raya-ink);
+  color: var(--raya-paper);
 }
 
 .planner-field {
@@ -2196,6 +2214,7 @@ button.say-city.is-speaking .say-roman {
 .planner-field .planner-chips {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 5px;
   margin-top: 9px;
 }
@@ -2203,6 +2222,7 @@ button.say-city.is-speaking .say-roman {
 .planner-duration {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 14px;
   margin-top: 8px;
 }
@@ -2530,178 +2550,182 @@ button.say-city.is-speaking .say-roman {
   }
 }
 
-/* L'horloge de la journée — une colonne d'heures collée au bord gauche que le
-   défilé du chapitre remplit. En différence : encre sur le papier, blanc sur
-   la photo de couverture, sans jamais changer de règle. Compacte et centrée
-   verticalement, elle ne s'affiche que pendant le défilement (cf. .is-scrolling)
-   pour ne jamais s'imposer au lecteur immobile. */
+/* L'horloge de la journée — un simple trait fin calé au bord gauche, pas un
+   cadran : la journée en hauteur, un repère pour situer le défilement, pas
+   un objet à regarder. En différence : encre sur le papier, blanc sur la
+   photo de couverture, sans jamais changer de règle. Elle ne s'affiche que
+   pendant le défilement (cf. .is-scrolling), pour ne jamais s'imposer au
+   lecteur immobile. */
 .day-clock {
   position: fixed;
   z-index: 56;
   inset-block-start: 50%;
-  inset-inline-start: 0;
-  block-size: min(58vh, 420px);
-  transform: translateY(-50%);
-  inline-size: var(--story-rail);
-  display: grid;
-  grid-template-rows: 40px minmax(0, 1fr);
+  inset-inline-start: 26px;
+  inline-size: 172px;
+  block-size: min(56vh, 440px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
   color: #fff;
   mix-blend-mode: difference;
   pointer-events: none;
   opacity: 0;
-  transition: opacity .4s linear;
+  /* translateY(-50%) en dernier (donc appliqué en dehors) : le centrage se
+     calcule sur la boîte non déplacée, le slide ne le fait jamais dériver. */
+  transform: translateY(-50%) translateX(-10px);
+  transition: opacity .08s ease-in, transform .08s ease-in;
 }
 
-.day-clock.is-scrolling { opacity: 1; }
+.day-clock.is-scrolling {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+  transition: opacity .4s cubic-bezier(.34, 1.56, .64, 1), transform .4s cubic-bezier(.34, 1.56, .64, 1);
+}
+
 .day-clock:not(.is-scrolling) .day-clock-block { pointer-events: none; }
 
-.day-clock-head {
+.day-clock-caption {
+  margin: 0;
   display: flex;
   flex-direction: column;
-  justify-content: center;
   gap: 3px;
-  padding-inline: 16px 12px;
-  padding-block-end: 10px;
-  text-align: left;
 }
 
-.day-clock-head span,
-.day-clock-head small {
-  font-size: 7px;
+.day-clock-caption span {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: -.01em;
+}
+
+.day-clock-caption small {
+  font-size: 8px;
   font-weight: 700;
-  letter-spacing: .09em;
-  line-height: 1.3;
+  letter-spacing: .1em;
   text-transform: uppercase;
+  opacity: .5;
 }
-
-.day-clock-head small { opacity: .52; }
 
 .day-clock-rail {
   position: relative;
-  margin-inline: 16px 12px;
+  flex: 1;
+  min-block-size: 0;
 }
 
-/* Plus de trait continu ni de remplissage : de petites barres suffisent à
-   symboliser le temps qui passe, une par heure. */
+.day-clock-track {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 0;
+  inline-size: 1px;
+  background: rgba(255, 255, 255, .22);
+}
+
 .day-clock-tick {
   position: absolute;
-  inset-inline-start: 0;
-  inline-size: 5px;
-  block-size: 1.5px;
-  background: rgba(255, 255, 255, .38);
-}
-
-.day-clock-tick.is-major { inline-size: 10px; block-size: 2px; background: rgba(255, 255, 255, .62); }
-
-.day-clock-now {
-  position: absolute;
-  inset-inline: 0 0;
-  display: flex;
-  justify-content: flex-start;
-  transform: translateY(-50%);
-}
-
-.day-clock-now span {
-  padding-inline-start: 7px;
-  font-size: 7px;
-  font-weight: 700;
-  letter-spacing: .06em;
-  font-variant-numeric: tabular-nums;
-}
-
-.day-clock-now::after {
-  content: "";
-  inline-size: 7px;
-  block-size: 7px;
-  margin-block-start: 1px;
-  margin-inline-start: -3px;
-  border-radius: 50%;
-  background: #fff;
-}
-
-.day-clock-gap {
-  position: absolute;
-  inset-inline-start: 0;
-  inline-size: 30px;
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
-  border-inline-start: 1px dotted rgba(255, 255, 255, .42);
-}
-
-.day-clock-gap span {
-  padding-inline-start: 6px;
-  font-size: 6px;
-  font-weight: 700;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-  opacity: .45;
+  inset-inline-start: -5px;
+  inline-size: 3px;
+  block-size: 1px;
+  background: rgba(255, 255, 255, .4);
 }
 
 .day-clock-block {
   position: absolute;
-  inset-inline: 0 0;
-  display: grid;
-  align-content: start;
-  gap: 2px;
-  padding: 0 0 0 11px;
-  border: 0;
+  inset-inline-start: -3px;
+  inline-size: 7px;
+  border: none;
   background: none;
-  color: inherit;
-  text-align: left;
-  overflow: hidden;
-  /* Toujours lisible, quel que soit le point de la journée sur lequel on se
-     trouve : seuls trois états simples (à venir / passé / actif), plus de
-     fondu continu selon la distance qui rendait tout illisible sans scroller. */
-  opacity: .68;
-  transform: scale(1);
-  transform-origin: left center;
+  padding: 0;
   cursor: pointer;
   pointer-events: auto;
-  transition: opacity .35s ease, transform .35s ease;
 }
 
-.day-clock-time {
-  font-size: 7px;
-  font-weight: 700;
-  letter-spacing: .06em;
-  font-variant-numeric: tabular-nums;
-  opacity: .6;
+.day-clock-block::before {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 3px;
+  inline-size: 2px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, .42);
+  transition: background .35s ease, inline-size .35s ease, inset-inline-start .35s ease;
 }
 
-.day-clock-label {
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 3;
-  overflow: hidden;
-  font-size: 7.5px;
+.day-clock-block.is-passed::before { background: rgba(255, 255, 255, .2); }
+
+/* L'activité en cours se détache par l'épaisseur du trait, pas seulement par
+   la couleur — on la repère au premier coup d'œil, même en différence. */
+.day-clock-block.is-active::before {
+  inset-inline-start: 2.5px;
+  inline-size: 3px;
+  background: #fff;
+}
+
+.day-clock-block:hover::before { background: #fff; }
+
+.day-clock-block-copy {
+  position: absolute;
+  inset-inline-start: 16px;
+  inset-block-start: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.day-clock-block-copy em {
+  font-style: normal;
+  font-size: 9px;
   font-weight: 700;
   letter-spacing: .04em;
-  line-height: 1.32;
-  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+  opacity: .7;
 }
 
-.day-clock-block.is-tight .day-clock-label { -webkit-line-clamp: 1; }
-.day-clock-block.is-passed { opacity: .42; }
-/* L'information la plus proche de l'heure indiquée se détache par l'échelle,
-   pas seulement par l'opacité — on la repère au premier coup d'œil. Échelle
-   strictement horizontale : les blocs sont positionnés en absolu, bord à bord
-   sans espace entre eux (durées réelles, parfois très courtes) ; le moindre
-   grandissement vertical déborde de la propre boîte du bloc et se superpose
-   au texte du voisin immédiat, que son overflow hidden ne peut pas filtrer
-   puisqu'il ne s'applique qu'à son propre contenu, pas à celui d'un autre
-   élément qui grandit par-dessus lui. */
-.day-clock-block.is-active { opacity: 1; transform: scale(1.18, 1); }
-.day-clock-block.is-active .day-clock-time { opacity: 1; }
-.day-clock-block:hover { opacity: 1; }
+.day-clock-block-copy b {
+  display: inline-block;
+  max-inline-size: 128px;
+  overflow: hidden;
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 400;
+  text-overflow: ellipsis;
+}
+
+.day-clock-now {
+  position: absolute;
+  inset-inline-start: -3px;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.day-clock-now::before {
+  content: "";
+  inline-size: 7px;
+  block-size: 7px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, .18);
+}
+
+.day-clock-now i {
+  font-style: normal;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .03em;
+  font-variant-numeric: tabular-nums;
+}
 
 @media (max-width: 1100px) {
-  :root { --story-rail: 0px; }
   .day-clock { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .day-clock-block { transition: none; }
+  .day-clock-block::before { transition: none; }
 }
 
 .computing-screen {

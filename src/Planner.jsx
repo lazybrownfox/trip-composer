@@ -19,11 +19,10 @@ const stepLabels = {
   cadrage: "Le cadrage",
   duree: "La durée",
   rythme: "Le rythme",
-  recap: "Le départ",
 };
 
 function fieldStepsFor(hasRegions) {
-  return hasRegions ? ["cadrage", "duree", "rythme", "recap"] : ["duree", "rythme", "recap"];
+  return hasRegions ? ["cadrage", "duree", "rythme"] : ["duree", "rythme"];
 }
 
 function pickRandom(list) {
@@ -83,7 +82,6 @@ export default function Planner({ onCompose }) {
   };
 
   const focusName = focus ? regions.find((region) => region.id === focus)?.name : null;
-  const stepNumber = (index) => String(index + 2).padStart(2, "0");
 
   return (
     <main className="planner" id="top">
@@ -137,7 +135,14 @@ export default function Planner({ onCompose }) {
           </>
         ) : (
           <>
-            <nav className="planner-stepper-dots" aria-label="Étapes du composeur">
+            <div className="planner-destination-head">
+              <span className="planner-destination-seal" aria-hidden="true">
+                {destination.seal}
+              </span>
+              <p className="planner-destination-name">{destination.country}</p>
+            </div>
+
+            <nav className="planner-stepper" aria-label="Étapes du composeur">
               {fieldSteps.map((key, index) => (
                 <button
                   key={key}
@@ -147,16 +152,16 @@ export default function Planner({ onCompose }) {
                     .join(" ")}
                   disabled={index > step}
                   aria-current={index === step ? "step" : undefined}
-                  aria-label={stepLabels[key]}
                   onClick={() => index <= step && setStep(index)}
-                />
+                >
+                  {stepLabels[key]}
+                </button>
               ))}
             </nav>
 
             <div className="planner-step-body" key={current}>
               {current === "cadrage" ? (
                 <div className="planner-field">
-                  <span className="planner-step">{stepNumber(fieldSteps.indexOf("cadrage"))} · Le cadrage</span>
                   <div className="planner-chips" role="group" aria-label="Région">
                     <button
                       type="button"
@@ -181,7 +186,6 @@ export default function Planner({ onCompose }) {
 
               {current === "duree" ? (
                 <div className="planner-field">
-                  <span className="planner-step">{stepNumber(fieldSteps.indexOf("duree"))} · La durée</span>
                   <div className="planner-duration">
                     <button
                       type="button"
@@ -219,7 +223,6 @@ export default function Planner({ onCompose }) {
 
               {current === "rythme" ? (
                 <div className="planner-field">
-                  <span className="planner-step">{stepNumber(fieldSteps.indexOf("rythme"))} · Le rythme</span>
                   <div className="planner-chips" role="group" aria-label="Rythme du voyage">
                     {paces.map((item) => (
                       <button
@@ -233,12 +236,7 @@ export default function Planner({ onCompose }) {
                       </button>
                     ))}
                   </div>
-                </div>
-              ) : null}
 
-              {current === "recap" ? (
-                <div className="planner-field">
-                  <span className="planner-step">{stepNumber(fieldSteps.indexOf("recap"))} · Le départ</span>
                   {preview ? (
                     <div className="planner-preview" aria-live="polite">
                       <p className="planner-preview-line">
@@ -269,7 +267,7 @@ export default function Planner({ onCompose }) {
               <button type="button" className="planner-nav-back" onClick={goBack}>
                 <ArrowLeft size={13} /> {step === 0 ? "Changer de pays" : "Précédent"}
               </button>
-              {current === "recap" ? (
+              {current === "rythme" ? (
                 <button
                   type="button"
                   className="planner-submit"

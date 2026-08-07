@@ -10,11 +10,11 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/chine/chongqing-gare.jpg": {
-    "author": "Daredemodaisuki 114514",
+    "author": "Shichen",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Waiting_Hall_of_Chongqing_West_Railway_Station.jpg",
-    "file": "File:Waiting Hall of Chongqing West Railway Station.jpg",
-    "subject": "Chongqing West",
+    "source": "https://commons.wikimedia.org/wiki/File:Chongqingxi_station.jpg",
+    "file": "File:Chongqingxi station.jpg",
+    "subject": "Chongqing",
     "kind": "place"
   },
   "/images/generated/chine/chongqing-hero.jpg": {
@@ -218,10 +218,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/chine/hong-kong-gare.jpg": {
-    "author": "LN9267",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_West_Kowloon_Station_Boarding_and_Alighting_Area_NWFB_H2_H2C_and_H2S_bus_stop_31-12-2022.jpg",
-    "file": "File:Hong Kong West Kowloon Station Boarding and Alighting Area NWFB H2 H2C and H2S bus stop 31-12-2022.jpg",
+    "author": "Baycrest",
+    "license": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_West_Kowloon_Station_south_facade.jpg",
+    "file": "File:Hong Kong West Kowloon Station south facade.jpg",
     "subject": "West",
     "kind": "place"
   },
@@ -322,10 +322,10 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/chine/xian-gare.jpg": {
-    "author": "Jucember",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Xi%27an_North_Railway_Station.jpg",
-    "file": "File:Xi'an North Railway Station.jpg",
+    "author": "A Chinese user",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Xi%27an_North_Railway_Station_(South).jpg",
+    "file": "File:Xi'an North Railway Station (South).jpg",
     "subject": "North",
     "kind": "place"
   },
