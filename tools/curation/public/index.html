@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Curation — trip-composer</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <aside id="sidebar">
+        <h1>Curation</h1>
+        <div id="countryList"></div>
+      </aside>
+
+      <main>
+        <header id="toolbar">
+          <div id="breadcrumb"></div>
+          <div class="filters">
+            <div class="pill-group" id="statusFilter"></div>
+            <div class="pill-group" id="kindFilter"></div>
+            <button id="focusModeBtn" class="btn accent">🎯 Mode focus</button>
+          </div>
+        </header>
+
+        <section id="dropzone">
+          <p>
+            <strong>Upload en lot</strong> — dépose ici des fichiers nommés exactement comme le slug
+            (ex. <code>paris-hero.jpg</code>, <code>food-paris-jambon-beurre.jpg</code>). Ils sont matchés
+            automatiquement, optimisés et remplacent la photo correspondante.
+          </p>
+          <div id="dropLog"></div>
+        </section>
+
+        <section id="grid"></section>
+      </main>
+    </div>
+
+    <div id="modal" class="hidden">
+      <div class="modal-card">
+        <header>
+          <h2 id="modalTitle"></h2>
+          <button id="modalClose">✕</button>
+        </header>
+        <div class="pill-group" id="sourceTabs"></div>
+        <form id="searchForm">
+          <input id="searchInput" type="text" autocomplete="off" />
+          <button type="submit">Rechercher</button>
+          <a id="googleImagesLink" href="#" target="_blank" rel="noopener" class="btn">Google Images ↗</a>
+        </form>
+        <div id="modalResults"></div>
+        <form id="urlForm">
+          <input id="urlInput" type="url" placeholder="…ou coller l'URL d'une image (https://…)" autocomplete="off" />
+          <button type="submit">Utiliser cette URL</button>
+        </form>
+      </div>
+    </div>
+
+    <div id="focusView" class="hidden">
+      <header id="focusHeader">
+        <button id="focusClose">✕ Fermer</button>
+        <div id="focusProgress"></div>
+      </header>
+      <div id="focusStage">
+        <button id="focusPrev" class="focus-nav">‹</button>
+        <div id="focusCard">
+          <div id="focusPhoto"></div>
+          <div id="focusInfo">
+            <div id="focusKind"></div>
+            <div id="focusTitle"></div>
+            <div id="focusSubtitle"></div>
+            <p id="focusText"></p>
+            <p id="focusTip"></p>
+          </div>
+        </div>
+        <button id="focusNext" class="focus-nav">›</button>
+      </div>
+      <div id="focusActions">
+        <button class="focus-btn reject" data-action="reject">🗑 Rejeter <kbd>N</kbd></button>
+        <button class="focus-btn" data-action="alternates">🔍 Alternatives <kbd>A</kbd></button>
+        <label class="focus-btn">📤 Remplacer <kbd>U</kbd><input type="file" accept="image/*" data-action="upload" /></label>
+        <button class="focus-btn confirm" data-action="confirm">✅ Confirmer <kbd>Y</kbd></button>
+      </div>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

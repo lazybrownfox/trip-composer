@@ -1,4 +1,4 @@
-// Généré par scripts/fetch-photos.mjs — visuels Wikimedia Commons.
+// Généré par scripts/fetch-photos.mjs et tools/curation — visuels Wikimedia Commons ou photos perso.
 // Chaque entrée porte l'auteur, la licence et la page source de l'image.
 const photoCredits = {
   "/images/generated/chine/chongqing-chaotianmen.jpg": {
@@ -10,12 +10,11 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/chine/chongqing-gare.jpg": {
-    "author": "Shichen",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Chongqingxi_station.jpg",
-    "file": "File:Chongqingxi station.jpg",
-    "subject": "Chongqing",
-    "kind": "place"
+    "author": "Photo personnelle",
+    "license": "usage perso",
+    "source": null,
+    "file": "472309f790529822720e92f550806ccb0a46f21f7ef8_url.webp",
+    "kind": "poi"
   },
   "/images/generated/chine/chongqing-hero.jpg": {
     "author": "Maple Doctor",
@@ -42,12 +41,11 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/chine/chongqing-liziba.jpg": {
-    "author": "N509FZ",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Liziba_Station_with_02031_(20191224152311).jpg",
-    "file": "File:Liziba Station with 02031 (20191224152311).jpg",
-    "subject": "Liziba",
-    "kind": "place"
+    "author": "sam Zheng",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/chongqing-monorail-passing-through-urban-buildings-29775115/",
+    "file": "A monorail train travels through a building in Chongqing, China, showcasing urban transportation.",
+    "kind": "poi"
   },
   "/images/generated/chine/food-chongqing-hotpot.jpg": {
     "author": "eazytraveler",
@@ -98,11 +96,10 @@ const photoCredits = {
     "kind": "food"
   },
   "/images/generated/chine/food-hong-kong-eggtart.jpg": {
-    "author": "SWanSTaktrate",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:HK_food_Macau_Portuguese_Egg_Tarts_Oct-2012.jpg",
-    "file": "File:HK food Macau Portuguese Egg Tarts Oct-2012.jpg",
-    "subject": "Egg Tart",
+    "author": "Import URL",
+    "license": "à vérifier",
+    "source": "https://princessinthekitchen.wordpress.com/wp-content/uploads/2012/07/dsc_1140.jpg",
+    "file": null,
     "kind": "food"
   },
   "/images/generated/chine/food-hong-kong-fishballs.jpg": {
@@ -130,11 +127,10 @@ const photoCredits = {
     "kind": "food"
   },
   "/images/generated/chine/food-shenzhen-street.jpg": {
-    "author": "Breandy Makallonz",
-    "license": "CC0",
-    "source": "https://commons.wikimedia.org/wiki/File:SZ_Shenzhen_Luohu_Dongmen_night_market_Dongmen_Food_Gourmet_Palace_March_2025_R12S_10.jpg",
-    "file": "File:SZ Shenzhen Luohu Dongmen night market Dongmen Food Gourmet Palace March 2025 R12S 10.jpg",
-    "subject": "Dongmen",
+    "author": "Photo personnelle",
+    "license": "usage perso",
+    "source": null,
+    "file": "474073418_18392103103100350_2251156749425105942_n.jpg",
     "kind": "food"
   },
   "/images/generated/chine/food-suzhou-noodles.jpg": {
@@ -202,12 +198,11 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/chine/guilin-xingping.jpg": {
-    "author": "Carlos Adampol Galindo from DF, México",
-    "license": "CC BY-SA 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Xingping_Guilin_(17406350981).jpg",
-    "file": "File:Xingping Guilin (17406350981).jpg",
-    "subject": "Xingping",
-    "kind": "place"
+    "author": "Willian Justen de Vasconcellos",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/aerial-view-of-karst-mountains-in-guilin-china-36535023/",
+    "file": "Discover the breathtaking aerial view of karst mountains and lush countryside in Guilin, Guangxi, China.",
+    "kind": "poi"
   },
   "/images/generated/chine/guilin-yangshuo.jpg": {
     "author": "Chensiyuan",
@@ -2079,6 +2074,20 @@ const photoCredits = {
     "subject": "tatar",
     "kind": "food"
   },
+  "/images/generated/russie/food-moscou-blinis.jpg": {
+    "author": "Ewan Munro",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Caviar,_Bob_Bob_Ricard,_Soho,_London.jpg",
+    "file": "File:Caviar, Bob Bob Ricard, Soho, London.jpg",
+    "kind": "food"
+  },
+  "/images/generated/russie/food-moscou-borsch.jpg": {
+    "author": "Juerg Vollmer from Zürich, Schweiz",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Borscht_with_bread.jpg",
+    "file": "File:Borscht with bread.jpg",
+    "kind": "food"
+  },
   "/images/generated/russie/food-moscou-kvas.jpg": {
     "author": "Mr.Icon (Mricon)",
     "license": "CC BY-SA 3.0",
@@ -2184,28 +2193,25 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/russie/moscou-kremlin.jpg": {
-    "author": "© Pierre André",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Moscou_Kremlin_le_palais_%C3%A0_facettes.JPG",
-    "file": "File:Moscou Kremlin le palais à facettes.JPG",
-    "subject": "Kremlin",
-    "kind": "place"
+    "author": "Ludvig14",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Moscow_Grand_Kremlin_Palace3.jpg",
+    "file": "File:Moscow Grand Kremlin Palace3.jpg",
+    "kind": "poi"
   },
   "/images/generated/russie/moscou-metro.jpg": {
     "author": "A.Savin",
     "license": "FAL",
-    "source": "https://commons.wikimedia.org/wiki/File:Moscow_Metro_Volokolamskaya_asv2018-09.jpg",
-    "file": "File:Moscow Metro Volokolamskaya asv2018-09.jpg",
-    "subject": "Métro",
-    "kind": "place"
+    "source": "https://commons.wikimedia.org/wiki/File:MosMetro_KomsomolskayaKL_img2_asv2018-01.jpg",
+    "file": "File:MosMetro KomsomolskayaKL img2 asv2018-01.jpg",
+    "kind": "poi"
   },
   "/images/generated/russie/moscou-place-rouge.jpg": {
-    "author": "Gzen92",
+    "author": "EstelleGmz",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:March%C3%A9_de_No%C3%ABl_de_la_place_Rouge_et_cath%C3%A9drale_Saint-Basile-le-Bienheureux.jpg",
-    "file": "File:Marché de Noël de la place Rouge et cathédrale Saint-Basile-le-Bienheureux.jpg",
-    "subject": "Place",
-    "kind": "place"
+    "source": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Basile-le-Bienheureux.jpg",
+    "file": "File:Cathédrale Basile-le-Bienheureux.jpg",
+    "kind": "poi"
   },
   "/images/generated/russie/saint-petersbourg-canaux.jpg": {
     "author": "Cbyd",

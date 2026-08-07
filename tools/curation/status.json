@@ -1,0 +1,66 @@
+{
+  "/images/generated/italie/syracuse-hero.jpg": {
+    "status": "confirmed",
+    "updatedAt": "2026-08-07T07:58:42.413Z"
+  },
+  "/images/generated/russie/moscou-place-rouge.jpg": {
+    "status": "replaced",
+    "origin": "commons",
+    "file": "File:Cathédrale Basile-le-Bienheureux.jpg",
+    "updatedAt": "2026-08-07T08:00:50.511Z"
+  },
+  "/images/generated/russie/moscou-metro.jpg": {
+    "status": "replaced",
+    "origin": "commons",
+    "file": "File:MosMetro KomsomolskayaKL img2 asv2018-01.jpg",
+    "updatedAt": "2026-08-07T08:01:12.121Z"
+  },
+  "/images/generated/russie/moscou-kremlin.jpg": {
+    "status": "replaced",
+    "origin": "commons",
+    "file": "File:Moscow Grand Kremlin Palace3.jpg",
+    "updatedAt": "2026-08-07T08:01:44.689Z"
+  },
+  "/images/generated/russie/food-moscou-blinis.jpg": {
+    "status": "replaced",
+    "origin": "commons",
+    "file": "File:Caviar, Bob Bob Ricard, Soho, London.jpg",
+    "updatedAt": "2026-08-07T08:02:23.679Z"
+  },
+  "/images/generated/russie/food-moscou-borsch.jpg": {
+    "status": "replaced",
+    "origin": "commons",
+    "file": "File:Borscht with bread.jpg",
+    "updatedAt": "2026-08-07T08:02:41.499Z"
+  },
+  "/images/generated/chine/food-hong-kong-eggtart.jpg": {
+    "status": "confirmed",
+    "origin": "url",
+    "file": "https://princessinthekitchen.wordpress.com/wp-content/uploads/2012/07/dsc_1140.jpg",
+    "updatedAt": "2026-08-07T08:24:26.506Z"
+  },
+  "/images/generated/chine/food-shenzhen-street.jpg": {
+    "status": "confirmed",
+    "origin": "upload",
+    "file": "474073418_18392103103100350_2251156749425105942_n.jpg",
+    "updatedAt": "2026-08-07T08:29:41.646Z"
+  },
+  "/images/generated/chine/guilin-xingping.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Discover the breathtaking aerial view of karst mountains and lush countryside in Guilin, Guangxi, China.",
+    "updatedAt": "2026-08-07T08:30:31.331Z"
+  },
+  "/images/generated/chine/chongqing-gare.jpg": {
+    "status": "confirmed",
+    "origin": "upload",
+    "file": "472309f790529822720e92f550806ccb0a46f21f7ef8_url.webp",
+    "updatedAt": "2026-08-07T08:45:59.750Z"
+  },
+  "/images/generated/chine/chongqing-liziba.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "A monorail train travels through a building in Chongqing, China, showcasing urban transportation.",
+    "updatedAt": "2026-08-07T08:40:10.994Z"
+  }
+}
