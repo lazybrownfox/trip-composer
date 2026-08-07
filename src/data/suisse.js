@@ -182,7 +182,7 @@ const suisse = {
           eyebrow: "La mi-journée",
           title: "Monter à la cathédrale où Calvin a prêché la Réforme",
           description:
-            "Construite à partir de 1160 sur les fondations de plusieurs sanctuaires plus anciens, la cathédrale Saint-Pierre a accueilli dès 1536 les prêches de Jean Calvin, qui fit de Genève l'un des foyers de la Réforme protestante en Europe.",
+            "Jean Calvin y prêche à partir de 1536, et fait de Genève l'un des foyers de la Réforme protestante en Europe. L'édifice est bien plus ancien : commencé en 1160, sur les fondations de plusieurs sanctuaires antérieurs.",
           address: "Cour Saint-Pierre, Genève",
           timing: "1 h",
           tip: "Monter dans les tours nord et sud, reliées par une passerelle : la vue sur les toits de la vieille ville et le Salève en arrière-plan récompense les 157 marches.",
@@ -195,7 +195,7 @@ const suisse = {
           eyebrow: "L'après-midi",
           title: "Marcher jusqu'au siège européen des Nations unies",
           description:
-            "Construit à partir de 1929 pour abriter la Société des Nations, ancêtre de l'ONU, le Palais des Nations reste aujourd'hui le deuxième plus grand centre de conférences internationales au monde après le siège new-yorkais.",
+            "Le Palais des Nations reste le deuxième plus grand centre de conférences internationales au monde, après le siège new-yorkais. Il a été bâti à partir de 1929 pour abriter la Société des Nations, ancêtre de l'ONU.",
           address: "Avenue de la Paix 14, Genève",
           timing: "1 h 30 · visite guidée",
           tip: "Réserver la visite guidée à l'avance : c'est le seul moyen d'accéder à la salle des Droits de l'Homme et à son plafond suspendu signé Miquel Barceló.",
@@ -316,7 +316,7 @@ const suisse = {
           eyebrow: "L'après-midi",
           title: "Marcher entre les terrasses de vigne classées à l'UNESCO",
           description:
-            "Façonnées par les moines cisterciens et bénédictins dès le XIe siècle, ces terrasses de vigne en gradins face au lac Léman s'étendent sur près de 30 kilomètres jusqu'à Montreux.",
+            "Trente kilomètres de terrasses de vigne en gradins face au lac Léman, jusqu'à Montreux. Ce sont les moines cisterciens et bénédictins qui les ont taillées, dès le XIe siècle.",
           address: "Sentier viticole de Lavaux, entre Lutry et Chexbres",
           timing: "Une demi-journée · randonnée",
           tip: "Marcher au coucher du soleil plutôt qu'en pleine journée : la pierre des terrasses restitue la chaleur emmagasinée et la lumière rasante passe à travers les rangs.",
@@ -411,7 +411,7 @@ const suisse = {
           eyebrow: "Le matin",
           title: "Marcher six kilomètres sous les arcades sans un parapluie",
           description:
-            "Reconstruite en grès local après l'incendie de 1405, la vieille ville aligne des kilomètres d'arcades (les Lauben) qui abritent boutiques et caves voûtées, un urbanisme si cohérent qu'il a valu à Berne son classement à l'UNESCO dès 1983.",
+            "Des kilomètres d'arcades en enfilade — les Lauben — abritent boutiques et caves voûtées. Tout a été rebâti en grès local après l'incendie de 1405, avec une cohérence d'ensemble qui a valu à Berne son classement à l'UNESCO dès 1983.",
           address: "Kramgasse, Berne",
           timing: "1 h 30",
           tip: "Chercher les caves voûtées sous certaines arcades, aujourd'hui reconverties en boutiques : elles servaient autrefois d'entrepôts marchands.",
@@ -532,7 +532,7 @@ const suisse = {
           eyebrow: "Le matin",
           title: "Traverser le plus vieux pont couvert de bois d'Europe",
           description:
-            "Construit en 1333 pour relier les deux rives fortifiées de la ville, ce pont de bois couvert conservait avant l'incendie de 1993 une centaine de panneaux peints au XVIIe siècle racontant l'histoire de Lucerne ; une partie a pu être restaurée.",
+            "Sous la charpente, une centaine de panneaux peints au XVIIe siècle racontaient l'histoire de Lucerne. L'incendie de 1993 les a emportés ; une partie a pu être restaurée. Le pont, lui, relie les deux rives depuis 1333.",
           address: "Kapellbrücke, Lucerne",
           timing: "45 min",
           tip: "Regarder les triangles peints sous la charpente plutôt que de simplement traverser : chacun raconte un épisode différent de l'histoire locale ou religieuse.",
@@ -558,7 +558,7 @@ const suisse = {
           eyebrow: "L'après-midi",
           title: "Grimper sur le chemin de fer à crémaillère le plus raide du monde",
           description:
-            "Ouvert en 1889, ce train affronte une pente record de 48 % pour rejoindre le sommet du Pilate, montagne que la légende locale disait autrefois habitée par le dragon Pilatus et hantée par l'esprit de Ponce Pilate.",
+            "Quarante-huit pour cent de pente : le train s'accroche à la montagne plus qu'il ne la gravit. Il monte depuis 1889 vers un sommet que la légende locale disait habité par le dragon Pilatus et hanté par l'esprit de Ponce Pilate.",
           address: "Gare de Alpnachstad, près de Lucerne",
           timing: "Une demi-journée · avec le trajet en bateau",
           tip: "Monter par le train à crémaillère depuis Alpnachstad et redescendre par le téléphérique côté Kriens : le circuit combiné évite de refaire le même trajet deux fois.",
@@ -774,7 +774,7 @@ const suisse = {
           eyebrow: "Le matin",
           title: "Prendre le plus vieux train à crémaillère électrique d'Europe",
           description:
-            "Ouvert en 1898, ce train à crémaillère grimpe à 3 089 mètres d'altitude sans jamais quitter la voie ferrée, offrant une vue frontale sur le Cervin et sur vingt-neuf sommets de plus de 4 000 mètres.",
+            "Le Cervin de face, et vingt-neuf sommets de plus de 4 000 mètres autour. Le train à crémaillère monte à 3 089 mètres sans jamais quitter la voie ferrée, et le fait depuis 1898.",
           address: "Gare de Gornergrat Bahn, Zermatt",
           timing: "Une demi-journée · avec le trajet",
           tip: "Prendre le premier train du matin : le Cervin reste rarement dégagé de nuages passé 10 ou 11 heures en haute saison.",
@@ -895,7 +895,7 @@ const suisse = {
           eyebrow: "Le matin",
           title: "Voir la plus vieille piste de bobsleigh naturelle du monde",
           description:
-            "Construite en 1904 et rebâtie chaque hiver à la main dans la glace et la neige plutôt qu'en circuit artificiel réfrigéré, cette piste a accueilli les épreuves de bob des Jeux olympiques d'hiver de 1928 et 1948, les deux fois organisés à Saint-Moritz.",
+            "Chaque hiver, la piste est rebâtie à la main dans la glace et la neige, sans circuit réfrigéré. Elle existe depuis 1904 et a accueilli les épreuves de bob des Jeux olympiques d'hiver de 1928 et 1948, les deux fois organisés à Saint-Moritz.",
           address: "Olympia Bobrun St. Moritz-Celerina",
           timing: "1 h",
           tip: "Réserver une descente en taxi-bob à l'avance en hiver : les créneaux se remplissent vite dès l'ouverture de la saison.",
@@ -1137,7 +1137,7 @@ const suisse = {
           eyebrow: "Le matin",
           title: "Entrer dans la plus ancienne collection d'art publique encore ouverte au monde",
           description:
-            "Fondée en 1661 quand la ville racheta la collection de la famille Amerbach pour l'offrir au public, cette collection en fait le plus ancien musée d'art municipal encore en activité, aujourd'hui riche d'œuvres de Holbein à Picasso.",
+            "De Holbein à Picasso, dans le plus ancien musée d'art municipal encore en activité. Tout part de 1661, quand la ville rachète la collection de la famille Amerbach pour l'offrir au public.",
           address: "St. Alban-Graben 16, Bâle",
           timing: "1 h 30",
           tip: "Ne pas manquer la salle Holbein au rez-de-chaussée : la ville en conserve la plus grande collection au monde, l'artiste ayant vécu et travaillé à Bâle.",
@@ -1284,7 +1284,7 @@ const suisse = {
           eyebrow: "L'après-midi",
           title: "Prendre le funiculaire le plus ensoleillé de Suisse",
           description:
-            "Ouvert en 1912, ce funiculaire dessert un sommet réputé pour son ensoleillement record en Suisse, où plusieurs peintres et artistes du début du XXe siècle, dont Paul Klee, ont élu résidence pour sa lumière.",
+            "Le sommet a l'ensoleillement record de Suisse, et cette lumière y a fixé des peintres du début du XXe siècle, Paul Klee parmi eux. Le funiculaire y monte depuis 1912.",
           address: "Via Roncaccio 4, Lugano-Cassarate",
           timing: "Une demi-journée · avec randonnée",
           tip: "Redescendre à pied par les hameaux de Brè plutôt que de reprendre le funiculaire : le sentier traverse un village d'artistes encore largement préservé.",

@@ -3,6 +3,23 @@
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/). Reflété dans
 l'app via `src/data/changelog.js` (lien discret en bas de l'accueil).
 
+## [0.13.1] - 2026-08-07
+
+### Modifié
+- Seize descriptions de lieux réécrites en Suisse et en Russie, où 37 % et 29 %
+  d'entre elles ouvraient sur une date de construction plutôt que sur ce qu'on
+  voit. Réordonnées sans ajouter le moindre fait ; aucun pays ne dépasse plus
+  15 %. Le défaut était marginal ailleurs — l'Italie était déjà à 0 %.
+- Le bouton de fin de chapitre disait « Fin du parcours » quand le précédent
+  disait « Continuer le voyage » : un seul mot pour la chose, `voyage`.
+
+### Notes
+- L'audit des onze occurrences de termes bannis par le lexique a montré que dix
+  étaient des emplois génériques parfaitement corrects (le « parcours en sept
+  étapes » d'un spa, le « circuit combiné » train + téléphérique). La règle ne
+  vise que le vocabulaire du produit pour ses propres objets ; `TONE.md` le
+  précise désormais.
+
 ## [0.13.0] - 2026-08-07
 
 ### Ajouté

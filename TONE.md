@@ -100,6 +100,12 @@ personne. Ils résument une notice au lieu de raconter ce qu'on remarque.
    plus tard.
 ```
 
+> Mesuré le 07/08 : sur 252 descriptions de lieux, seules 13 % ouvraient sur
+> l'histoire — et le défaut était concentré sur deux pays, la Suisse (37 %) et
+> la Russie (29 %), les plus vite écrits. Ailleurs il était marginal. Seize
+> descriptions réécrites en réordonnant (l'observable d'abord, l'origine
+> ensuite), sans ajouter le moindre fait. Aucun pays ne dépasse plus 15 %.
+
 Trois marqueurs à traquer :
 
 - **Le passif d'origine** — « Conçues sous… », « Façonnées par… », « Bâti à
@@ -119,9 +125,16 @@ deux jours de plus. À instruire avec l'UX, pas seulement avec les mots.
 
 ## Le lexique fixé
 
-Un seul mot par chose. Le vocabulaire du contenant flotte actuellement entre
-quatre termes (`itinéraire`, `voyage`, `parcours`, `étape`) — dont deux sur le
-même bouton selon son état (`Fin du parcours` / `Continuer le voyage`).
+Un seul mot par chose. Le vocabulaire du contenant flottait entre quatre termes
+(`itinéraire`, `voyage`, `parcours`, `étape`) — dont deux sur le même bouton
+selon son état (`Fin du parcours` / `Continuer le voyage`, corrigé le 07/08).
+
+**Portée** : ce tableau régit le vocabulaire du produit **pour ses propres
+objets**, pas les mots dans l'absolu. « Le parcours en sept étapes » d'un spa
+islandais, « le circuit combiné » train + téléphérique, « à mi-parcours » dans
+un musée sont des emplois génériques corrects — les toucher appauvrirait le
+texte sans rien clarifier. Ne renommer que là où le mot désigne l'itinéraire
+composé par Roote.
 
 | Chose | Mot retenu | Bannis |
 |---|---|---|
@@ -145,7 +158,12 @@ validés. **Ne pas y retoucher** dans le cadre d'une passe de ton.
 
 1. ~~**Les 30 labels `profile.local` dupliqués**~~ — fait le 07/08.
 2. **Le nettoyage des ~20 clichés** — une demi-heure.
-3. **Le registre des textes de portrait** — pays par pays, le plus long.
-4. **Le lexique** — passe globale de recherche/remplacement, une fois le
-   tableau ci-dessus arbitré.
+3. ~~**Le registre des descriptions**~~ — fait le 07/08 pour la Suisse et la
+   Russie, où le défaut était concentré. Reste à faire une passe sur les
+   **superlatifs vagues** : distinguer ceux qui s'appuient sur un chiffre
+   vérifiable (« pente record de 48 % » — à garder) de ceux qui n'engagent
+   rien (« sans équivalent ailleurs dans le pays » — à couper).
+4. ~~**Le lexique**~~ — fait le 07/08. Audit des 11 occurrences de termes
+   bannis : 10 étaient des emplois génériques légitimes, une seule visait
+   l'objet du produit (`Fin du parcours` → `Fin du voyage`).
 5. **La permission de dévier** — à instruire avec l'UX, pas en solo.

@@ -289,7 +289,7 @@ export default function CityStory({ stop, index, count, country, entry = "ambien
         <h2>{story.train[0]}</h2>
         <p>{story.train[2]} · {story.train[1]}</p>
         <span className="city-story-next-cta">
-          {index >= count - 1 ? "Fin du parcours" : "Continuer le voyage"}
+          {index >= count - 1 ? "Fin du voyage" : "Continuer le voyage"}
           {index < count - 1 ? <ArrowRight size={16} /> : null}
         </span>
       </footer>

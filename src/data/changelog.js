@@ -3,6 +3,14 @@
 // à chaque commit notable.
 const changelog = [
   {
+    version: "0.13.1",
+    date: "2026-08-07",
+    items: [
+      "Les descriptions de lieux en Suisse et en Russie commençaient presque toutes par une date de construction. Elles ouvrent maintenant sur ce qu'on voit, l'histoire venant ensuite.",
+      "Le bouton de fin de chapitre disait « Fin du parcours » quand le précédent disait « Continuer le voyage ».",
+    ],
+  },
+  {
     version: "0.13.0",
     date: "2026-08-07",
     items: [

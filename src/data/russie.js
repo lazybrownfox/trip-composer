@@ -66,7 +66,7 @@ const cities = [
         eyebrow: "L’après-midi",
         title: "Descendre dans des stations en marbre, mosaïque et lustres de cristal",
         description:
-          "Ouvert en 1935 comme vitrine du régime soviétique, le métro a été conçu pour offrir au peuple des « palais » quotidiens : mosaïques de Maïakovskaïa, sculptures de bronze de Ploshchad Revolyutsii, vitraux de Novoslobodskaïa.",
+          "Mosaïques à Maïakovskaïa, sculptures de bronze à Ploshchad Revolyutsii, vitraux à Novoslobodskaïa. Ouvert en 1935, le métro devait offrir au peuple des « palais » quotidiens — et servir de vitrine au régime.",
         address: "Réseau du métro de Moscou",
         timing: "1 h 30 · tournée de quelques stations",
         tip: "Enchaîner Komsomolskaïa, Maïakovskaïa et Novoslobodskaïa sur une même ligne circulaire : un parcours classique qui couvre les plus belles stations sans détour.",
@@ -150,7 +150,7 @@ const cities = [
         eyebrow: "La mi-journée",
         title: "Voir les palais baroques défiler depuis la rivière Fontanka",
         description:
-          "Bâtie sur un archipel de plus de quarante îles reliées par des centaines de ponts, la ville se découvre différemment depuis l’eau, où les façades pastel des palais du XVIIIe siècle se reflètent sur les canaux Griboïedov et Moïka.",
+          "Depuis l’eau, les façades pastel des palais du XVIIIe siècle se reflètent sur les canaux Griboïedov et Moïka. La ville tient sur plus de quarante îles, reliées par des centaines de ponts.",
         address: "Embarcadères le long de la Fontanka",
         timing: "1 h",
         tip: "Privilégier une sortie en fin de soirée pendant les nuits blanches de juin : la lumière rasante sur l’eau ne descend jamais vraiment sous l’horizon.",
@@ -163,7 +163,7 @@ const cities = [
         eyebrow: "L’après-midi",
         title: "Voir des millions de fragments de mosaïque recouvrir chaque mur",
         description:
-          "Construite à l’endroit précis où le tsar Alexandre II fut assassiné en 1881, l’église reprend volontairement le style russe ancien de Moscou pour trancher avec l’architecture européenne du reste de la ville, avec un intérieur presque entièrement couvert de mosaïques.",
+          "L’intérieur est couvert de mosaïques presque sans interruption. L’église se dresse à l’endroit précis où le tsar Alexandre II fut assassiné en 1881, et reprend volontairement le style russe ancien de Moscou pour trancher avec l’architecture européenne du reste de la ville.",
         address: "Naberezhnaya Kanala Griboyedova 2B, Saint-Pétersbourg",
         timing: "1 h",
         tip: "Photographier la façade depuis l’autre rive du canal Griboïedov : le reflet des bulbes colorés dans l’eau complète parfaitement le cadrage.",
@@ -357,7 +357,7 @@ const cities = [
         eyebrow: "L’après-midi",
         title: "Voir coupole orthodoxe, minaret et pagode sur un même édifice",
         description:
-          "Construit à partir de 1994 par un artiste local comme symbole de tolérance interreligieuse, ce bâtiment mêle sur une même structure les éléments architecturaux d’une quinzaine de religions et courants spirituels différents, encore en construction perpétuelle.",
+          "Une quinzaine de religions et de courants spirituels ont chacun leur élément d’architecture sur la même structure. Un artiste local a commencé en 1994, comme symbole de tolérance interreligieuse ; le chantier n’a jamais vraiment cessé.",
         address: "Old Uslon, périphérie de Kazan",
         timing: "1 h · avec le trajet",
         tip: "Vérifier l’accès intérieur avant de s’y rendre : le bâtiment reste avant tout une œuvre d’art privée, parfois fermée au public sans préavis.",
@@ -441,7 +441,7 @@ const cities = [
         eyebrow: "La mi-journée",
         title: "Se recueillir sur le lieu de la fin de la dynastie impériale",
         description:
-          "Construite en 2003 à l’emplacement exact de la maison Ipatiev, où le tsar Nicolas II et sa famille ont été exécutés en juillet 1918, l’église commémore la fin de trois siècles de règne des Romanov sur la Russie.",
+          "L’église occupe l’emplacement exact de la maison Ipatiev, où le tsar Nicolas II et sa famille ont été exécutés en juillet 1918. Élevée en 2003, elle commémore la fin de trois siècles de règne des Romanov sur la Russie.",
         address: "Ulitsa Tolmacheva 34, Iekaterinbourg",
         timing: "45 min",
         tip: "Compléter la visite par le monastère de Ganina Iama, en périphérie, où les corps ont été initialement dissimulés avant leur découverte des décennies plus tard.",
@@ -622,7 +622,7 @@ const cities = [
         eyebrow: "Arrivée · Jour 1",
         title: "Passer par les maisons de bois sculpté du vieil Irkoutsk",
         description:
-          "Fondée en 1661 comme avant-poste cosaque sur la route du commerce des fourrures vers l’Asie, Irkoutsk a conservé tout un quartier de maisons de marchands en bois, aux fenêtres ornées de sculptures ajourées typiques de la Sibérie.",
+          "Tout un quartier de maisons de marchands en bois a survécu, aux fenêtres ornées de sculptures ajourées typiques de la Sibérie. Irkoutsk est née en 1661, avant-poste cosaque sur la route des fourrures vers l’Asie.",
         address: "Irkoutsk, à une heure de route du lac",
         timing: "1 h 30 · avant de rejoindre le lac",
         tip: "S’arrêter dans le quartier des 130 Kvartal, quartier historique reconstitué, pour un premier aperçu de l’architecture de bois sibérienne avant de rejoindre Listvianka.",
