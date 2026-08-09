@@ -3,6 +3,25 @@
 // à chaque commit notable.
 const changelog = [
   {
+    version: "0.14.1",
+    date: "2026-08-09",
+    items: [
+      "Le bandeau fixe du chapitre recouvrait le texte qui défilait dessous, et le bouton de fermeture du tiroir mangeait le dernier mot de l'accroche : les deux ont désormais un fond qui suit le contenu au lieu de le recouvrir à moitié.",
+      "« Le cadre » et la liste Atmosphère/À goûter/À voir coupaient leur texte à l'ellipse dès qu'il dépassait un mot ou deux. Ils passent maintenant sur deux lignes plutôt que d'être tronqués.",
+      "Les pins trop proches sur le plan de ville, et les cartouches de villes voisines sur la carte du pays, s'écartent désormais en éventail au lieu de se chevaucher.",
+      "La liste « Le plan de la ville » ouvre maintenant le chapitre au clic, plutôt que d'être un simple repère visuel.",
+      "Sur mobile, le CTA du composeur reste toujours atteignable, et la languette du tiroir se tire comme un rideau plutôt que de basculer d'un bloc.",
+    ],
+  },
+  {
+    version: "0.14.0",
+    date: "2026-08-07",
+    items: [
+      "On peut partir sans répondre à une seule question : un premier clic sur un pays le cadre, un second lance le voyage. Sept jours, rythme équilibré, tout le pays.",
+      "Le même raccourci est posé en tête de la fiche pays, au-dessus du composeur, qui reste là pour qui veut régler la durée, la région et le rythme.",
+    ],
+  },
+  {
     version: "0.13.3",
     date: "2026-08-07",
     items: [

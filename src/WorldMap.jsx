@@ -9,17 +9,20 @@ const countries = feature(
   countriesTopology.objects.countries,
 );
 
-// Les étapes trop proches se marchent dessus : on décale le pastillage.
+// Les étapes trop proches se marchent dessus : on décale le pastillage. Le
+// seuil couvre aussi l'empreinte du cartouche de la ville voisine (cf.
+// labelOffsetFor) — deux points peuvent être assez loin l'un de l'autre pour
+// ne pas se toucher, tout en laissant leurs étiquettes se chevaucher.
 function spreadMarkers(points) {
   const placed = [];
   return points.map((entry) => {
     if (!entry.point) return { ...entry, markerPoint: null };
     let [x, y] = entry.point;
     let attempt = 0;
-    while (placed.some((other) => Math.hypot(other[0] - x, other[1] - y) < 34) && attempt < 8) {
+    while (placed.some((other) => Math.hypot(other[0] - x, other[1] - y) < 56) && attempt < 8) {
       const angle = (attempt * Math.PI) / 3;
-      x = entry.point[0] + Math.cos(angle) * 22;
-      y = entry.point[1] + Math.sin(angle) * 22;
+      x = entry.point[0] + Math.cos(angle) * 30;
+      y = entry.point[1] + Math.sin(angle) * 30;
       attempt += 1;
     }
     placed.push([x, y]);

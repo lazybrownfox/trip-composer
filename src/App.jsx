@@ -188,6 +188,13 @@ export default function App() {
             onOriginChange={setCityOrigin}
           />
 
+          {transit ? (
+            <div className="transit-label" aria-live="polite">
+              <TrainFront size={13} />
+              <span>{transit.from.city.split(" · ")[0]} → {transit.to.city.split(" · ")[0]}</span>
+            </div>
+          ) : null}
+
           {itinerary && cityFocused ? (
             <CityMap
               key={selectedStop.id}

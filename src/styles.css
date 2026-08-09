@@ -668,6 +668,33 @@ select,
 .map-hero-copy .intro { max-inline-size: 390px; margin-bottom: 28px; color: #4f504e; font-size: clamp(16px, 1.4vw, 20px); }
 .map-hero-copy .route-summary { max-inline-size: 430px; border-color: rgba(21,22,21,.24); }
 
+/* Repère textuel pendant les ~3.7s de l'arc animé entre deux villes : sans
+   lui, l'écran ne montre qu'un cercle qui pulse, sans nom de destination. */
+.transit-label {
+  position: absolute;
+  z-index: 5;
+  inset: 96px auto auto 50%;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  transform: translateX(-50%);
+  border: 1px solid rgba(21,22,21,.28);
+  border-radius: 999px;
+  background: rgba(239,238,233,.92);
+  backdrop-filter: blur(10px);
+  color: #191a19;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  animation: transit-label-in .4s cubic-bezier(.16,1,.3,1) both;
+}
+
+@keyframes transit-label-in {
+  from { opacity: 0; transform: translate(-50%, -6px); }
+  to { opacity: 1; transform: translate(-50%, 0); }
+}
+
 .map-selection {
   position: absolute;
   z-index: 4;
@@ -1029,14 +1056,32 @@ select,
 }
 
 .city-map-index li {
-  display: grid;
-  grid-template-columns: 27px 1fr;
-  gap: 10px;
-  padding: 11px 0;
   border-bottom: 1px solid rgba(25,26,25,.13);
 }
 
-.city-map-index li > span {
+/* La liste sert désormais elle-même de raccourci vers un chapitre : filet de
+   sécurité quand les pins du plan se chevauchent trop pour être cliqués
+   individuellement (cf. CityMap.jsx onOpenStory). */
+.city-map-index li button {
+  inline-size: 100%;
+  display: grid;
+  grid-template-columns: 27px 1fr;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 0;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  transition: opacity .2s ease;
+}
+
+.city-map-index li button:hover,
+.city-map-index li button:focus-visible {
+  opacity: .64;
+}
+
+.city-map-index li > button > span {
   display: grid;
   place-items: center;
   inline-size: 25px;

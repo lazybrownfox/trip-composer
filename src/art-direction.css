@@ -208,12 +208,19 @@ body,
   display: flex;
   flex-direction: column;
   padding: 10px 10px 8px 14px;
+  /* Filet de sécurité : « Le cadre » peut désormais passer sur 2 lignes
+     (cf. .place-frame li), ce contenu ne doit jamais se faire couper par la
+     hauteur fixe du tiroir. */
+  overflow-y: auto;
 }
 
 .place-summary {
   display: -webkit-box;
   overflow: hidden;
   margin: 0 0 13px;
+  /* Le bouton de fermeture est en position fixe au-dessus, à 14px du bord ;
+     cette marge évite que la première ligne ne se termine dessous. */
+  padding-right: 46px;
   color: #4f504d;
   font-family: var(--font-display);
   font-size: 13px;
@@ -285,7 +292,7 @@ body,
   grid-template-columns: 38px minmax(0, 1fr) 18px;
   align-items: center;
   gap: 10px;
-  padding: 5px 2px;
+  padding: 9px 2px;
   border: 0;
   border-bottom: 1px solid var(--raya-line);
   background: transparent;
@@ -309,15 +316,8 @@ body,
   min-inline-size: 0;
 }
 
-.place-detail small,
-.place-detail strong {
-  display: block;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
 .place-detail small {
+  display: block;
   margin-bottom: 2px;
   color: #777873;
   font-size: 6px;
@@ -327,9 +327,18 @@ body,
 }
 
 .place-detail strong {
+  /* Ces phrases sont écrites courtes mais entières (cf. TONE.md) : les
+     couper à l'ellipse en perdait la moitié. Deux lignes leur laissent la
+     place d'exister, sans faire enfler la fiche indéfiniment. */
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  white-space: normal;
   font-family: var(--font-display);
   font-size: 12px;
   font-weight: 300;
+  line-height: 1.32;
 }
 
 .train-ticket-compact {
@@ -471,6 +480,19 @@ body,
   padding-inline: 34px;
   color: #fff;
   mix-blend-mode: normal;
+}
+
+/* Le bandeau n'a longtemps porté de fond que sous ses boutons : tout texte qui
+   défilait entre eux restait lisible, mais tout texte qui passait exactement
+   sous un bouton s'y trouvait à moitié caché par le flou. Un dégradé plein
+   format, posé derrière les boutons, garantit un contraste constant quel que
+   soit le contenu qui défile dessous. */
+.city-story-nav::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(10, 11, 10, .5), rgba(10, 11, 10, 0));
 }
 
 .city-story-nav button,
@@ -1462,7 +1484,9 @@ button.say-city.is-speaking .say-roman {
      bas de l'écran, carte visible au-dessus — on la tire pour l'ouvrir. */
   .destination-drawer.place-drawer {
     position: fixed;
-    transition: transform .32s cubic-bezier(.22, 1, .36, 1);
+    transition: transform .32s cubic-bezier(.22, 1, .36, 1),
+      block-size .32s cubic-bezier(.22, 1, .36, 1),
+      border-radius .32s cubic-bezier(.22, 1, .36, 1);
   }
 
   .destination-drawer.place-drawer.is-sheet-dragging {
@@ -1473,6 +1497,20 @@ button.say-city.is-speaking .say-roman {
     inset: auto 18px 70px;
     inline-size: auto;
     grid-template-columns: minmax(250px, .82fr) minmax(360px, 1.18fr);
+    /* Petit rebond à l'ouverture : la fiche dépasse légèrement sa taille
+       finale puis s'y recale, pour que le tap sur la languette se ressente
+       comme une vraie ouverture plutôt qu'un simple changement d'état. */
+    animation: sheet-pop-in .45s cubic-bezier(.34, 1.56, .64, 1) both;
+  }
+
+  @keyframes sheet-pop-in {
+    from { transform: scale(.94); }
+    60% { transform: scale(1.015); }
+    to { transform: scale(1); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .destination-drawer.place-drawer.is-expanded { animation: none; }
   }
 
   .destination-drawer.place-drawer:not(.is-expanded) {
@@ -1481,7 +1519,10 @@ button.say-city.is-speaking .say-roman {
     block-size: 58px;
     grid-template-columns: 1fr;
     padding: 0;
-    border-radius: 999px;
+    /* En tirant, la languette perd sa forme de pilule pour se rapprocher
+       d'une carte, au même rythme que le reste du geste — cf. --drag-progress
+       posé en style inline par DestinationDrawer.jsx. */
+    border-radius: calc(999px - 977px * var(--drag-progress, 0));
     overflow: hidden;
     background: var(--raya-card);
   }
@@ -1490,6 +1531,18 @@ button.say-city.is-speaking .say-roman {
   .destination-drawer.place-drawer:not(.is-expanded) .place-drawer-content,
   .destination-drawer.place-drawer:not(.is-expanded) .drawer-close {
     display: none;
+  }
+
+  /* Tirer la languette révèle son contenu au fur et à mesure — comme si on
+     soulevait un rideau — plutôt que de le montrer d'un bloc au relâcher. */
+  .destination-drawer.place-drawer.is-peeking .place-cover {
+    display: block;
+    opacity: var(--drag-progress, 1);
+  }
+
+  .destination-drawer.place-drawer.is-peeking .place-drawer-content {
+    display: flex;
+    opacity: var(--drag-progress, 1);
   }
 
   .drawer-handle {
@@ -1512,12 +1565,48 @@ button.say-city.is-speaking .say-roman {
     inset: 0;
   }
 
+  /* Deux traits plutôt qu'un : plus proche d'une vraie poignée, moins
+     confondable avec un simple séparateur décoratif. */
   .drawer-handle-grip {
+    position: relative;
     display: block;
     inline-size: 34px;
+    block-size: 11px;
+    transition: transform .15s ease;
+  }
+
+  .drawer-handle-grip::before,
+  .drawer-handle-grip::after {
+    content: "";
+    position: absolute;
+    inset-inline-start: 0;
+    inline-size: 100%;
     block-size: 4px;
     border-radius: 999px;
-    background: rgba(24, 25, 23, .28);
+    background: rgba(24, 25, 23, .38);
+    box-shadow: 0 1px 1px rgba(255, 255, 255, .5);
+    transition: background .15s ease;
+  }
+
+  .drawer-handle-grip::before { inset-block-start: 0; }
+  .drawer-handle-grip::after { inset-block-start: 7px; }
+
+  .drawer-handle:active .drawer-handle-grip {
+    transform: scaleX(.82);
+  }
+
+  .drawer-handle:active .drawer-handle-grip::before,
+  .drawer-handle:active .drawer-handle-grip::after {
+    background: rgba(24, 25, 23, .5);
+  }
+
+  @keyframes drawer-handle-hint {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-3px); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .drawer-handle-grip { animation: none; }
   }
 
   .destination-drawer.place-drawer.is-expanded .drawer-handle-grip {
@@ -1763,7 +1852,9 @@ button.say-city.is-speaking .say-roman {
    ———————————————————————————————————————————————— */
 
 .destination-drawer.place-drawer {
-  block-size: 434px;
+  /* +22px pour absorber le retour à la ligne occasionnel des libellés/valeurs
+     de « Le cadre » (cf. .place-frame li) sans dépendre du scroll interne. */
+  block-size: 456px;
 }
 
 .place-frame {
@@ -1823,10 +1914,15 @@ button.say-city.is-speaking .say-roman {
 
 .place-frame li small,
 .place-frame li strong {
-  display: block;
+  /* Ni l'étiquette ni la valeur ne tiennent toujours sur une ligne dans une
+     colonne d'1/3 de la fiche : on autorise le retour à la ligne plutôt que
+     de couper à l'ellipse un mot sur deux (cf. « Le moment signature »,
+     « Rejoindre l'étape suivante »). */
+  display: -webkit-box;
   overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  white-space: normal;
 }
 
 .place-frame li small {
@@ -2117,12 +2213,76 @@ button.say-city.is-speaking .say-roman {
   text-align: center;
 }
 
+/* Départ direct : le raccourci qui saute le composeur. Volontairement plus
+   discret que le bouton plein du composeur, qui reste le chemin principal. */
+.planner-explore-now {
+  inline-size: 100%;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  column-gap: 12px;
+  row-gap: 3px;
+  margin-top: 15px;
+  padding: 11px 15px;
+  border: 1px solid var(--raya-line);
+  border-radius: 14px;
+  background: var(--raya-card);
+  color: var(--raya-ink);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color .18s ease, background .18s ease;
+}
+
+.planner-explore-now > span {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+
+.planner-explore-now > small {
+  color: #85867f;
+  font-family: var(--font-display);
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.planner-explore-now > svg {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  color: #85867f;
+  transition: color .18s ease, transform .18s ease;
+}
+
+.planner-explore-now:hover {
+  border-color: rgba(24, 25, 23, .34);
+}
+
+.planner-explore-now:hover > svg {
+  color: var(--red);
+  transform: translateX(2px);
+}
+
+.planner-explore-or {
+  margin: 13px 0 0;
+  color: #9a9b94;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
 .planner-stepper {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
   gap: 4px;
   margin-top: 13px;
+}
+
+.planner-explore-or + .planner-stepper {
+  margin-top: 7px;
 }
 
 .planner-stepper button {
@@ -2541,6 +2701,27 @@ button.say-city.is-speaking .say-roman {
     margin: 0;
   }
   .planner-map-legend { display: none; }
+
+  /* Le CTA (Suivant / Composer l'itinéraire) ne doit jamais dépendre du
+     scroll pour être atteint : la fiche entière défile (cf. .planner-panel
+     overflow-y), lui reste collé en bas, sur un fond qui masque le contenu
+     qui passe dessous. */
+  .planner-stepper-nav {
+    position: sticky;
+    inset-block-end: -22px;
+    z-index: 1;
+    margin: 14px -22px -22px;
+    padding: 12px 22px calc(22px + env(safe-area-inset-bottom, 0px));
+    background: rgba(246, 243, 237, .96);
+    backdrop-filter: blur(14px);
+    border-top: 1px solid var(--raya-line);
+  }
+
+  .planner-explore-now {
+    position: sticky;
+    inset-block-start: -22px;
+    z-index: 1;
+  }
 
   /* Remontée au-dessus de la fiche ancrée en bas, sinon le lien se retrouve
      caché derrière elle. */

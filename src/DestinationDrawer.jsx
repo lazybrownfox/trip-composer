@@ -6,6 +6,12 @@ import { ArrowLeft, ArrowRight, BedDouble, Expand, Map, Sparkles, TrainFront, X 
 // fiche démarre en languette au bas de l'écran.
 const SHEET_DRAG_THRESHOLD = 46;
 
+// Distance de tirage (px) balayant tout l'aperçu : au-delà, la fiche est
+// visuellement pleine avant même que le doigt ne relâche.
+const PEEK_DRAG_RANGE = 220;
+const SHEET_COLLAPSED_HEIGHT = 58;
+const SHEET_PEEK_MAX_VH = 62;
+
 const anchorIcons = {
   sleep: BedDouble,
   signature: Sparkles,
@@ -121,11 +127,28 @@ export default function DestinationDrawer({
     setDragOffset(0);
   };
 
+  // Tirer la languette ne la fait pas glisser en bloc : elle grandit depuis
+  // le bas et découvre son contenu au fur et à mesure, comme si on soulevait
+  // un rideau, plutôt que de révéler la fiche pleine d'un coup au relâcher.
+  const isPeeking = isSheetDragging && dragOffset !== 0;
+  const dragProgress = isPeeking
+    ? expanded
+      ? Math.max(0, 1 - dragOffset / PEEK_DRAG_RANGE)
+      : Math.min(1, Math.abs(dragOffset) / PEEK_DRAG_RANGE)
+    : null;
+
   return (
     <aside
-      className={`destination-drawer place-drawer${expanded ? " is-expanded" : ""}${isSheetDragging ? " is-sheet-dragging" : ""}`}
+      className={`destination-drawer place-drawer${expanded ? " is-expanded" : ""}${isSheetDragging ? " is-sheet-dragging" : ""}${isPeeking ? " is-peeking" : ""}`}
       aria-label={`Découvrir ${stop.city}`}
-      style={dragOffset ? { transform: `translateY(${dragOffset}px)` } : undefined}
+      style={
+        dragProgress !== null
+          ? {
+              blockSize: `calc(${SHEET_COLLAPSED_HEIGHT}px + (${SHEET_PEEK_MAX_VH}vh - ${SHEET_COLLAPSED_HEIGHT}px) * ${dragProgress})`,
+              "--drag-progress": dragProgress,
+            }
+          : undefined
+      }
     >
       <button
         type="button"

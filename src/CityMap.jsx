@@ -15,6 +15,42 @@ const ENTRY_ZOOM_DROP = 2.6;
 export const ENTRY_DURATION = 1800;
 const easeOutCubic = (t) => 1 - (1 - t) ** 3;
 
+// Distance minimale (px) entre deux centres de pin avant qu'ils ne se
+// chevauchent visuellement (32px de diamètre + son halo) : en dessous, un lieu
+// devient entièrement caché derrière son voisin et impossible à cliquer
+// individuellement. On les écarte en éventail, à la manière d'un clustering
+// de carte, plutôt que de les laisser s'empiler.
+const MIN_POI_SPACING = 42;
+
+function spreadOverlappingPois(points, minDist = MIN_POI_SPACING) {
+  const spread = points.map((point) => ({ ...point }));
+  for (let pass = 0; pass < 6; pass += 1) {
+    let moved = false;
+    for (let i = 0; i < spread.length; i += 1) {
+      for (let j = i + 1; j < spread.length; j += 1) {
+        const a = spread[i];
+        const b = spread[j];
+        const dx = b.x - a.x;
+        const dy = b.y - a.y;
+        const dist = Math.hypot(dx, dy);
+        if (dist >= minDist) continue;
+        // Deux lieux à la même coordonnée exacte n'ont pas de direction
+        // naturelle pour s'écarter : on en choisit une fixe plutôt que de
+        // dépendre d'un axe nul.
+        const [ux, uy] = dist > 0.5 ? [dx / dist, dy / dist] : [0.7071, -0.7071];
+        const push = (minDist - dist) / 2;
+        a.x -= ux * push;
+        a.y -= uy * push;
+        b.x += ux * push;
+        b.y += uy * push;
+        moved = true;
+      }
+    }
+    if (!moved) break;
+  }
+  return spread;
+}
+
 // Les points d'intérêt n'apparaissent qu'une fois le zoom d'entrée posé, un
 // par un, plutôt que tous en même temps dès le premier rendu.
 const POI_REVEAL_STAGGER = 90;
@@ -166,16 +202,18 @@ export default function CityMap({ stop, index, onExit, onOpenStory, origin }) {
       }
     }
 
+    const rawPoiPoints = story.pois.map((poi) => {
+      const world = toWorld(poi.coordinates, zoom);
+      return {
+        ...poi,
+        x: world.x - centerWorld.x + size.width / 2,
+        y: world.y - centerWorld.y + size.height / 2,
+      };
+    });
+
     return {
       tiles: nextTiles,
-      poiPoints: story.pois.map((poi) => {
-        const world = toWorld(poi.coordinates, zoom);
-        return {
-          ...poi,
-          x: world.x - centerWorld.x + size.width / 2,
-          y: world.y - centerWorld.y + size.height / 2,
-        };
-      }),
+      poiPoints: spreadOverlappingPois(rawPoiPoints),
     };
   }, [center, size, story, zoom, tileZoom]);
 
@@ -316,11 +354,17 @@ export default function CityMap({ stop, index, onExit, onOpenStory, origin }) {
         <ol>
           {story.pois.map((poi, poiIndex) => (
             <li key={poi.name}>
-              <span>{String(poiIndex + 1).padStart(2, "0")}</span>
-              <div>
-                <strong>{poi.name}</strong>
-                <small>{poi.note}</small>
-              </div>
+              <button
+                type="button"
+                onClick={() => onOpenStory({ poi: poiIndex })}
+                aria-label={`Ouvrir le chapitre : ${poi.title ?? poi.name}`}
+              >
+                <span>{String(poiIndex + 1).padStart(2, "0")}</span>
+                <div>
+                  <strong>{poi.name}</strong>
+                  <small>{poi.note}</small>
+                </div>
+              </button>
             </li>
           ))}
         </ol>

@@ -1801,6 +1801,14 @@ const photoCredits = {
     "subject": "Cannolo",
     "kind": "food"
   },
+  "/images/generated/italie/food-palerme-panelle.jpg": {
+    "author": "Dedda71",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Panelle_e_pani_ca_meusa.jpg",
+    "file": "File:Panelle e pani ca meusa.jpg",
+    "subject": "Panelle",
+    "kind": "food"
+  },
   "/images/generated/italie/food-rome-cacio-e-pepe.jpg": {
     "author": "Andy Li",
     "license": "CC0",

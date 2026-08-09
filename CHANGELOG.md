@@ -3,6 +3,60 @@
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/). Reflété dans
 l'app via `src/data/changelog.js` (lien discret en bas de l'accueil).
 
+## [0.14.1] - 2026-08-09
+
+### Corrigé
+- Le bandeau fixe du chapitre (« Retour au plan ») recouvrait le texte qui
+  défilait juste en dessous, ligne après ligne, sur chaque lieu de chaque
+  ville. Un dégradé plein format posé derrière garantit désormais un contraste
+  constant, plutôt qu'un fond qui n'existait que sous les boutons.
+- Le bouton de fermeture du tiroir recouvrait le dernier mot de la phrase
+  d'accroche — sur toutes les destinations, pas seulement certaines.
+- Le bloc « Le cadre » (Dormir / Moment signature / Rejoindre l'étape) et la
+  liste Atmosphère / À goûter / À voir coupaient leur texte à l'ellipse dès
+  qu'il dépassait un mot ou deux — deux des trois ancres de chaque étape
+  étaient concrètement illisibles. Les deux passent maintenant sur deux
+  lignes plutôt que d'être tronqués.
+- Sur le plan de ville, les pins trop proches (gare, marché, chapelle...) se
+  chevauchaient au point qu'un lieu sur quatre devenait impossible à cliquer
+  individuellement. Ils s'écartent maintenant en éventail quand ils se
+  touchent. Même correctif sur la carte du pays, où deux villes proches
+  (Milan/Venise, par exemple) pouvaient superposer leurs cartouches.
+- La liste « Le plan de la ville » n'était qu'un repère visuel : cliquer un
+  lieu n'ouvrait pas son chapitre. Elle sert désormais aussi de raccourci,
+  utile quand les pins se chevauchent encore trop pour être cliqués un par
+  un.
+- La photo manquante de « Pane e panelle » (Palerme) affichait un rectangle
+  vide sans explication.
+- La transition animée entre deux villes (~3,7 s) ne montrait qu'un cercle
+  qui pulse, sans nom de destination.
+
+### Ajouté
+- Sur mobile, le CTA du composeur (Suivant / Composer l'itinéraire) reste
+  toujours atteignable : il est ancré en bas de la fiche plutôt que de
+  dépendre du scroll interne.
+- La languette du tiroir mobile se tire maintenant comme un rideau : son
+  contenu se découvre au fur et à mesure qu'on la fait glisser, au lieu
+  d'apparaître d'un bloc au relâcher. Petit rebond à l'ouverture, poignée à
+  deux traits plus reconnaissable qu'une simple barre.
+
+## [0.14.0] - 2026-08-07
+
+### Ajouté
+- Départ direct : le composeur n'est plus un péage. Un premier clic sur un pays
+  le cadre sur la carte, un second lance le voyage — tout le pays, sept jours,
+  rythme équilibré. La légende de la carte annonce le geste quand on survole le
+  pays déjà choisi.
+- Le même raccourci (« Explorer tout de suite ») est posé en tête de la fiche
+  pays, avec le détail de ce qu'on obtient. Il est volontairement plus discret
+  que le bouton plein du composeur : le réglage reste le chemin principal, le
+  départ direct est une sortie de secours pour qui veut juste voir.
+
+### Notes
+- Le raccourci part des réglages courants, pas de constantes en dur : si on a
+  déjà choisi une région ou changé la durée avant de le cliquer, ces choix sont
+  gardés.
+
 ## [0.13.3] - 2026-08-07
 
 ### Modifié
