@@ -367,18 +367,16 @@ const photoCredits = {
   "/images/generated/cote-d-ivoire/abidjan-cathedrale.jpg": {
     "author": "Charles BCB",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:La_cath%C3%A9drale_Saint-Paul_Abidjan_02.jpg",
-    "file": "File:La cathédrale Saint-Paul Abidjan 02.jpg",
-    "subject": "Cathédrale",
-    "kind": "place"
+    "source": "https://commons.wikimedia.org/wiki/File:La_cath%C3%A9drale_Saint-Paul_Abidjan_03.jpg",
+    "file": "File:La cathédrale Saint-Paul Abidjan 03.jpg",
+    "kind": "poi"
   },
   "/images/generated/cote-d-ivoire/abidjan-hero.jpg": {
-    "author": "Abiba Pauline",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Stand_Wikimedia_C%C3%B4te_d%E2%80%99Ivoire_au_DRIF_2027,_Abidjan_02.jpg",
-    "file": "File:Stand Wikimedia Côte d’Ivoire au DRIF 2027, Abidjan 02.jpg",
-    "subject": "Abidjan",
-    "kind": "place"
+    "author": "Silvere Meya",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/aerial-view-of-a-rural-area-7381823/",
+    "file": "Aerial view of Cité Universitaire de Vridi in Côte d'Ivoire, showcasing urban architecture and street layout.",
+    "kind": "hero"
   },
   "/images/generated/cote-d-ivoire/abidjan-plateau.jpg": {
     "author": "RyansWorld",
@@ -389,12 +387,11 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/cote-d-ivoire/abidjan-rue-princesse.jpg": {
-    "author": "Mbzt",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:P1090403_Paris_VI_rue_Princesse_rwk.JPG",
-    "file": "File:P1090403 Paris VI rue Princesse rwk.JPG",
-    "subject": "Princesse",
-    "kind": "place"
+    "author": "Import URL",
+    "license": "à vérifier",
+    "source": "https://pan-african-music-production.fra1.digitaloceanspaces.com/wp-content/uploads/2020/03/cc29adb9-sunday_night_special_pdu5p.jpg",
+    "file": null,
+    "kind": "poi"
   },
   "/images/generated/cote-d-ivoire/assinie-hero.jpg": {
     "author": "François-Edmond Fortier (1862-1928)",
@@ -421,19 +418,17 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/cote-d-ivoire/food-abidjan-alloco.jpg": {
-    "author": "Chado07",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Alloco_(frites_de_bananes).jpg",
-    "file": "File:Alloco (frites de bananes).jpg",
-    "subject": "Alloco",
+    "author": "David Gierth",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/close-up-shot-of-fried-potatoes-on-a-white-plate-3807030/",
+    "file": "Delicious crispy fried potatoes in a bowl on a vibrant yellow background.",
     "kind": "food"
   },
   "/images/generated/cote-d-ivoire/food-abidjan-bangui.jpg": {
-    "author": "AnonymousUnknown author",
-    "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Bangui_1960.jpg",
-    "file": "File:Bangui 1960.jpg",
-    "subject": "Bangui",
+    "author": "Brett Jordan",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/bottle-and-glass-of-wine-16692742/",
+    "file": "A bottle of white wine and a filled glass on a wooden table against a brick wall.",
     "kind": "food"
   },
   "/images/generated/cote-d-ivoire/food-abidjan-garba.jpg": {
@@ -669,36 +664,45 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/france/bordeaux-bourse.jpg": {
-    "author": "Coyau",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Bordeaux_-_Place_de_la_Bourse_2009-06-29.jpg"
+    "author": "Özlem K",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/elegant-reflection-of-historic-architecture-in-bordeaux-32251188/",
+    "file": "Stunning reflection of Bordeaux's historic architecture during a serene sunset.",
+    "kind": "poi"
   },
   "/images/generated/france/bordeaux-hero.jpg": {
-    "author": "Gzen92",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Miroir_d%27eau_et_place_de_la_Bourse_(Bordeaux)_(6).jpg"
+    "author": "TBD Traveller",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/pont-de-pierre-bridge-in-bordeaux-france-30732700/",
+    "file": "Elegant view of Pont de Pierre bridge in Bordeaux, France on a sunny day.",
+    "kind": "hero"
   },
   "/images/generated/france/bordeaux-saint-emilion.jpg": {
-    "author": "Jean-Auguste Brutails",
-    "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Clo%C3%AEtre_de_la_coll%C3%A9giale_Saint-%C3%89milion_-_J-A_Brutails_-_Universit%C3%A9_Bordeaux_Montaigne_-_0013.jpg"
+    "author": "Philippe WEICKMANN",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/bird-eye-view-on-saint-emilion-in-france-18220657/",
+    "file": "Picturesque aerial view of Saint Émilion, France showcasing Gothic architecture and vineyards.",
+    "kind": "poi"
   },
   "/images/generated/france/bordeaux-saint-jean.jpg": {
-    "author": "Christophe.Finot",
-    "license": "CC BY-SA 2.5",
-    "source": "https://commons.wikimedia.org/wiki/File:Bordeaux_-_Gare_Saint-Jean_1.jpg"
+    "author": "Aleksey Tokarev",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/gray-and-black-train-in-train-station-9053712/",
+    "file": "A sleek modern train waits at the bustling Bordeaux Saint-Jean Station under a glass roof.",
+    "kind": "poi"
   },
   "/images/generated/france/bordeaux-saint-pierre.jpg": {
-    "author": "Als33120",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Bordeaux-quartierstPierre-P1080465.jpg"
+    "author": "Luis Contf",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/street-in-city-10672453/",
+    "file": "Charming street scene in Bordeaux, showcasing Cathédrale Saint-André and historic architecture.",
+    "kind": "poi"
   },
   "/images/generated/france/food-bordeaux-canele.jpg": {
-    "author": "DimiTalen",
-    "license": "CC0",
-    "source": "https://commons.wikimedia.org/wiki/File:Boxes_of_Baillardran_canel%C3%A9s,_Bordeaux,_2015.jpg",
-    "file": "File:Boxes of Baillardran canelés, Bordeaux, 2015.jpg",
-    "subject": "Canelés",
+    "author": "Geraud pfeiffer",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/fresh-baked-caneles-on-parchment-6605315/",
+    "file": "Top view of many sweet caneles with caramel crust placed on baking paper on metal rack after baking in kitchen",
     "kind": "food"
   },
   "/images/generated/france/food-bordeaux-entrecote.jpg": {
@@ -710,11 +714,10 @@ const photoCredits = {
     "kind": "food"
   },
   "/images/generated/france/food-bordeaux-huitres.jpg": {
-    "author": "Agence Rol",
-    "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Arcachon,_parcs_%C3%A0_hu%C3%AEtres_-_btv1b53052519s.jpg",
-    "file": "File:Arcachon, parcs à huîtres - btv1b53052519s.jpg",
-    "subject": "Huîtres",
+    "author": "Renaat Peeters",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/photograph-of-a-pile-of-oysters-12974408/",
+    "file": "Close-up of fresh oysters piled at a seafood market in Arès, France.",
     "kind": "food"
   },
   "/images/generated/france/food-lyon-pate-croute.jpg": {
@@ -742,11 +745,10 @@ const photoCredits = {
     "kind": "food"
   },
   "/images/generated/france/food-marseille-bouillabaisse.jpg": {
-    "author": "Sergey A. Demidov",
-    "license": "CC BY 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:20250903_Bouillabaisse_in_Khimki.jpg",
-    "file": "File:20250903 Bouillabaisse in Khimki.jpg",
-    "subject": "Bouillabaisse",
+    "author": "Zak Chapman",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/squid-soup-on-red-ceramic-bowl-1618925/",
+    "file": "A vibrant and tasty homemade squid and tomato stew garnished with fresh herbs in a ceramic pot.",
     "kind": "food"
   },
   "/images/generated/france/food-marseille-navette.jpg": {
@@ -774,11 +776,10 @@ const photoCredits = {
     "kind": "food"
   },
   "/images/generated/france/food-nice-pan-bagnat.jpg": {
-    "author": "Arnaud 25",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Pan-bagnat_001.jpg",
-    "file": "File:Pan-bagnat 001.jpg",
-    "subject": "bagnat",
+    "author": "Valeria Boltneva",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/close-up-of-a-sandwich-on-a-newspaper-16677728/",
+    "file": "Close-up of a grilled sourdough sandwich with fresh arugula and tomato on newspaper.",
     "kind": "food"
   },
   "/images/generated/france/food-nice-socca.jpg": {
@@ -787,6 +788,13 @@ const photoCredits = {
     "source": "https://commons.wikimedia.org/wiki/File:Socca_a_Nice.jpg",
     "file": "File:Socca a Nice.jpg",
     "subject": "Socca",
+    "kind": "food"
+  },
+  "/images/generated/france/food-paris-croissant.jpg": {
+    "author": "James Collington",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/close-up-of-freshly-baked-croissants-in-bakery-display-30403209/",
+    "file": "Fresh croissants in a bakery, perfect example of French pastry. Captured indoors under soft lighting.",
     "kind": "food"
   },
   "/images/generated/france/food-paris-jambon-beurre.jpg": {
@@ -806,53 +814,67 @@ const photoCredits = {
     "kind": "food"
   },
   "/images/generated/france/food-strasbourg-baeckeoffe.jpg": {
-    "author": "Arnaud 25",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Baeckeoffe_01.JPG",
-    "file": "File:Baeckeoffe 01.JPG",
-    "subject": "Baeckeoffe",
+    "author": "Alari Tammsalu",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/hands-putting-down-the-bowl-of-food-on-the-table-6555037/",
+    "file": "A vibrant holiday table setting featuring an array of traditional dishes, perfect for festive celebrations.",
+    "kind": "food"
+  },
+  "/images/generated/france/food-strasbourg-bretzel.jpg": {
+    "author": "Jens Mahnke",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/pretzels-1718383/",
+    "file": "Appetizing pretzels in a glass jar, captured in a cozy café atmosphere.",
     "kind": "food"
   },
   "/images/generated/france/food-strasbourg-flammekueche.jpg": {
-    "author": "Bahnfrend",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Poutine_%2B_Flammekueche,_Belgo_Ton_That_Thiep,_2023_(01).jpg",
-    "file": "File:Poutine + Flammekueche, Belgo Ton That Thiep, 2023 (01).jpg",
-    "subject": "Flammekueche",
+    "author": "Mariya Muschard",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/pizza-being-baked-with-real-fire-9419408/",
+    "file": "Delicious wood-fired pizza baking in a rustic oven with visible flames, perfect for food enthusiasts.",
     "kind": "food"
   },
   "/images/generated/france/lyon-croix-rousse.jpg": {
-    "author": "Benoît Prieur",
-    "license": "CC0",
-    "source": "https://commons.wikimedia.org/wiki/File:Un_bus_TCL_Grande_Rue_de_la_Croix-Rousse_(Lyon)_en_janvier_2022.jpg"
+    "author": "Reece t",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/charming-street-view-in-lyon-france-34057905/",
+    "file": "Colorful street scene showcasing vibrant buildings and street art in Lyon, France.",
+    "kind": "poi"
   },
   "/images/generated/france/lyon-fourviere.jpg": {
-    "author": "Joseph-Hugues Fabisch",
-    "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Lyon_5e_-_Chapelle_Saint-Thomas_-_Clocher_et_Vierge,_depuis_le_toit_de_la_basilique_Notre-Dame_de_Fourvi%C3%A8re_02.jpg"
+    "author": "LIZHI LIANG",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/basilica-of-notre-dame-de-fourviere-in-lyon-19098255/",
+    "file": "Stunning view of the Notre-Dame de Fourvière Basilica in Lyon, France against a clear sky.",
+    "kind": "poi"
   },
   "/images/generated/france/lyon-hero.jpg": {
-    "author": "Zairon",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Lyon_Panorama_von_Fourvi%C3%A8re_1.JPG",
-    "file": "File:Lyon Panorama von Fourvière 1.JPG",
-    "subject": "Lyon",
-    "kind": "place"
+    "author": "Walid Ahmad",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/scenic-view-of-lyon-s-saone-river-in-autumn-34811176/",
+    "file": "Beautiful autumn scene of the Saône River and Lyon's architecture in Auvergne-Rhône-Alpes, France.",
+    "kind": "hero"
   },
   "/images/generated/france/lyon-part-dieu.jpg": {
-    "author": "Florian Fèvre",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Starshipper_VDL_Futura_-_Lyon_Part-Dieu.jpg"
+    "author": "Serinus",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/an-aerial-photography-of-city-buildings-with-a-few-sky-scrapers-6031000/",
+    "file": "Aerial view of Lyon's skyline featuring iconic skyscrapers with vibrant city life below.",
+    "kind": "poi"
   },
   "/images/generated/france/lyon-vieux-lyon.jpg": {
-    "author": "Phyrexian",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Lyon_-_Vieux_Lyon_6692.jpg"
+    "author": "Ercan Evcimen",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/charming-cobblestone-street-in-historic-old-town-32134683/",
+    "file": "Explore a picturesque cobblestone street in a historic European city center with vintage architecture.",
+    "kind": "poi"
   },
   "/images/generated/france/marseille-calanques.jpg": {
-    "author": "Jean-Pierre Dalbéra from Paris, France",
-    "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Callelongue_(Marseille)_(14042466487).jpg"
+    "author": "SlimMars 13",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/scenic-view-of-calanque-de-sormiou-in-marseille-28426859/",
+    "file": "Breathtaking view of the Calanque de Sormiou with turquoise waters and rocky cliffs in Marseille, France.",
+    "kind": "poi"
   },
   "/images/generated/france/marseille-hero.jpg": {
     "author": "Chensiyuan",
@@ -863,9 +885,11 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/france/marseille-mucem.jpg": {
-    "author": "DimiTalen",
-    "license": "CC0",
-    "source": "https://commons.wikimedia.org/wiki/File:View_of_Mucem_under_construction_from_Esplanade_de_la_Tourette,_Marseille,_2012.jpg"
+    "author": "Quentin Guiot",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/modern-architecture-and-yacht-in-marseille-harbor-30026004/",
+    "file": "A yacht beside modern architectural building in Marseille harbor at sunset.",
+    "kind": "poi"
   },
   "/images/generated/france/marseille-panier.jpg": {
     "author": "Benh LIEU SONG",
@@ -873,29 +897,39 @@ const photoCredits = {
     "source": "https://commons.wikimedia.org/wiki/File:Marseille_Panier_Drying_Laundry.jpg"
   },
   "/images/generated/france/marseille-saint-charles.jpg": {
-    "author": "Remontees",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:B_81500_en_livr%C3%A9e_Zou_!_%C3%A0_quai_en_gare_de_Marseille-Saint-Charles_(3).jpg"
+    "author": "ignis",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gare_de_Saint-Charles_Marseille_FRA_001.JPG",
+    "file": "File:Gare de Saint-Charles Marseille FRA 001.JPG",
+    "kind": "poi"
   },
   "/images/generated/france/marseille-vieux-port.jpg": {
-    "author": "Benh LIEU SONG",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Marseille_Vieux_Port_Night.jpg"
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marseille_Fort_Saint-Jean_Vue_sur_le_Vieux-Port_09.jpg",
+    "file": "File:Marseille Fort Saint-Jean Vue sur le Vieux-Port 09.jpg",
+    "kind": "poi"
   },
   "/images/generated/france/nice-colline.jpg": {
-    "author": "kajikawa",
-    "license": "CC BY 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Colline_du_Ch%C3%A2teau_de_Nice_-_panoramio_(8).jpg"
+    "author": "Mikhail Nilov",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/concrete-and-brick-building-near-green-trees-8430111/",
+    "file": "Aerial view of a historic mansion surrounded by lush greenery and mountainous landscape.",
+    "kind": "poi"
   },
   "/images/generated/france/nice-cours-saleya.jpg": {
-    "author": "Mike is Michi",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Cours_Saleya_flower_market_vegetable_stalls_Nice_2026.JPG"
+    "author": "AXP Photography",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/colorful-buildings-in-nice-s-old-town-france-29864414/",
+    "file": "Vibrant yellow facades in Nice, Provence-Alpes-Côte d'Azur on a sunny day.",
+    "kind": "poi"
   },
   "/images/generated/france/nice-gare.jpg": {
-    "author": "H.R. Tsua",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Nice-Ville_railway_station.jpg"
+    "author": "Laura Paredis",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/library-among-palms-in-nice-21255170/",
+    "file": "Classic French architecture with palm trees under a clear sky, highlighting intricate design and elegance.",
+    "kind": "poi"
   },
   "/images/generated/france/nice-hero.jpg": {
     "author": "Tristan Mimet",
@@ -903,9 +937,11 @@ const photoCredits = {
     "source": "https://commons.wikimedia.org/wiki/File:Panorama_Nice_(181237359).jpeg"
   },
   "/images/generated/france/nice-promenade.jpg": {
-    "author": "W. M. Connolley",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Nice-night-view-with-blurred-cars_1200x900.jpg"
+    "author": "Jose Maria Sevillano Serrano",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/aerial-view-of-city-buildings-near-the-ocean-12287210/",
+    "file": "Explore Nice's scenic beachside with its charming mix of sea and city.",
+    "kind": "poi"
   },
   "/images/generated/france/paris-canal.jpg": {
     "author": "JLPC",
@@ -913,21 +949,25 @@ const photoCredits = {
     "source": "https://commons.wikimedia.org/wiki/File:Paris_Canal_St-Martin_%C3%A9cluses_R%C3%A9collets_2013.jpg"
   },
   "/images/generated/france/paris-gare-du-nord.jpg": {
-    "author": "Diliff",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Gare_Du_Nord_Interior,_Paris,_France_-_Diliff.jpg"
+    "author": "Bingqian Li",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/gare-du-nord-facade-with-sculptures-in-paris-37244492/",
+    "file": "Front view of Gare du Nord, featuring intricate sculptures on its iconic facade in Paris, France.",
+    "kind": "poi"
   },
   "/images/generated/france/paris-hero.jpg": {
-    "author": "Wouter Hagens",
-    "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Paris_panorama_opera_A.jpg",
-    "file": "File:Paris panorama opera A.jpg",
-    "subject": "Paris"
+    "author": "Ahmet AZAKLI",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/eiffel-tower-architectural-marvel-in-paris-30379456/",
+    "file": "Stunning view of the Eiffel Tower in Paris, France, showcasing intricate iron latticework against a clear sky.",
+    "kind": "hero"
   },
   "/images/generated/france/paris-marais.jpg": {
-    "author": "Guilhem Vellut from Paris, France",
-    "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_H%C3%A9rouet,_Le_Marais,_Paris_May_2017.jpg"
+    "author": "Pixabay",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/city-against-sky-257499/",
+    "file": "Beautiful day at Place des Vosges with fountain and historic architecture.",
+    "kind": "poi"
   },
   "/images/generated/france/paris-montmartre.jpg": {
     "author": "Terragio67",
@@ -940,32 +980,39 @@ const photoCredits = {
     "source": "https://commons.wikimedia.org/wiki/File:Musee_d%27Orsay_and_Pont_Royal,_North-West_view_140402_1.jpg"
   },
   "/images/generated/france/strasbourg-cathedrale.jpg": {
-    "author": "Gzen92",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Notre-Dame_-_ext%C3%A9rieur_-_cadran_solaire_(Strasbourg).jpg"
+    "author": "Ali Atakan Açıkbaş",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/alley-in-france-5572299/",
+    "file": "Explore the picturesque streets of Strasbourg, France, at sunset with the majestic cathedral in the background.",
+    "kind": "poi"
   },
   "/images/generated/france/strasbourg-europe.jpg": {
-    "author": "Richieman",
-    "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Crystal_Park_-_Schiltigheim_-_France.jpg",
-    "file": "File:Crystal Park - Schiltigheim - France.jpg",
-    "subject": "européen",
-    "kind": "place"
+    "author": "Jcmotive",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/motorbaot-near-european-parliament-in-strasbourg-17800879/",
+    "file": "A motorboat cruising by the European Parliament in Strasbourg, France.",
+    "kind": "poi"
   },
   "/images/generated/france/strasbourg-gare.jpg": {
-    "author": "Gzen92",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Gare_-_couloir_nord_(Strasbourg)_(2).jpg"
+    "author": "Philippe WEICKMANN",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/gare-de-liege-guillemins-architectural-marvel-34861367/",
+    "file": "Explore the modern architecture of Gare de Liège-Guillemins in Belgium with its stunning glass roof and spacious design.",
+    "kind": "poi"
   },
   "/images/generated/france/strasbourg-hero.jpg": {
-    "author": "Guilhem Vellut from Annecy, France",
-    "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Canal_@_Petite_France_@_Strasbourg_(30578219077).jpg"
+    "author": "Ezgi Kaya",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/strasbourg-historic-building-by-river-31691720/",
+    "file": "Ancient building reflecting in the river in Strasbourg, France.",
+    "kind": "hero"
   },
   "/images/generated/france/strasbourg-petite-france.jpg": {
-    "author": "Dietmar Rabich",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Stra%C3%9Fburg_(Frankreich),_Petite_France_--_2011_--_1759.jpg"
+    "author": "Masood Aslami",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/view-of-waterfront-houses-along-the-river-in-strasbourg-france-19235943/",
+    "file": "Scenic view of Strasbourg's historic canal lined with quaint buildings and autumn trees.",
+    "kind": "poi"
   },
   "/images/generated/georgie/batoumi-botanique.jpg": {
     "author": "Gytis from Lithuania",
@@ -2478,36 +2525,32 @@ const photoCredits = {
     "kind": "food"
   },
   "/images/generated/suisse/geneve-hero.jpg": {
-    "author": "Ank Kumar",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Jet_d%27eau,_Lake_Geneva_(Ank_Kumar)_02.jpg",
-    "file": "File:Jet d'eau, Lake Geneva (Ank Kumar) 02.jpg",
-    "subject": "Genève",
-    "kind": "place"
+    "author": "Magali H.",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/charming-montreux-view-with-alpine-backdrop-32766844/",
+    "file": "Scenic view of Montreux with colorful buildings and Lake Geneva backed by stunning mountains.",
+    "kind": "hero"
   },
   "/images/generated/suisse/geneve-jet-eau.jpg": {
-    "author": "Wikibusters",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Jet_d%27eau_de_Gen%C3%A8ve_(swiss).jpg",
-    "file": "File:Jet d'eau de Genève (swiss).jpg",
-    "subject": "Genève",
-    "kind": "place"
+    "author": "Liviu Gorincioi",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/the-jet-deau-fountain-of-geneva-11277773/",
+    "file": "Stunning aerial view of Jet d'Eau fountain and Geneva cityscape against mountainous backdrop.",
+    "kind": "poi"
   },
   "/images/generated/suisse/geneve-nations.jpg": {
-    "author": "Henri Musielak",
-    "license": "CC BY 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Gen%C3%A8ve_-_Le_Palais_des_Nations_et_la_sph%C3%A8re_armillaire_(1952).jpg",
-    "file": "File:Genève - Le Palais des Nations et la sphère armillaire (1952).jpg",
-    "subject": "Palais",
-    "kind": "place"
+    "author": "Hugo Magalhaes",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/the-allee-des-nations-with-the-flags-of-member-countries-at-united-nations-office-geneva-switzerland-16146279/",
+    "file": "View of the United Nations Office in Geneva adorned with flags of various countries.",
+    "kind": "poi"
   },
   "/images/generated/suisse/geneve-vieille-ville.jpg": {
-    "author": "Yann (talk)",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_de_la_cath%C3%A9drale_Saint-Pierre_de_Gen%C3%A8ve_2009-07-11.jpg",
-    "file": "File:Façade de la cathédrale Saint-Pierre de Genève 2009-07-11.jpg",
-    "subject": "Cathédrale",
-    "kind": "place"
+    "author": "Ece Guzelkokar",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/gothic-facade-of-strasbourg-cathedral-france-37129289/",
+    "file": "Stunning view of the Strasbourg Cathedral's intricate Gothic architecture in France.",
+    "kind": "poi"
   },
   "/images/generated/suisse/interlaken-brienz.jpg": {
     "author": "Carsten Steger",
@@ -2894,20 +2937,18 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/turquie/istanbul-bosphore.jpg": {
-    "author": "A.Savin",
-    "license": "FAL",
-    "source": "https://commons.wikimedia.org/wiki/File:Istanbul_asv2020-02_img55_View_of_Be%C5%9Fikta%C5%9F.jpg",
-    "file": "File:Istanbul asv2020-02 img55 View of Beşiktaş.jpg",
-    "subject": "Istanbul",
-    "kind": "place"
+    "author": "Julien Goettelmann",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/aerial-view-of-maiden-s-tower-in-istanbul-29042649/",
+    "file": "Discover the iconic Maiden's Tower in Istanbul with a stunning aerial perspective over the Bosphorus.",
+    "kind": "poi"
   },
   "/images/generated/turquie/istanbul-grand-bazar.jpg": {
-    "author": "Photo Gallery",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Grand_bazar_II.jpg",
-    "file": "File:Grand bazar II.jpg",
-    "subject": "Grand",
-    "kind": "place"
+    "author": "Tolga deniz Aran",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/crowded-istanbul-bazaar-with-turkish-flags-displayed-33349433/",
+    "file": "Bustling scene at Istanbul's Grand Bazaar with visitors and Turkish flags.",
+    "kind": "poi"
   },
   "/images/generated/turquie/istanbul-hero.jpg": {
     "author": "Hunanuk",
@@ -3077,20 +3118,25 @@ const photoCredits = {
     "subject": "Gumbo",
     "kind": "food"
   },
+  "/images/generated/usa/food-newyork-bagel.jpg": {
+    "author": "Anthony Rahayel",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/delicious-smoked-salmon-bagel-sandwich-38399734/",
+    "file": "Close-up of a smoked salmon bagel sandwich with cream cheese and greens.",
+    "kind": "food"
+  },
   "/images/generated/usa/food-newyork-pastrami.jpg": {
-    "author": "Arnold Gatilao",
-    "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Canter%27s_Pastrami_sandwich.jpg",
-    "file": "File:Canter's Pastrami sandwich.jpg",
-    "subject": "Pastrami",
+    "author": "Anthony Rahayel",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/close-up-of-two-sandwiches-23531329/",
+    "file": "Tasty pastrami sandwich held close-up for delicious food presentation.",
     "kind": "food"
   },
   "/images/generated/usa/food-newyork-pizza.jpg": {
-    "author": "Rhododendrites",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:L%26B_Spumoni_Gardens_pizza_(41436).jpg",
-    "file": "File:L&B Spumoni Gardens pizza (41436).jpg",
-    "subject": "pizza",
+    "author": "Daniela Sánchez",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/delicious-pepperoni-pizza-in-new-york-pizza-shop-31706370/",
+    "file": "Tasty pepperoni pizza slices displayed in a classic New York pizza shop",
     "kind": "food"
   },
   "/images/generated/usa/food-sanfrancisco-chowder.jpg": {
@@ -3214,28 +3260,25 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/usa/newyork-aeroport.jpg": {
-    "author": "DimiTalen",
-    "license": "CC0",
-    "source": "https://commons.wikimedia.org/wiki/File:Interior_of_John_F._Kennedy_International_Airport_terminal_1,_New_York,_2007.jpg",
-    "file": "File:Interior of John F. Kennedy International Airport terminal 1, New York, 2007.jpg",
-    "subject": "New York",
-    "kind": "place"
+    "author": "Okan DEMİRCAN",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/urban-train-on-elevated-tracks-with-dual-cars-35463786/",
+    "file": "Two train cars on an elevated track with industrial design and urban setting.",
+    "kind": "poi"
   },
   "/images/generated/usa/newyork-brooklyn-bridge.jpg": {
-    "author": "Andrew Choy",
-    "license": "CC BY-SA 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_at_Night.jpg",
-    "file": "File:Brooklyn Bridge at Night.jpg",
-    "subject": "Brooklyn",
-    "kind": "place"
+    "author": "Charles Parker",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/stone-bridge-over-river-in-megalopolis-5847438/",
+    "file": "Suspension bridge over wide rippling river in modern city with skyscrapers and various high rise buildings",
+    "kind": "poi"
   },
   "/images/generated/usa/newyork-central-park.jpg": {
-    "author": "Jet Lowe",
-    "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Central_Park_New_York_City_New_York_23_cropped.jpg",
-    "file": "File:Central Park New York City New York 23 cropped.jpg",
-    "subject": "Central",
-    "kind": "place"
+    "author": "David Vives",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/central-park-lake-with-manhattan-skyline-in-fall-36050279/",
+    "file": "A scenic view of Central Park's lake framed by autumn foliage and the Manhattan skyline",
+    "kind": "poi"
   },
   "/images/generated/usa/newyork-hero.jpg": {
     "author": "Dllu",
@@ -3246,12 +3289,11 @@ const photoCredits = {
     "kind": "place"
   },
   "/images/generated/usa/newyork-highline.jpg": {
-    "author": "Jakub Hałun",
-    "license": "CC BY 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:High_Line,_New_York_City,_20231001_1737_1473.jpg",
-    "file": "File:High Line, New York City, 20231001 1737 1473.jpg",
-    "subject": "High",
-    "kind": "place"
+    "author": "Arthur Brognoli",
+    "license": "Pexels License (libre)",
+    "source": "https://www.pexels.com/photo/white-concrete-walk-bridge-2260832/",
+    "file": "View of urban street beneath historic bridge in Manhattan, showcasing classic architecture.",
+    "kind": "poi"
   },
   "/images/generated/usa/sanfrancisco-alcatraz.jpg": {
     "author": "Photograph: Radomianin",

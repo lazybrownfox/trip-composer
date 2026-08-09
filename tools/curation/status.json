@@ -62,5 +62,397 @@
     "origin": "pexels",
     "file": "A monorail train travels through a building in Chongqing, China, showcasing urban transportation.",
     "updatedAt": "2026-08-07T08:40:10.994Z"
+  },
+  "/images/generated/france/marseille-saint-charles.jpg": {
+    "status": "confirmed",
+    "origin": "commons",
+    "file": "File:Gare de Saint-Charles Marseille FRA 001.JPG",
+    "updatedAt": "2026-08-08T15:40:44.846Z"
+  },
+  "/images/generated/france/marseille-mucem.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "A yacht beside modern architectural building in Marseille harbor at sunset.",
+    "updatedAt": "2026-08-08T15:40:17.080Z"
+  },
+  "/images/generated/france/marseille-calanques.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Breathtaking view of the Calanque de Sormiou with turquoise waters and rocky cliffs in Marseille, France.",
+    "updatedAt": "2026-08-08T15:40:35.463Z"
+  },
+  "/images/generated/france/marseille-hero.jpg": {
+    "status": "confirmed",
+    "updatedAt": "2026-08-08T15:40:41.715Z"
+  },
+  "/images/generated/france/marseille-vieux-port.jpg": {
+    "status": "confirmed",
+    "origin": "commons",
+    "file": "File:Marseille Fort Saint-Jean Vue sur le Vieux-Port 09.jpg",
+    "updatedAt": "2026-08-08T15:41:15.912Z"
+  },
+  "/images/generated/france/marseille-panier.jpg": {
+    "status": "confirmed",
+    "updatedAt": "2026-08-08T15:41:17.713Z"
+  },
+  "/images/generated/france/food-marseille-navette.jpg": {
+    "status": "confirmed",
+    "updatedAt": "2026-08-08T15:41:21.180Z"
+  },
+  "/images/generated/france/food-marseille-panisse.jpg": {
+    "status": "confirmed",
+    "updatedAt": "2026-08-08T15:41:22.379Z"
+  },
+  "/images/generated/france/food-marseille-bouillabaisse.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "A vibrant and tasty homemade squid and tomato stew garnished with fresh herbs in a ceramic pot.",
+    "updatedAt": "2026-08-08T15:41:35.725Z"
+  },
+  "/images/generated/france/lyon-hero.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Beautiful autumn scene of the Saône River and Lyon's architecture in Auvergne-Rhône-Alpes, France.",
+    "updatedAt": "2026-08-08T15:41:45.856Z"
+  },
+  "/images/generated/france/lyon-part-dieu.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Aerial view of Lyon's skyline featuring iconic skyscrapers with vibrant city life below.",
+    "updatedAt": "2026-08-08T15:43:45.287Z"
+  },
+  "/images/generated/france/lyon-vieux-lyon.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Explore a picturesque cobblestone street in a historic European city center with vintage architecture.",
+    "updatedAt": "2026-08-08T15:43:52.787Z"
+  },
+  "/images/generated/france/lyon-fourviere.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Stunning view of the Notre-Dame de Fourvière Basilica in Lyon, France against a clear sky.",
+    "updatedAt": "2026-08-08T15:44:02.320Z"
+  },
+  "/images/generated/france/lyon-croix-rousse.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Colorful street scene showcasing vibrant buildings and street art in Lyon, France.",
+    "updatedAt": "2026-08-08T15:44:21.952Z"
+  },
+  "/images/generated/france/food-lyon-praline.jpg": {
+    "status": "confirmed",
+    "updatedAt": "2026-08-08T15:44:25.086Z"
+  },
+  "/images/generated/france/food-lyon-pate-croute.jpg": {
+    "status": "confirmed",
+    "updatedAt": "2026-08-08T15:44:25.903Z"
+  },
+  "/images/generated/france/food-lyon-quenelle.jpg": {
+    "status": "confirmed",
+    "updatedAt": "2026-08-08T15:44:28.770Z"
+  },
+  "/images/generated/france/nice-cours-saleya.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Vibrant yellow facades in Nice, Provence-Alpes-Côte d'Azur on a sunny day.",
+    "updatedAt": "2026-08-08T15:45:07.753Z"
+  },
+  "/images/generated/france/nice-colline.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Aerial view of a historic mansion surrounded by lush greenery and mountainous landscape.",
+    "updatedAt": "2026-08-08T15:45:33.252Z"
+  },
+  "/images/generated/france/nice-promenade.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Explore Nice's scenic beachside with its charming mix of sea and city.",
+    "updatedAt": "2026-08-08T15:45:46.736Z"
+  },
+  "/images/generated/france/food-nice-pan-bagnat.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Close-up of a grilled sourdough sandwich with fresh arugula and tomato on newspaper.",
+    "updatedAt": "2026-08-08T15:46:00.700Z"
+  },
+  "/images/generated/france/food-nice-farcis.jpg": {
+    "status": "confirmed",
+    "updatedAt": "2026-08-08T15:46:01.350Z"
+  },
+  "/images/generated/france/food-nice-socca.jpg": {
+    "status": "confirmed",
+    "updatedAt": "2026-08-08T15:46:00.117Z"
+  },
+  "/images/generated/france/nice-hero.jpg": {
+    "status": "confirmed",
+    "updatedAt": "2026-08-08T15:46:03.500Z"
+  },
+  "/images/generated/france/nice-gare.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Classic French architecture with palm trees under a clear sky, highlighting intricate design and elegance.",
+    "updatedAt": "2026-08-08T15:46:10.868Z"
+  },
+  "/images/generated/france/bordeaux-hero.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Elegant view of Pont de Pierre bridge in Bordeaux, France on a sunny day.",
+    "updatedAt": "2026-08-08T15:46:23.917Z"
+  },
+  "/images/generated/france/bordeaux-saint-jean.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "A sleek modern train waits at the bustling Bordeaux Saint-Jean Station under a glass roof.",
+    "updatedAt": "2026-08-08T15:47:06.319Z"
+  },
+  "/images/generated/france/bordeaux-bourse.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Stunning reflection of Bordeaux's historic architecture during a serene sunset.",
+    "updatedAt": "2026-08-08T15:47:17.251Z"
+  },
+  "/images/generated/france/bordeaux-saint-emilion.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Picturesque aerial view of Saint Émilion, France showcasing Gothic architecture and vineyards.",
+    "updatedAt": "2026-08-08T15:47:45.835Z"
+  },
+  "/images/generated/france/food-bordeaux-canele.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Top view of many sweet caneles with caramel crust placed on baking paper on metal rack after baking in kitchen",
+    "updatedAt": "2026-08-08T15:47:53.252Z"
+  },
+  "/images/generated/france/food-bordeaux-huitres.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Close-up of fresh oysters piled at a seafood market in Arès, France.",
+    "updatedAt": "2026-08-08T15:48:13.951Z"
+  },
+  "/images/generated/france/food-bordeaux-entrecote.jpg": {
+    "status": "confirmed",
+    "updatedAt": "2026-08-08T15:48:15.301Z"
+  },
+  "/images/generated/france/strasbourg-hero.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Ancient building reflecting in the river in Strasbourg, France.",
+    "updatedAt": "2026-08-08T15:48:32.917Z"
+  },
+  "/images/generated/france/strasbourg-gare.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Explore the modern architecture of Gare de Liège-Guillemins in Belgium with its stunning glass roof and spacious design.",
+    "updatedAt": "2026-08-08T15:48:51.418Z"
+  },
+  "/images/generated/france/strasbourg-cathedrale.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Explore the picturesque streets of Strasbourg, France, at sunset with the majestic cathedral in the background.",
+    "updatedAt": "2026-08-08T15:48:58.751Z"
+  },
+  "/images/generated/france/strasbourg-petite-france.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Scenic view of Strasbourg's historic canal lined with quaint buildings and autumn trees.",
+    "updatedAt": "2026-08-08T15:49:08.850Z"
+  },
+  "/images/generated/france/strasbourg-europe.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "A motorboat cruising by the European Parliament in Strasbourg, France.",
+    "updatedAt": "2026-08-08T15:49:17.800Z"
+  },
+  "/images/generated/france/food-strasbourg-bretzel.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Appetizing pretzels in a glass jar, captured in a cozy café atmosphere.",
+    "updatedAt": "2026-08-08T15:49:39.883Z"
+  },
+  "/images/generated/france/food-strasbourg-baeckeoffe.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "A vibrant holiday table setting featuring an array of traditional dishes, perfect for festive celebrations.",
+    "updatedAt": "2026-08-08T15:49:48.050Z"
+  },
+  "/images/generated/france/food-strasbourg-flammekueche.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Delicious wood-fired pizza baking in a rustic oven with visible flames, perfect for food enthusiasts.",
+    "updatedAt": "2026-08-08T15:49:55.516Z"
+  },
+  "/images/generated/france/paris-hero.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Stunning view of the Eiffel Tower in Paris, France, showcasing intricate iron latticework against a clear sky.",
+    "updatedAt": "2026-08-08T15:50:43.816Z"
+  },
+  "/images/generated/france/paris-gare-du-nord.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Front view of Gare du Nord, featuring intricate sculptures on its iconic facade in Paris, France.",
+    "updatedAt": "2026-08-08T15:50:48.965Z"
+  },
+  "/images/generated/france/paris-marais.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Beautiful day at Place des Vosges with fountain and historic architecture.",
+    "updatedAt": "2026-08-08T15:50:56.633Z"
+  },
+  "/images/generated/france/paris-canal.jpg": {
+    "status": "confirmed",
+    "updatedAt": "2026-08-08T15:51:04.982Z"
+  },
+  "/images/generated/france/paris-orsay.jpg": {
+    "status": "confirmed",
+    "updatedAt": "2026-08-08T15:51:07.017Z"
+  },
+  "/images/generated/france/food-paris-oeuf-mayo.jpg": {
+    "status": "confirmed",
+    "updatedAt": "2026-08-08T15:51:11.930Z"
+  },
+  "/images/generated/france/food-paris-croissant.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Fresh croissants in a bakery, perfect example of French pastry. Captured indoors under soft lighting.",
+    "updatedAt": "2026-08-08T15:51:28.816Z"
+  },
+  "/images/generated/france/food-paris-jambon-beurre.jpg": {
+    "status": "confirmed",
+    "updatedAt": "2026-08-08T15:51:31.099Z"
+  },
+  "/images/generated/france/paris-montmartre.jpg": {
+    "status": "confirmed",
+    "updatedAt": "2026-08-08T15:51:36.600Z"
+  },
+  "/images/generated/france/bordeaux-saint-pierre.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Charming street scene in Bordeaux, showcasing Cathédrale Saint-André and historic architecture.",
+    "updatedAt": "2026-08-08T15:51:46.999Z"
+  },
+  "/images/generated/cote-d-ivoire/abidjan-hero.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Aerial view of Cité Universitaire de Vridi in Côte d'Ivoire, showcasing urban architecture and street layout.",
+    "updatedAt": "2026-08-08T15:52:14.732Z"
+  },
+  "/images/generated/cote-d-ivoire/abidjan-plateau.jpg": {
+    "status": "confirmed",
+    "updatedAt": "2026-08-08T15:52:24.881Z"
+  },
+  "/images/generated/cote-d-ivoire/abidjan-cathedrale.jpg": {
+    "status": "confirmed",
+    "origin": "commons",
+    "file": "File:La cathédrale Saint-Paul Abidjan 03.jpg",
+    "updatedAt": "2026-08-08T15:52:53.465Z"
+  },
+  "/images/generated/cote-d-ivoire/abidjan-rue-princesse.jpg": {
+    "status": "confirmed",
+    "origin": "url",
+    "file": "https://pan-african-music-production.fra1.digitaloceanspaces.com/wp-content/uploads/2020/03/cc29adb9-sunday_night_special_pdu5p.jpg",
+    "updatedAt": "2026-08-08T15:55:06.464Z"
+  },
+  "/images/generated/cote-d-ivoire/food-abidjan-bangui.jpg": {
+    "status": "rejected",
+    "origin": "pexels",
+    "file": "A bottle of white wine and a filled glass on a wooden table against a brick wall.",
+    "updatedAt": "2026-08-08T15:55:26.503Z"
+  },
+  "/images/generated/cote-d-ivoire/food-abidjan-alloco.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Delicious crispy fried potatoes in a bowl on a vibrant yellow background.",
+    "updatedAt": "2026-08-08T15:55:50.031Z"
+  },
+  "/images/generated/cote-d-ivoire/abidjan-banco.jpg": {
+    "status": "confirmed",
+    "updatedAt": "2026-08-08T15:55:45.481Z"
+  },
+  "/images/generated/suisse/geneve-hero.jpg": {
+    "status": "confirmed",
+    "updatedAt": "2026-08-08T15:56:20.564Z",
+    "origin": "pexels",
+    "file": "Scenic view of Montreux with colorful buildings and Lake Geneva backed by stunning mountains."
+  },
+  "/images/generated/suisse/geneve-jet-eau.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Stunning aerial view of Jet d'Eau fountain and Geneva cityscape against mountainous backdrop.",
+    "updatedAt": "2026-08-08T15:56:13.997Z"
+  },
+  "/images/generated/suisse/geneve-vieille-ville.jpg": {
+    "status": "replaced",
+    "origin": "pexels",
+    "file": "Stunning view of the Strasbourg Cathedral's intricate Gothic architecture in France.",
+    "updatedAt": "2026-08-08T15:56:40.278Z"
+  },
+  "/images/generated/suisse/geneve-nations.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "View of the United Nations Office in Geneva adorned with flags of various countries.",
+    "updatedAt": "2026-08-08T15:56:51.530Z"
+  },
+  "/images/generated/turquie/istanbul-hero.jpg": {
+    "status": "confirmed",
+    "updatedAt": "2026-08-08T15:56:59.530Z"
+  },
+  "/images/generated/turquie/istanbul-grand-bazar.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Bustling scene at Istanbul's Grand Bazaar with visitors and Turkish flags.",
+    "updatedAt": "2026-08-08T15:57:29.730Z"
+  },
+  "/images/generated/turquie/istanbul-bosphore.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Discover the iconic Maiden's Tower in Istanbul with a stunning aerial perspective over the Bosphorus.",
+    "updatedAt": "2026-08-08T15:57:38.945Z"
+  },
+  "/images/generated/usa/newyork-brooklyn-bridge.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Suspension bridge over wide rippling river in modern city with skyscrapers and various high rise buildings",
+    "updatedAt": "2026-08-08T15:57:54.280Z"
+  },
+  "/images/generated/usa/newyork-central-park.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "A scenic view of Central Park's lake framed by autumn foliage and the Manhattan skyline",
+    "updatedAt": "2026-08-08T15:58:07.278Z"
+  },
+  "/images/generated/usa/newyork-highline.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "View of urban street beneath historic bridge in Manhattan, showcasing classic architecture.",
+    "updatedAt": "2026-08-08T15:58:26.496Z"
+  },
+  "/images/generated/usa/food-newyork-pastrami.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Tasty pastrami sandwich held close-up for delicious food presentation.",
+    "updatedAt": "2026-08-08T15:58:32.813Z"
+  },
+  "/images/generated/usa/food-newyork-bagel.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Close-up of a smoked salmon bagel sandwich with cream cheese and greens.",
+    "updatedAt": "2026-08-08T15:58:41.894Z"
+  },
+  "/images/generated/usa/food-newyork-pizza.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Tasty pepperoni pizza slices displayed in a classic New York pizza shop",
+    "updatedAt": "2026-08-08T15:58:50.262Z"
+  },
+  "/images/generated/usa/newyork-hero.jpg": {
+    "status": "confirmed",
+    "updatedAt": "2026-08-08T15:58:58.546Z"
+  },
+  "/images/generated/usa/newyork-aeroport.jpg": {
+    "status": "confirmed",
+    "origin": "pexels",
+    "file": "Two train cars on an elevated track with industrial design and urban setting.",
+    "updatedAt": "2026-08-08T15:59:28.529Z"
   }
 }
